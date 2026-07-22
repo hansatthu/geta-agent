@@ -218,22 +218,22 @@ import subprocess
 @celery_app.task
 def run_group_search_join_task(keyword: str = None, urls: list[str] = None):
     """Chạy ngầm script tự động tìm kiếm và tham gia nhóm."""
-    log_file_path = "/app/scripts/joined_log.txt"
+    log_file_path = "D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts/joined_log.txt"
     with open(log_file_path, "a", encoding="utf-8") as lf:
         lf.write(f"\n[{time.strftime('%Y-%m-%d %H:%M:%S')}] === STARTING GROUP SEARCH & JOIN TASK ===\n")
     try:
-        script_path = "/app/scripts/group_search_join.py"
+        script_path = "D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts/group_search_join.py"
         args = [sys.executable, script_path, keyword or ""]
         if urls:
             args.append(json.dumps(urls))
         result = subprocess.run(
             args,
             capture_output=True,
-            text=True,
+            text=True, encoding="utf-8",
             check=True
         )
         with open(log_file_path, "a", encoding="utf-8") as lf:
-            lf.write(result.stdout + "\n")
+            lf.write((result.stdout or "") + "\n")
             lf.write(f"[{time.strftime('%Y-%m-%d %H:%M:%S')}] === FINISHED GROUP SEARCH & JOIN TASK ===\n")
     except subprocess.CalledProcessError as e:
         with open(log_file_path, "a", encoding="utf-8") as lf:
@@ -246,11 +246,11 @@ def run_group_auto_poster_task():
     """Chạy ngầm script tự động đăng bài vào nhóm."""
     print("=== STARTING GROUP AUTO POSTER TASK ===")
     try:
-        script_path = "/app/scripts/group_auto_poster.py"
+        script_path = "D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts/group_auto_poster.py"
         result = subprocess.run(
             [sys.executable, script_path],
             capture_output=True,
-            text=True,
+            text=True, encoding="utf-8",
             check=True
         )
         print("Stdout:", result.stdout)
@@ -262,17 +262,57 @@ def run_group_auto_poster_task():
         print("Stderr:", e.stderr)
 
 @celery_app.task
+def run_group_auto_poster_selected_task(urls):
+    """Chạy ngầm script tự động đăng bài vào nhóm ĐƯỢC CHỌN."""
+    print(f"=== STARTING GROUP AUTO POSTER SELECTED TASK ({len(urls)} groups) ===")
+    try:
+        script_path = "D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts/group_auto_poster.py"
+        result = subprocess.run(
+            [sys.executable, script_path, "--urls", json.dumps(urls)],
+            capture_output=True,
+            text=True, encoding="utf-8",
+            check=True
+        )
+        print("Stdout:", result.stdout)
+        print("Stderr:", result.stderr)
+        print("=== FINISHED GROUP AUTO POSTER SELECTED TASK ===")
+    except subprocess.CalledProcessError as e:
+        print(f"Error running group auto poster selected task: {e}")
+        print("Stdout:", e.stdout)
+        print("Stderr:", e.stderr)
+
+@celery_app.task
+def run_fetch_joined_groups_task():
+    """Chạy ngầm script tự động lấy các nhóm đã tham gia."""
+    print("=== STARTING FETCH JOINED GROUPS TASK ===")
+    try:
+        script_path = "D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts/get_joined_groups.py"
+        result = subprocess.run(
+            [sys.executable, script_path],
+            capture_output=True,
+            text=True, encoding="utf-8",
+            check=True
+        )
+        print("Stdout:", result.stdout)
+        print("Stderr:", result.stderr)
+        print("=== FINISHED FETCH JOINED GROUPS TASK ===")
+    except subprocess.CalledProcessError as e:
+        print(f"Error running fetch joined groups task: {e}")
+        print("Stdout:", e.stdout)
+        print("Stderr:", e.stderr)
+
+@celery_app.task
 def run_group_crawler_task(keyword: str):
     """Chạy ngầm script tự động cào/thu thập nhóm."""
-    log_file_path = "/app/scripts/joined_log.txt"
+    log_file_path = "D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts/joined_log.txt"
     with open(log_file_path, "a", encoding="utf-8") as lf:
         lf.write(f"\n[{time.strftime('%Y-%m-%d %H:%M:%S')}] === STARTING GROUP CRAWLER TASK FOR '{keyword}' ===\n")
     try:
-        script_path = "/app/scripts/group_crawler.py"
+        script_path = "D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts/group_crawler.py"
         result = subprocess.run(
             [sys.executable, script_path, keyword],
             capture_output=True,
-            text=True,
+            text=True, encoding="utf-8",
             check=True
         )
         with open(log_file_path, "a", encoding="utf-8") as lf:
@@ -356,8 +396,8 @@ def generate_campaign_content_task(keyword: str, vibe: str = "professional", asp
         return
         
     # Tạo thư mục lưu trữ nếu chưa có
-    content_dir = "/app/scripts/content"
-    images_dir = "/app/scripts/images"
+    content_dir = "D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts/content"
+    images_dir = "D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts/images"
     os.makedirs(content_dir, exist_ok=True)
     os.makedirs(images_dir, exist_ok=True)
     
@@ -425,7 +465,7 @@ def generate_campaign_content_task(keyword: str, vibe: str = "professional", asp
         success = generate_image_via_gemini(draw_prompt, image_path, aspect_ratio=aspect_ratio)
         
         # Ghi nhật ký vào log
-        log_file_path = "/app/scripts/joined_log.txt"
+        log_file_path = "D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts/joined_log.txt"
         with open(log_file_path, "a", encoding="utf-8") as lf:
             lf.write(f"[{time.strftime('%Y-%m-%d %H:%M:%S')}] [AI Content Gen] Đã tạo thành công bài viết '{text_filename}' và hình ảnh '{image_filename}' cho từ khóa '{keyword}'\n")
             
@@ -437,7 +477,7 @@ def run_custom_campaign_task(config: dict):
     """Chạy chiến dịch đăng bài tùy chọn dựa vào cấu hình gửi từ UI."""
     print("=== STARTING CUSTOM FB CAMPAIGN TASK ===")
     
-    script_dir = "/app/scripts"
+    script_dir = "D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts"
     config_file_path = os.path.join(script_dir, "campaign_config.json")
     log_file_path = os.path.join(script_dir, "joined_log.txt")
     
@@ -455,7 +495,7 @@ def run_custom_campaign_task(config: dict):
         if keyword and api_key:
             print(f"Generating content on-the-fly for custom campaign using keyword '{keyword}'...")
             try:
-                os.makedirs("/app/scripts/content", exist_ok=True)
+                os.makedirs("D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts/content", exist_ok=True)
                 safe_keyword = "".join(c for c in keyword if c.isalnum() or c in (' ', '_')).rstrip().replace(' ', '_')
                 if len(safe_keyword) > 30:
                     safe_keyword = safe_keyword[:30].rstrip('_')
@@ -489,7 +529,7 @@ def run_custom_campaign_task(config: dict):
                 post_text = response.content
                 
                 text_filename = f"ai_gen_{timestamp}_{safe_keyword}.txt"
-                text_path = os.path.join("/app/scripts/content", text_filename)
+                text_path = os.path.join("D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts/content", text_filename)
                 with open(text_path, "w", encoding="utf-8") as f:
                     f.write(post_text)
                 
@@ -504,7 +544,7 @@ def run_custom_campaign_task(config: dict):
         # Nếu rỗng, cố gắng dùng chính bài viết AI vừa tạo để làm prompt
         if not image_prompt and content_source == "ai" and "content_file" in config:
             try:
-                text_path = os.path.join("/app/scripts/content", config["content_file"])
+                text_path = os.path.join("D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts/content", config["content_file"])
                 with open(text_path, "r", encoding="utf-8") as f:
                     post_text = f.read()
                 
@@ -521,9 +561,9 @@ def run_custom_campaign_task(config: dict):
         if image_prompt and api_key:
             print(f"Generating image on-the-fly for custom campaign using prompt '{image_prompt}'...")
             try:
-                os.makedirs("/app/scripts/images", exist_ok=True)
+                os.makedirs("D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts/images", exist_ok=True)
                 image_filename = f"ai_gen_{timestamp}.jpg"
-                image_path = os.path.join("/app/scripts/images", image_filename)
+                image_path = os.path.join("D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts/images", image_filename)
                 
                 if generate_image_via_gemini(image_prompt, image_path):
                     config["image_file"] = image_filename
@@ -550,7 +590,7 @@ def run_custom_campaign_task(config: dict):
         result = subprocess.run(
             [sys.executable, script_path],
             capture_output=True,
-            text=True,
+            text=True, encoding="utf-8",
             check=True
         )
         
@@ -578,20 +618,19 @@ def run_custom_campaign_task(config: dict):
 @celery_app.task
 def run_group_crawler_task(keyword: str):
     """Chạy ngầm script tự động cào/thu thập nhóm."""
-    log_file_path = "/app/scripts/joined_log.txt"
+    log_file_path = "D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts/joined_log.txt"
     import time
     with open(log_file_path, "a", encoding="utf-8") as lf:
         lf.write(f"\n[{time.strftime('%Y-%m-%d %H:%M:%S')}] === KHỞI ĐỘNG CÀO THU THẬP NHÓM ===\n")
         lf.write(f"Từ khóa tìm kiếm: {keyword}\n")
     try:
-        script_path = "/app/scripts/group_crawler.py"
+        script_path = "D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts/group_crawler.py"
         process = subprocess.Popen(
             [sys.executable, "-u", script_path, keyword],
             stdout=subprocess.PIPE,
             stderr=subprocess.STDOUT,
-            text=True,
-            bufsize=1,
-            encoding="utf-8"
+            text=True, encoding="utf-8",
+            bufsize=1
         )
         for line in process.stdout:
             print(line, end="")
@@ -612,7 +651,7 @@ def run_group_crawler_task(keyword: str):
 @celery_app.task
 def run_market_research_task(query: str, sources: list = None, limits: dict = None):
     """Chạy ngầm script tự động nghiên cứu thị trường."""
-    log_file_path = "/app/scripts/joined_log.txt"
+    log_file_path = "D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts/joined_log.txt"
     import time
     with open(log_file_path, "a", encoding="utf-8") as lf:
         lf.write(f"\n[{time.strftime('%Y-%m-%d %H:%M:%S')}] === KHỞI ĐỘNG NGHIÊN CỨU THỊ TRƯỜNG ===\n")
@@ -620,7 +659,7 @@ def run_market_research_task(query: str, sources: list = None, limits: dict = No
         lf.write(f"Nguồn cần cào: {', '.join(sources) if sources else 'không có'}\n")
     try:
         import json
-        script_path = "/app/scripts/market_research.py"
+        script_path = "D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts/market_research.py"
         cmd = [sys.executable, "-u", script_path, "--query", query]
         if sources:
             cmd.extend(["--sources", ",".join(sources)])
@@ -631,9 +670,8 @@ def run_market_research_task(query: str, sources: list = None, limits: dict = No
             cmd,
             stdout=subprocess.PIPE,
             stderr=subprocess.STDOUT,
-            text=True,
-            bufsize=1,
-            encoding="utf-8"
+            text=True, encoding="utf-8",
+            bufsize=1
         )
         for line in process.stdout:
             print(line, end="")
@@ -656,14 +694,14 @@ def export_to_zalo_crm_task(selected_links: list = None):
     """Chạy ngầm script đồng bộ dữ liệu nghiên cứu qua Zalo CRM."""
     print("=== STARTING EXPORT TO ZALO CRM TASK ===")
     try:
-        script_path = "/app/scripts/export_to_zalo_crm.py"
+        script_path = "D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts/export_to_zalo_crm.py"
         cmd = [sys.executable, script_path]
         if selected_links:
             cmd.extend(["--links", ",".join(selected_links)])
         result = subprocess.run(
             cmd,
             capture_output=True,
-            text=True,
+            text=True, encoding="utf-8",
             check=True
         )
         print("Stdout:", result.stdout)
@@ -684,7 +722,7 @@ def generate_content_only_task(keyword: str, vibe: str = "professional"):
         print("Lỗi: Không tìm thấy GEMINI_API_KEYS")
         return
         
-    content_dir = "/app/scripts/content"
+    content_dir = "D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts/content"
     os.makedirs(content_dir, exist_ok=True)
     
     timestamp = int(time.time())
@@ -741,7 +779,7 @@ def generate_image_only_task(keyword: str, aspect_ratio: str = "1:1"):
         print("Lỗi: Không tìm thấy GEMINI_API_KEYS")
         return
         
-    images_dir = "/app/scripts/images"
+    images_dir = "D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts/images"
     os.makedirs(images_dir, exist_ok=True)
     
     timestamp = int(time.time())

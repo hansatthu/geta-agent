@@ -62,14 +62,14 @@ export function Login() {
   };
   return (
     <FormProvider {...form}>
-      <form className="flex-1 flex" onSubmit={form.handleSubmit(onSubmit)}>
-        <div className="flex flex-col flex-1">
-          <div>
-            <h1 className="text-[40px] font-[500] -tracking-[0.8px] text-start cursor-pointer">
+      <form suppressHydrationWarning className="flex-1 flex" onSubmit={form.handleSubmit(onSubmit)}>
+        <div suppressHydrationWarning className="flex flex-col flex-1">
+          <div suppressHydrationWarning>
+            <h1 suppressHydrationWarning className="text-[40px] font-[500] -tracking-[0.8px] text-start cursor-pointer">
               {t('sign_in', 'Sign In')}
             </h1>
           </div>
-          <div className="text-[14px] mt-[32px] mb-[12px]">
+          <div suppressHydrationWarning className="text-[14px] mt-[32px] mb-[12px]">
             {t('continue_with', 'Continue With')}
           </div>
           <div className="flex flex-col">
@@ -89,7 +89,7 @@ export function Login() {
               <div
                 className={`absolute z-[1] justify-center items-center w-full start-0 -top-[4px] flex`}
               >
-                <div className="px-[16px]">{t('or', 'or')}</div>
+                <div suppressHydrationWarning className="px-[16px]">{t('or', 'or')}</div>
               </div>
             </div>
             <div className="flex flex-col gap-[12px]">
@@ -112,7 +112,7 @@ export function Login() {
               </div>
               {notActivated && (
                 <div className="bg-amber-500/10 border border-amber-500/30 rounded-[10px] p-4 mb-4">
-                  <p className="text-amber-400 text-sm mb-2">
+                  <p suppressHydrationWarning className="text-amber-400 text-sm mb-2">
                     {t(
                       'account_not_activated',
                       'Your account is not activated yet. Please check your email for the activation link.'
@@ -120,6 +120,7 @@ export function Login() {
                   </p>
                   <Link
                     href="/auth/activate"
+                    suppressHydrationWarning
                     className="text-amber-400 underline hover:font-bold text-sm"
                   >
                     {t('resend_activation_email', 'Resend Activation Email')}
@@ -132,18 +133,20 @@ export function Login() {
                     type="submit"
                     className="flex-1 rounded-[10px] !h-[52px]"
                     loading={loading}
+                    suppressHydrationWarning
                   >
                     {t('sign_in_1', 'Sign in')}
                   </Button>
                 </div>
-                <p className="mt-4 text-sm">
+                <p suppressHydrationWarning className="mt-4 text-sm">
                   {t('don_t_have_an_account', "Don't Have An Account?")}&nbsp;
-                  <Link href="/auth" className="underline cursor-pointer">
+                  <Link suppressHydrationWarning href="/auth" className="underline cursor-pointer">
                     {t('sign_up', 'Sign Up')}
                   </Link>
                 </p>
-                <p className="mt-4 text-sm">
+                <p suppressHydrationWarning className="mt-4 text-sm">
                   <Link
+                    suppressHydrationWarning
                     href="/auth/forgot"
                     className="underline hover:font-bold cursor-pointer"
                   >

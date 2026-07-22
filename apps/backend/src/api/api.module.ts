@@ -45,7 +45,7 @@ import { WalletProvider } from '@gitroom/backend/services/auth/providers/wallet.
 import { OauthProvider } from '@gitroom/backend/services/auth/providers/oauth.provider';
 import { PublishingAgentController } from '@gitroom/backend/api/routes/publishing-agent.controller';
 import { PublishingAgentModule } from '@gitroom/nestjs-libraries/publishing-agent/publishing-agent.module';
-
+import { AutomationController } from '@gitroom/backend/api/routes/automation.controller';
 
 const authenticatedController = [
   UsersController,
@@ -68,6 +68,7 @@ const authenticatedController = [
   AnnouncementsController,
   AdminController,
   PublishingAgentController,
+  AutomationController,
 ];
 @Module({
   imports: [UploadModule, PublishingAgentModule],

@@ -147,14 +147,14 @@ export function RegisterAfter({
   };
   return (
     <FormProvider {...form}>
-      <form className="flex-1 flex" onSubmit={form.handleSubmit(onSubmit)}>
-        <div className="flex flex-col flex-1">
-          <div>
-            <h1 className="text-[40px] font-[500] -tracking-[0.8px] text-start cursor-pointer">
+      <form suppressHydrationWarning className="flex-1 flex" onSubmit={form.handleSubmit(onSubmit)}>
+        <div suppressHydrationWarning className="flex flex-col flex-1">
+          <div suppressHydrationWarning>
+            <h1 suppressHydrationWarning className="text-[40px] font-[500] -tracking-[0.8px] text-start cursor-pointer">
               {t('sign_up', 'Sign Up')}
             </h1>
           </div>
-          <div className="text-[14px] mt-[32px] mb-[12px]">
+          <div suppressHydrationWarning className="text-[14px] mt-[32px] mb-[12px]">
             {t('continue_with', 'Continue With')}
           </div>
           <div className="flex flex-col">
@@ -178,7 +178,7 @@ export function RegisterAfter({
                 <div
                   className={`absolute z-[1] justify-center items-center w-full start-0 -top-[4px] flex`}
                 >
-                  <div className="px-[16px]">{t('or', 'or')}</div>
+                  <div suppressHydrationWarning className="px-[16px]">{t('or', 'or')}</div>
                 </div>
               </div>
             )}
@@ -212,13 +212,14 @@ export function RegisterAfter({
                   placeholder={t('label_company', 'Company')}
                 />
               </div>
-              <div className={clsx('text-[12px]')}>
+              <div suppressHydrationWarning className={clsx('text-[12px]')}>
                 {t(
                   'by_registering_you_agree_to_our',
                   'By registering you agree to our'
                 )}
                 &nbsp;
                 <a
+                  suppressHydrationWarning
                   href={`https://postiz.com/terms`}
                   className="underline hover:font-bold"
                   rel="nofollow"
@@ -228,6 +229,7 @@ export function RegisterAfter({
                 &nbsp;
                 {t('and', 'and')}&nbsp;
                 <a
+                  suppressHydrationWarning
                   href={`https://postiz.com/privacy`}
                   rel="nofollow"
                   className="underline hover:font-bold"
@@ -239,6 +241,7 @@ export function RegisterAfter({
               <div className="text-center mt-6">
                 <div className="w-full flex">
                   <Button
+                    suppressHydrationWarning
                     type="submit"
                     className="flex-1 rounded-[10px] !h-[52px]"
                     loading={loading}
@@ -246,10 +249,11 @@ export function RegisterAfter({
                     {t('create_account', 'Create Account')}
                   </Button>
                 </div>
-                <p className="mt-4 text-sm">
+                <p suppressHydrationWarning className="mt-4 text-sm">
                   {t('already_have_an_account', 'Already Have An Account?')}
                   &nbsp;
                   <Link
+                    suppressHydrationWarning
                     href="/auth/login"
                     className="underline  cursor-pointer"
                   >

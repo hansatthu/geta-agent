@@ -4,6 +4,7 @@ import random
 import json
 import traceback
 from datetime import datetime
+import argparse
 from playwright.sync_api import sync_playwright
 
 # Nội dung bài đăng mặc định (fallback nếu không chạy chiến dịch tùy chọn)
@@ -22,6 +23,10 @@ def random_delay(min_sec=2, max_sec=5):
     time.sleep(random.uniform(min_sec, max_sec))
 
 def run(playwright):
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--urls", type=str, help="JSON list of URLs to post to")
+    args, unknown = parser.parse_known_args()
+
     script_dir = os.path.dirname(os.path.abspath(__file__))
     config_file_path = os.path.join(script_dir, "campaign_config.json")
     
@@ -32,7 +37,13 @@ def run(playwright):
     image_file = None
     groups = []
     
-    if os.path.exists(config_file_path):
+    if args.urls:
+        try:
+            groups = json.loads(args.urls)
+            print(f"📖 Sử dụng danh sách {len(groups)} group được truyền từ UI.")
+        except Exception as e:
+            print(f"❌ Lỗi parse danh sách URLs: {e}")
+    elif os.path.exists(config_file_path):
         print(f"📖 Tìm thấy file cấu hình chiến dịch: {config_file_path}")
         try:
             with open(config_file_path, "r", encoding="utf-8") as f:

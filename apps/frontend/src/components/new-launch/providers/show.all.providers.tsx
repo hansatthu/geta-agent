@@ -75,6 +75,10 @@ export const Providers = [
     component: FacebookProvider,
   },
   {
+    identifier: 'facebook_group',
+    component: FacebookProvider,
+  },
+  {
     identifier: 'instagram',
     component: InstagramProvider,
   },

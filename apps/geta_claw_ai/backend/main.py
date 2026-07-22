@@ -28,11 +28,11 @@ app.add_middleware(
 from fastapi.staticfiles import StaticFiles
 
 # Äáº£m báº£o cÃ¡c thÆ° má»¥c static tá»“n táº¡i trÆ°á»›c khi mount
-os.makedirs("/app/scripts/content", exist_ok=True)
-os.makedirs("/app/scripts/images", exist_ok=True)
+os.makedirs("D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts/content", exist_ok=True)
+os.makedirs("D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts/images", exist_ok=True)
 
-app.mount("/static/content", StaticFiles(directory="/app/scripts/content"), name="content")
-app.mount("/static/images", StaticFiles(directory="/app/scripts/images"), name="images")
+app.mount("/static/content", StaticFiles(directory="D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts/content"), name="content")
+app.mount("/static/images", StaticFiles(directory="D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts/images"), name="images")
 
 # Redis configuration for Idempotency
 REDIS_URL = os.getenv("REDIS_URL", "redis://redis:6379/0")
@@ -758,7 +758,7 @@ def get_active_profile():
 @app.get("/api/facebook/groups")
 def get_facebook_groups():
     """Äá»c danh sÃ¡ch link group tá»« target_groups.txt."""
-    file_path = "/app/scripts/target_groups.txt"
+    file_path = "D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts/target_groups.txt"
     try:
         if os.path.exists(file_path):
             with open(file_path, "r", encoding="utf-8") as f:
@@ -771,7 +771,7 @@ def get_facebook_groups():
 @app.post("/api/facebook/groups")
 def save_facebook_groups(payload: SaveGroupsRequest):
     """LÆ°u danh sÃ¡ch link group vÃ o target_groups.txt."""
-    file_path = "/app/scripts/target_groups.txt"
+    file_path = "D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts/target_groups.txt"
     try:
         with open(file_path, "w", encoding="utf-8") as f:
             f.write(payload.groups)
@@ -830,7 +830,7 @@ def stop_tasks():
                         celery_app.control.revoke(t.get("id"), terminate=True)
                         revoked_count += 1
                         
-        log_file_path = "/app/scripts/joined_log.txt"
+        log_file_path = "D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts/joined_log.txt"
         if os.path.exists(log_file_path):
             with open(log_file_path, "a", encoding="utf-8") as lf:
                 import time
@@ -843,7 +843,7 @@ def stop_tasks():
 @app.get("/api/facebook/logs")
 def get_facebook_logs():
     """Äá»c 100 dÃ²ng log má»›i nháº¥t tá»« joined_log.txt."""
-    file_path = "/app/scripts/joined_log.txt"
+    file_path = "D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts/joined_log.txt"
     try:
         if os.path.exists(file_path):
             with open(file_path, "r", encoding="utf-8") as f:
@@ -873,7 +873,7 @@ def trigger_group_crawler(payload: CrawlRequest):
 @app.get("/api/facebook/crawled-groups")
 def get_crawled_groups(keyword: str = None):
     """Äá»c dá»¯ liá»‡u káº¿t quáº£ cÃ o nhÃ³m tá»« crawled_groups.json."""
-    file_path = "/app/scripts/crawled_groups.json"
+    file_path = "D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts/crawled_groups.json"
     try:
         if os.path.exists(file_path):
             with open(file_path, "r", encoding="utf-8") as f:
@@ -889,12 +889,44 @@ def get_crawled_groups(keyword: str = None):
                 return {"status": "success", "data": [], "keywords": []}
         return {"status": "success", "data": [], "keywords": []}
     except Exception as e:
-        raise HTTPException(status_code=500, detail=f"Lá»—i Ä‘á»c káº¿t quáº£ cÃ o: {str(e)}")
+        raise HTTPException(status_code=500, detail=f"Lá»—i Ä‘á» c káº¿t quáº£ cÃ o: {str(e)}")
+
+@app.get("/api/facebook/joined-groups")
+def get_joined_groups():
+    """Đọc dữ liệu kết quả nhóm đã join từ joined_groups.json."""
+    file_path = "D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts/joined_groups.json"
+    try:
+        if os.path.exists(file_path):
+            with open(file_path, "r", encoding="utf-8") as f:
+                data = json.load(f)
+            if isinstance(data, list):
+                return {"status": "success", "data": data}
+        return {"status": "success", "data": []}
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=f"Lỗi đọc kết quả joined: {str(e)}")
+
+@app.post("/api/facebook/run-fetch-joined-groups")
+def trigger_fetch_joined_groups():
+    """Kích hoạt Celery task lấy nhóm đã tham gia."""
+    try:
+        celery_app.send_task("tasks.run_fetch_joined_groups_task")
+        return {"status": "success", "message": "Đã kích hoạt quét danh sách nhóm đã tham gia!"}
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=f"Lỗi kích hoạt task: {str(e)}")
+
+@app.post("/api/facebook/run-group-poster-selected")
+def trigger_group_poster_selected(payload: ImportGroupsRequest):
+    """Kích hoạt Celery task đăng bài vào các nhóm ĐƯỢC CHỌN."""
+    try:
+        celery_app.send_task("tasks.run_group_auto_poster_selected_task", args=[payload.urls])
+        return {"status": "success", "message": f"Đã kích hoạt đăng bài tự động vào {len(payload.urls)} nhóm được chọn!"}
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=f"Lỗi kích hoạt task: {str(e)}")
 
 @app.post("/api/facebook/import-groups")
 def import_groups(payload: ImportGroupsRequest):
-    """Ná»‘i (import) danh sÃ¡ch link nhÃ³m Ä‘Æ°á»£c chá»n vÃ o target_groups.txt."""
-    file_path = "/app/scripts/target_groups.txt"
+    """Ná»‘i (import) danh sÃ¡ch link nhÃ³m Ä‘Æ°á»£c chá» n vÃ o target_groups.txt."""
+    file_path = "D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts/target_groups.txt"
     try:
         existing_groups = set()
         if os.path.exists(file_path):
@@ -950,8 +982,8 @@ class GenerateContentRequest(BaseModel):
 @app.get("/api/facebook/library")
 def get_library():
     """Láº¥y danh sÃ¡ch cÃ¡c bÃ i viáº¿t & áº£nh Ä‘Ã£ lÆ°u trong thÆ° viá»‡n."""
-    content_dir = "/app/scripts/content"
-    images_dir = "/app/scripts/images"
+    content_dir = "D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts/content"
+    images_dir = "D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts/images"
     try:
         contents = []
         images = []
@@ -980,7 +1012,7 @@ def get_library():
 @app.delete("/api/facebook/library/content/{filename}")
 def delete_library_content(filename: str):
     """XÃ³a má»™t bÃ i viáº¿t khá»i thÆ° viá»‡n."""
-    file_path = os.path.join("/app/scripts/content", filename)
+    file_path = os.path.join("D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts/content", filename)
     try:
         if ".." in filename or filename.startswith("/"):
             raise HTTPException(status_code=400, detail="TÃªn file khÃ´ng há»£p lá»‡.")
@@ -994,7 +1026,7 @@ def delete_library_content(filename: str):
 @app.delete("/api/facebook/library/image/{filename}")
 def delete_library_image(filename: str):
     """XÃ³a má»™t áº£nh khá»i thÆ° viá»‡n."""
-    file_path = os.path.join("/app/scripts/images", filename)
+    file_path = os.path.join("D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts/images", filename)
     try:
         if ".." in filename or filename.startswith("/"):
             raise HTTPException(status_code=400, detail="TÃªn file khÃ´ng há»£p lá»‡.")
@@ -1110,9 +1142,9 @@ def upload_content_manual(payload: UploadContentRequest):
     """LÆ°u bÃ i viáº¿t nháº­p tay vÃ o thÆ° viá»‡n."""
     timestamp = int(time.time())
     filename = f"manual_input_{timestamp}.txt"
-    file_path = os.path.join("/app/scripts/content", filename)
+    file_path = os.path.join("D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts/content", filename)
     try:
-        os.makedirs("/app/scripts/content", exist_ok=True)
+        os.makedirs("D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts/content", exist_ok=True)
         with open(file_path, "w", encoding="utf-8") as f:
             f.write(payload.content)
         return {"status": "success", "filename": filename}
@@ -1124,9 +1156,9 @@ def save_library_content(payload: UploadContentRequest, filename: str):
     """Cáº­p nháº­t ná»™i dung cá»§a má»™t bÃ i viáº¿t cá»¥ thá»ƒ trong thÆ° viá»‡n."""
     if ".." in filename or filename.startswith("/"):
         raise HTTPException(status_code=400, detail="TÃªn file khÃ´ng há»£p lá»‡.")
-    file_path = os.path.join("/app/scripts/content", filename)
+    file_path = os.path.join("D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts/content", filename)
     try:
-        os.makedirs("/app/scripts/content", exist_ok=True)
+        os.makedirs("D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts/content", exist_ok=True)
         with open(file_path, "w", encoding="utf-8") as f:
             f.write(payload.content)
         return {"status": "success", "message": "ÄÃ£ cáº­p nháº­t bÃ i viáº¿t thÃ nh cÃ´ng!"}
@@ -1139,9 +1171,9 @@ async def upload_image_manual(file: UploadFile = File(...)):
     timestamp = int(time.time())
     ext = os.path.splitext(file.filename)[1].lower() or ".jpg"
     filename = f"manual_upload_{timestamp}{ext}"
-    file_path = os.path.join("/app/scripts/images", filename)
+    file_path = os.path.join("D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts/images", filename)
     try:
-        os.makedirs("/app/scripts/images", exist_ok=True)
+        os.makedirs("D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts/images", exist_ok=True)
         with open(file_path, "wb") as buffer:
             shutil.copyfileobj(file.file, buffer)
         return {"status": "success", "filename": filename}
@@ -1158,8 +1190,8 @@ def run_campaign(payload: CampaignRequest):
         if payload.content_source == "manual":
             timestamp = int(time.time())
             content_file = f"manual_input_{timestamp}.txt"
-            file_path = os.path.join("/app/scripts/content", content_file)
-            os.makedirs("/app/scripts/content", exist_ok=True)
+            file_path = os.path.join("D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts/content", content_file)
+            os.makedirs("D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts/content", exist_ok=True)
             with open(file_path, "w", encoding="utf-8") as f:
                 f.write(payload.content_text)
                 
@@ -1197,7 +1229,7 @@ def trigger_market_research(payload: ResearchRequest):
 @app.get("/api/facebook/research-results")
 def get_research_results():
     """Äá»c dá»¯ liá»‡u káº¿t quáº£ nghiÃªn cá»©u thá»‹ trÆ°á»ng má»›i nháº¥t."""
-    file_path = "/app/scripts/research_results.json"
+    file_path = "D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts/research_results.json"
     try:
         if os.path.exists(file_path):
             with open(file_path, "r", encoding="utf-8") as f:
@@ -1210,7 +1242,7 @@ def get_research_results():
 @app.get("/api/facebook/research-history")
 def get_research_history():
     """Danh sÃ¡ch cÃ¡c cuá»™c nghiÃªn cá»©u thá»‹ trÆ°á»ng Ä‘Ã£ lÆ°u."""
-    history_dir = "/app/scripts/research_history"
+    history_dir = "D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts/research_history"
     history_list = []
     try:
         if os.path.exists(history_dir):
@@ -1239,13 +1271,13 @@ def get_specific_research_results(filename: str):
     """Äá»c káº¿t quáº£ nghiÃªn cá»©u cá»¥ thá»ƒ tá»« lá»‹ch sá»­."""
     if ".." in filename or "/" in filename or "\\" in filename:
         raise HTTPException(status_code=400, detail="TÃªn tá»‡p khÃ´ng há»£p lá»‡")
-    file_path = f"/app/scripts/research_history/{filename}"
+    file_path = f"D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts/research_history/{filename}"
     try:
         if os.path.exists(file_path):
             with open(file_path, "r", encoding="utf-8") as f:
                 data = json.load(f)
             try:
-                main_path = "/app/scripts/research_results.json"
+                main_path = "D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts/research_results.json"
                 with open(main_path, "w", encoding="utf-8") as f:
                     json.dump(data, f, ensure_ascii=False, indent=4)
             except Exception:
@@ -1263,11 +1295,11 @@ def save_research_results(filename: str, payload: SaveResearchRequest):
     """LÆ°u vÃ  ghi Ä‘Ã¨ káº¿t quáº£ nghiÃªn cá»©u khi ngÆ°á»i dÃ¹ng chá»‰nh sá»­a."""
     if ".." in filename or "/" in filename or "\\" in filename:
         raise HTTPException(status_code=400, detail="TÃªn tá»‡p khÃ´ng há»£p lá»‡")
-    file_path = f"/app/scripts/research_history/{filename}"
+    file_path = f"D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts/research_history/{filename}"
     try:
         with open(file_path, "w", encoding="utf-8") as f:
             json.dump(payload.data, f, ensure_ascii=False, indent=4)
-        main_path = "/app/scripts/research_results.json"
+        main_path = "D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts/research_results.json"
         with open(main_path, "w", encoding="utf-8") as f:
             json.dump(payload.data, f, ensure_ascii=False, indent=4)
         return {"status": "success", "message": "ÄÃ£ lÆ°u chá»‰nh sá»­a thÃ nh cÃ´ng!"}
@@ -1279,7 +1311,7 @@ def delete_research_results(filename: str):
     """XÃ³a tá»‡p nghiÃªn cá»©u khá»i lá»‹ch sá»­."""
     if ".." in filename or "/" in filename or "\\" in filename:
         raise HTTPException(status_code=400, detail="TÃªn tá»‡p khÃ´ng há»£p lá»‡")
-    file_path = f"/app/scripts/research_history/{filename}"
+    file_path = f"D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts/research_history/{filename}"
     try:
         if os.path.exists(file_path):
             os.remove(file_path)
@@ -1305,7 +1337,7 @@ def trigger_export_to_zalo_crm(payload: ExportCRMRequest):
 def get_posted_links():
     """Láº¥y danh sÃ¡ch cÃ¡c link Ä‘Ã£ Ä‘Äƒng thÃ nh cÃ´ng."""
     import os, json
-    posted_links_file = "/app/scripts/posted_links.json"
+    posted_links_file = "D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts/posted_links.json"
     if os.path.exists(posted_links_file):
         try:
             with open(posted_links_file, "r", encoding="utf-8") as f:

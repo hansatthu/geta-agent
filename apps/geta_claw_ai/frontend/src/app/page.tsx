@@ -10,7 +10,7 @@ import {
   Link, ExternalLink, Activity, Package, DollarSign, Globe, TrendingUp, Settings, Send, Search, 
   RefreshCw, AlertCircle, Plus, ClipboardList, User, Image as ImageIcon, 
   FileText, CheckSquare, Square, Eye 
-, Zap} from 'lucide-react';
+, Zap, Users} from 'lucide-react';
 
 
 const originalFetch = globalThis.fetch;
@@ -48,7 +48,7 @@ const FACEBOOK_PAGES = [
 export default function Dashboard() {
   const { t, i18n } = useTranslation();
   const [activeTab, setActiveTab] = useState<'dashboard' | 'facebook' | 'research'>('dashboard');
-  const [fbSubTab, setFbSubTab] = useState<'content' | 'group' | 'campaign'>('content');
+  const [fbSubTab, setFbSubTab] = useState<'content' | 'group' | 'campaign' | 'joined'>('content');
   const [isInitialized, setIsInitialized] = useState(false);
   
   // Campaign configurations states
@@ -164,6 +164,12 @@ export default function Dashboard() {
   const [selectedCrawledUrls, setSelectedCrawledUrls] = useState<Set<string>>(new Set());
   const [crawledKeywords, setCrawledKeywords] = useState<string[]>([]);
   const [selectedCrawlKeyword, setSelectedCrawlKeyword] = useState<string>('');
+  
+  // Joined groups state
+  const [joinedGroups, setJoinedGroups] = useState<{name: string, url: string}[]>([]);
+  const [selectedJoinedUrls, setSelectedJoinedUrls] = useState<Set<string>>(new Set());
+  const [isFetchingJoined, setIsFetchingJoined] = useState(false);
+  const [isPostingSelected, setIsPostingSelected] = useState(false);
 
   // Campaign configurations states
   const [contentPrompt, setContentPrompt] = useState<string>('');
@@ -259,6 +265,7 @@ export default function Dashboard() {
       fetchLogs();
       if (showLinks) fetchPostedLinks();
       fetchCrawledGroups();
+      fetchJoinedGroups();
       fetchLibrary();
     }
   }, [activeTab]);
@@ -430,6 +437,69 @@ export default function Dashboard() {
         }
       })
       .catch(err => console.error('Lỗi tải kết quả cào nhóm:', err));
+      })
+      .catch(err => console.error('Lỗi tải kết quả cào nhóm:', err));
+  };
+
+  const fetchJoinedGroups = () => {
+    fetch(`${API_URL}/api/facebook/joined-groups`)
+      .then(res => res.json())
+      .then(data => {
+        if (data.status === 'success') {
+          setJoinedGroups(data.data);
+        }
+      })
+      .catch(err => console.error('Lỗi tải kết quả nhóm đã join:', err));
+  };
+
+  const handleRunFetchJoinedGroups = () => {
+    setIsFetchingJoined(true);
+    fetch(`${API_URL}/api/facebook/run-fetch-joined-groups`, { method: 'POST' })
+      .then(res => res.json())
+      .then(data => {
+        if (data.status === 'success') {
+          showMessage('success', data.message);
+          setTimeout(fetchJoinedGroups, 15000);
+        }
+      })
+      .catch(() => showMessage('error', 'Lỗi kết nối máy chủ.'))
+      .finally(() => setIsFetchingJoined(false));
+  };
+
+  const handleSelectJoined = (url: string) => {
+    const newSelected = new Set(selectedJoinedUrls);
+    if (newSelected.has(url)) {
+      newSelected.delete(url);
+    } else {
+      newSelected.add(url);
+    }
+    setSelectedJoinedUrls(newSelected);
+  };
+
+  const handleSelectAllJoined = () => {
+    if (selectedJoinedUrls.size === joinedGroups.length) {
+      setSelectedJoinedUrls(new Set());
+    } else {
+      setSelectedJoinedUrls(new Set(joinedGroups.map(g => g.url)));
+    }
+  };
+
+  const handleRunGroupPosterSelected = () => {
+    if (selectedJoinedUrls.size === 0) return;
+    setIsPostingSelected(true);
+    fetch(`${API_URL}/api/facebook/run-group-poster-selected`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ urls: Array.from(selectedJoinedUrls) })
+    })
+      .then(res => res.json())
+      .then(data => {
+        if (data.status === 'success') {
+          showMessage('success', data.message);
+        }
+      })
+      .catch(() => showMessage('error', 'Lỗi kết nối máy chủ.'))
+      .finally(() => setIsPostingSelected(false));
   };
 
   const fetchLibrary = () => {
@@ -1207,6 +1277,13 @@ export default function Dashboard() {
                 Quản Lý Group
               </button>
               <button 
+                onClick={() => setFbSubTab('joined')}
+                className={`px-5 py-2.5 rounded-lg text-sm font-bold transition-all flex items-center gap-2 ${fbSubTab === 'joined' ? 'bg-white text-blue-600 shadow-sm' : 'text-slate-500 hover:text-slate-700 hover:bg-slate-200/50'}`}
+              >
+                <Users size={16} />
+                Đã Tham Gia
+              </button>
+              <button 
                 onClick={() => setFbSubTab('campaign')}
                 className={`px-5 py-2.5 rounded-lg text-sm font-bold transition-all flex items-center gap-2 ${fbSubTab === 'campaign' ? 'bg-white text-blue-600 shadow-sm' : 'text-slate-500 hover:text-slate-700 hover:bg-slate-200/50'}`}
               >
@@ -1550,6 +1627,79 @@ export default function Dashboard() {
                   </div>
                 </div>
               )}
+
+                {/* Joined Groups Results Table */}
+                {fbSubTab === 'joined' && (
+                  <div className="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm space-y-4">
+                    <div className="flex justify-between items-center">
+                      <h3 className="text-sm font-bold text-slate-800">
+                        Danh sách nhóm đã tham gia ({joinedGroups.length} nhóm):
+                      </h3>
+                      <div className="flex gap-2">
+                        <button 
+                          onClick={handleRunFetchJoinedGroups}
+                          disabled={isFetchingJoined}
+                          className="px-3 py-1.5 bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs rounded-lg transition-colors font-medium border border-slate-200 flex items-center gap-1"
+                        >
+                          {isFetchingJoined ? <RefreshCw className="animate-spin" size={14} /> : <RefreshCw size={14} />}
+                          <span>Làm mới danh sách</span>
+                        </button>
+                        <button 
+                          onClick={handleSelectAllJoined}
+                          className="px-3 py-1.5 bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs rounded-lg transition-colors font-medium border border-slate-200"
+                        >
+                          {selectedJoinedUrls.size === joinedGroups.length && joinedGroups.length > 0 ? 'Bỏ chọn hết' : 'Chọn hết'}
+                        </button>
+                        <button 
+                          onClick={handleRunGroupPosterSelected}
+                          disabled={selectedJoinedUrls.size === 0 || isPostingSelected}
+                          className="px-3 py-1.5 bg-blue-600 hover:bg-blue-500 text-white font-bold text-xs rounded-lg transition-colors disabled:opacity-50 flex items-center gap-1 shadow-sm"
+                        >
+                          {isPostingSelected ? <RefreshCw className="animate-spin" size={14} /> : <Send size={14} />}
+                          <span>Đăng bài {selectedJoinedUrls.size} nhóm</span>
+                        </button>
+                      </div>
+                    </div>
+
+                    {joinedGroups.length > 0 ? (
+                      <div className="max-h-96 overflow-y-auto border border-slate-200 rounded-xl">
+                        <table className="w-full text-xs text-left text-slate-500">
+                          <thead className="text-[10px] text-slate-700 uppercase bg-slate-50 sticky top-0 shadow-sm">
+                            <tr>
+                              <th className="p-2.5 w-10 text-center">#</th>
+                              <th className="p-2.5 font-bold">Tên Group</th>
+                            </tr>
+                          </thead>
+                          <tbody className="divide-y divide-slate-100">
+                            {joinedGroups.map((g, idx) => (
+                              <tr key={idx} className="hover:bg-slate-50 transition-colors">
+                                <td className="p-2.5 text-center">
+                                  <input 
+                                    type="checkbox" 
+                                    checked={selectedJoinedUrls.has(g.url)}
+                                    onChange={() => handleSelectJoined(g.url)}
+                                    className="w-4 h-4 accent-blue-600 rounded border-slate-300 bg-white cursor-pointer"
+                                  />
+                                </td>
+                                <td className="p-2.5">
+                                  <a href={g.url} target="_blank" rel="noreferrer" className="font-semibold text-slate-700 hover:text-blue-600 hover:underline inline-flex items-center gap-1">
+                                    {g.name || 'Không rõ tên'} <ExternalLink size={12} className="text-slate-400" />
+                                  </a>
+                                </td>
+                              </tr>
+                            ))}
+                          </tbody>
+                        </table>
+                      </div>
+                    ) : (
+                      <div className="text-center p-8 bg-slate-50 rounded-xl border border-dashed border-slate-200">
+                        <Users size={32} className="mx-auto text-slate-300 mb-3" />
+                        <p className="text-slate-500 text-sm">Chưa có dữ liệu nhóm đã tham gia.</p>
+                        <p className="text-slate-400 text-xs mt-1">Bấm "Làm mới danh sách" để bot lấy dữ liệu mới nhất từ Facebook.</p>
+                      </div>
+                    )}
+                  </div>
+                )}
 
               {/* Logs Card */}
               {fbSubTab === 'campaign' && (

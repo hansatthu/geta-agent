@@ -46,6 +46,7 @@ export class LoadToolsService {
     const aiProvider = isDeepseek ? createOpenAI({
       baseURL: 'https://api.deepseek.com/v1',
       apiKey: process.env.DEEPSEEK_API_KEY,
+      // @ts-ignore - 'compatibility' flag exists in latest ai-sdk but types might be outdated
       compatibility: 'compatible',
     }) : openai;
 

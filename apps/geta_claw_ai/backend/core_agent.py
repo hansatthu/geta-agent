@@ -230,7 +230,7 @@ def run_market_research_tool(query: str) -> str:
 
 
 
-    script_path = "/app/scripts/market_research.py"
+    script_path = "D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts/market_research.py"
 
 
 
@@ -254,7 +254,7 @@ def run_market_research_tool(query: str) -> str:
 
 
 
-        results_file = "/app/scripts/research_results.json"
+        results_file = "D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts/research_results.json"
 
 
 
@@ -346,7 +346,7 @@ def export_leads_to_zalo_crm() -> str:
 
 
 
-    script_path = "/app/scripts/export_to_zalo_crm.py"
+    script_path = "D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts/export_to_zalo_crm.py"
 
 
 
@@ -608,6 +608,35 @@ def submit_blog_task_to_celery(keyword: str, target_site: str = None, source_ima
 
         return f"Lỗi nội bộ khi khởi tạo task: {e}"
 
+@tool
+def delegate_facebook_crawler(keyword: str) -> str:
+    """Giao việc cho Sub-agent mạng xã hội để cào và thu thập danh sách các nhóm Facebook liên quan đến từ khóa."""
+    try:
+        from celery_app import celery_app
+        celery_app.send_task("tasks.run_group_crawler_task", args=[keyword])
+        return f"Đã giao việc cho Sub-agent mạng xã hội: Tiến hành cào các nhóm Facebook với từ khóa '{keyword}' chạy ngầm."
+    except Exception as e:
+        return f"Lỗi khi giao việc cho Sub-agent: {e}"
+
+@tool
+def delegate_facebook_auto_join(keyword: str) -> str:
+    """Giao việc cho Sub-agent mạng xã hội để tự động xin tham gia vào các nhóm Facebook đã cào được theo từ khóa tương ứng."""
+    try:
+        from celery_app import celery_app
+        celery_app.send_task("tasks.run_group_search_join_task", kwargs={"keyword": keyword, "urls": None})
+        return f"Đã giao việc cho Sub-agent mạng xã hội: Tự động tham gia các nhóm Facebook đã cào với từ khóa '{keyword}'."
+    except Exception as e:
+        return f"Lỗi khi giao việc cho Sub-agent: {e}"
+
+@tool
+def delegate_facebook_auto_post() -> str:
+    """Giao việc cho Sub-agent mạng xã hội tự động đăng bài quảng cáo/tuyển dụng vào các nhóm Facebook đã tham gia."""
+    try:
+        from celery_app import celery_app
+        celery_app.send_task("tasks.run_group_auto_poster_task")
+        return f"Đã giao việc cho Sub-agent mạng xã hội: Tự động đăng bài vào các nhóm Facebook."
+    except Exception as e:
+        return f"Lỗi khi giao việc cho Sub-agent: {e}"
 @tool
 
 
@@ -902,7 +931,13 @@ QUY TẮC CỰC KỲ QUAN TRỌNG:
 
 9. Nếu người dùng yêu cầu làm video TikTok (Faceless) về một chủ đề nào đó -> dùng công cụ `create_faceless_tiktok`. Cố gắng trích xuất số giây nếu người dùng có yêu cầu (ví dụ: '15s', '60 giây').
 
-10. Nếu người dùng chỉ hỏi han thông thường hoặc chat xã giao -> trả lời lịch sự không cần gọi công cụ.
+10. Nếu người dùng yêu cầu cào/tìm kiếm các nhóm Facebook theo từ khóa -> dùng công cụ `delegate_facebook_crawler`.
+
+11. Nếu người dùng yêu cầu tham gia (join) vào các nhóm Facebook đã cào được -> dùng công cụ `delegate_facebook_auto_join`.
+
+12. Nếu người dùng yêu cầu tự động đăng bài (post) vào các nhóm Facebook -> dùng công cụ `delegate_facebook_auto_post`.
+
+13. Nếu người dùng chỉ hỏi han thông thường hoặc chat xã giao -> trả lời lịch sự không cần gọi công cụ.
 
 """
 
@@ -920,7 +955,7 @@ QUY TẮC CỰC KỲ QUAN TRỌNG:
 
 
 
-    agent_tools = [search_local_inventory, run_market_research_tool, export_leads_to_zalo_crm, get_cron_jobs_status, toggle_cron_job, write_blog_now, create_faceless_tiktok]
+    agent_tools = [search_local_inventory, run_market_research_tool, export_leads_to_zalo_crm, get_cron_jobs_status, toggle_cron_job, write_blog_now, create_faceless_tiktok, delegate_facebook_crawler, delegate_facebook_auto_join, delegate_facebook_auto_post]
 
 
 
