@@ -14,5 +14,9 @@
   },
   "keywords": [],
   "author": "",
-  "license": "ISC"
+  "license": "ISC",
+  "dependencies": {
+    "i18next": "^25.2.1",
+    "react-i18next": "^15.5.2"
+  }
 }

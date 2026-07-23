@@ -444,7 +444,7 @@ export const ManageModal: FC<AddEditModalProps> = (props) => {
     try {
       const allValues = await ref.current.getAllValues();
       const content = allValues[0]?.values?.[0]?.content || '';
-      const profileId = selectedIntegrations[0]?.id || 'default_profile';
+      const profileId = (selectedIntegrations[0] as any)?.id || 'default_profile';
       
       const res = await window.fetch('http://localhost:8000/api/facebook/run-group-poster-selected', {
         method: 'POST',

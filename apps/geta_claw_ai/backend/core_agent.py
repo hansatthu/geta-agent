@@ -23,6 +23,7 @@ from typing import List, Dict, Any
 
 
 from langchain_google_genai import ChatGoogleGenerativeAI
+import requests
 
 
 
@@ -790,8 +791,81 @@ def create_faceless_tiktok(topic: str, duration_seconds: int = 30) -> str:
 
 
 
+@tool
+def generate_social_post(page_name: str) -> str:
+    """Sinh nội dung bài đăng Facebook bằng AI (Gemini)."""
+    keys = get_gemini_keys()
+    api_key = keys[0] if keys else None
+    if not api_key:
+        return "Xin chào các bạn! Chúc một ngày tốt lành từ " + page_name
+        
+    try:
+        llm_instance = ChatGoogleGenerativeAI(
+            model="gemini-2.5-flash",
+            temperature=0.7,
+            google_api_key=api_key
+        )
+        sys_prompt = f"Bạn là chuyên gia Content Marketing của Fanpage '{page_name}'. Hãy viết một bài đăng Facebook ngắn gọn (dưới 150 chữ), thu hút, có chứa emoji. Đừng dùng hashtag quá nhiều."
+        msg = HumanMessage(content="Viết một bài đăng tương tác hoặc giới thiệu sản phẩm thật hấp dẫn hôm nay.")
+        
+        response = llm_instance.invoke([SystemMessage(content=sys_prompt), msg])
+        return response.content
+    except Exception as e:
+        return f"Chào ngày mới cùng {page_name}! Đừng quên ủng hộ chúng mình nhé ❤️"
 
+@tool
+def generate_comment_reply(comment_text: str, page_name: str) -> str:
+    """Sinh câu trả lời comment của khách hàng bằng AI (Gemini)."""
+    keys = get_gemini_keys()
+    api_key = keys[0] if keys else None
+    if not api_key:
+        return "Cảm ơn bạn đã quan tâm! Vui lòng inbox fanpage để được hỗ trợ nhé."
+        
+    try:
+        llm_instance = ChatGoogleGenerativeAI(
+            model="gemini-2.5-flash",
+            temperature=0.5,
+            google_api_key=api_key
+        )
+        sys_prompt = f"Bạn là CSKH thân thiện của Fanpage '{page_name}'. Khách hàng vừa bình luận trên trang của bạn."
+        msg = HumanMessage(content=f"Bình luận của khách: '{comment_text}'. Hãy viết một câu trả lời ngắn gọn (1-2 câu), lịch sự và thân thiện.")
+        
+        response = llm_instance.invoke([SystemMessage(content=sys_prompt), msg])
+        return response.content
+    except Exception as e:
+        return "Dạ admin đây ạ, cảm ơn bạn nhiều nhé ❤️"
 
+@tool
+def post_to_facebook(page_id: str, token: str, message: str) -> str:
+    """Đăng bài lên Facebook Page qua Graph API."""
+    url = f"https://graph.facebook.com/v19.0/{page_id}/feed"
+    payload = {
+        "message": message,
+        "access_token": token
+    }
+    try:
+        res = requests.post(url, data=payload)
+        res.raise_for_status()
+        return f"Đăng bài thành công: {res.json()}"
+    except Exception as e:
+        err_msg = e.response.text if hasattr(e, 'response') and e.response else str(e)
+        return f"Failed to post to facebook page {page_id}: {err_msg}"
+
+@tool
+def reply_to_facebook_comment(comment_id: str, token: str, message: str) -> str:
+    """Trả lời một bình luận cụ thể trên Facebook qua Graph API."""
+    url = f"https://graph.facebook.com/v19.0/{comment_id}/comments"
+    payload = {
+        "message": message,
+        "access_token": token
+    }
+    try:
+        res = requests.post(url, data=payload)
+        res.raise_for_status()
+        return f"Trả lời comment thành công: {res.json()}"
+    except Exception as e:
+        err_msg = e.response.text if hasattr(e, 'response') and e.response else str(e)
+        return f"Failed to reply to comment {comment_id}: {err_msg}"
 
 
 def get_state(session_id: str) -> List[Any]:
@@ -1044,7 +1118,14 @@ QUY TẮC CỰC KỲ QUAN TRỌNG:
 
 13. Nếu người dùng yêu cầu kiểm tra báo cáo, tình hình hoạt động, tiến độ làm việc của các sub-agent (công nhân, bot đăng bài) -> dùng công cụ `get_subagent_reports`.
 
-14. Nếu người dùng chỉ hỏi han thông thường hoặc chat xã giao -> trả lời lịch sự không cần gọi công cụ.
+14. Nếu người dùng yêu cầu kiểm tra báo cáo, tình hình hoạt động, tiến độ làm việc của các sub-agent (công nhân, bot đăng bài) -> dùng công cụ `get_subagent_reports`.
+
+15. Nếu người dùng yêu cầu soạn bài đăng mạng xã hội -> dùng `generate_social_post`.
+16. Nếu người dùng yêu cầu soạn câu trả lời bình luận -> dùng `generate_comment_reply`.
+17. Nếu người dùng yêu cầu đăng bài trực tiếp lên Facebook -> dùng `post_to_facebook`. Cần hỏi người dùng về page_id và token nếu chưa có.
+18. Nếu người dùng yêu cầu trả lời bình luận trực tiếp trên Facebook -> dùng `reply_to_facebook_comment`.
+
+19. Nếu người dùng chỉ hỏi han thông thường hoặc chat xã giao -> trả lời lịch sự không cần gọi công cụ.
 
 """
 
@@ -1062,7 +1143,7 @@ QUY TẮC CỰC KỲ QUAN TRỌNG:
 
 
 
-    agent_tools = [search_local_inventory, run_market_research_tool, export_leads_to_zalo_crm, get_cron_jobs_status, toggle_cron_job, write_blog_now, create_faceless_tiktok, delegate_facebook_crawler, delegate_facebook_auto_join, delegate_facebook_auto_post, mass_post_facebook_groups, get_subagent_reports]
+    agent_tools = [search_local_inventory, run_market_research_tool, export_leads_to_zalo_crm, get_cron_jobs_status, toggle_cron_job, write_blog_now, create_faceless_tiktok, delegate_facebook_crawler, delegate_facebook_auto_join, delegate_facebook_auto_post, mass_post_facebook_groups, get_subagent_reports, generate_social_post, generate_comment_reply, post_to_facebook, reply_to_facebook_comment]
 
 
 

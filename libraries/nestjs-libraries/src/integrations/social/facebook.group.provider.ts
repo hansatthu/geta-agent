@@ -13,7 +13,7 @@ import { FacebookDto } from '@gitroom/nestjs-libraries/dtos/posts/providers-sett
 export class FacebookGroupProvider extends SocialAbstract implements SocialProvider {
   identifier = 'facebook_group';
   name = 'FB Group (Bot)';
-  isBetweenSteps = false;
+  isBetweenSteps = true;
   scopes = [];
   editor = 'normal' as const;
   dto = FacebookDto;
@@ -41,6 +41,23 @@ export class FacebookGroupProvider extends SocialAbstract implements SocialProvi
       name: '',
       picture: '',
       username: '',
+    };
+  }
+
+  async getPages(id: string) {
+    return [];
+  }
+
+  async fetchPageInformation(accessToken: string, data: any) {
+    const url = data?.url || 'group';
+    const pageName = data?.pageName || '';
+    
+    return {
+      id: url,
+      name: url.split('/').filter(Boolean).pop() || 'Facebook Group',
+      access_token: pageName ? `page:${pageName}` : 'bot_token',
+      picture: 'https://upload.wikimedia.org/wikipedia/commons/b/b8/2021_Facebook_icon.svg',
+      username: url,
     };
   }
 
@@ -87,13 +104,21 @@ export class FacebookGroupProvider extends SocialAbstract implements SocialProvi
     const pythonBackendUrl = process.env.AUTO_TOOL_URL || 'http://localhost:8000';
     
     const responses: PostResponse[] = [];
+    
+    let pageName = '';
+    let profileType = 'user';
+    if (accessToken.startsWith('page:')) {
+      pageName = accessToken.replace('page:', '');
+      profileType = 'page';
+    }
+
     for (const post of postDetails) {
       const payload = {
         group_url: id,
         content: post.message,
         image_url: post.media?.length ? post.media[0].path : null,
-        profile_type: 'user', 
-        page_name: '',
+        profile_type: profileType, 
+        page_name: pageName,
       };
 
       try {

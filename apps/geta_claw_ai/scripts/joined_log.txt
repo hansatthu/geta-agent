@@ -1888,3 +1888,315 @@ Nhật ký chạy được lưu tại: D:\Cong_Tu_Vinh_Long\postiz-app\apps\geta
 ℹ️ Đã đóng tab tự động hóa.
 
 [2026-07-22 17:33:33] === FINISHED GROUP SEARCH & JOIN TASK ===
+
+[2026-07-23 11:30:27] === STARTING GROUP SEARCH & JOIN TASK ===
+👉 Đang cố gắng kết nối tới trình duyệt Chrome ở 127.0.0.1:9222...
+✅ Kết nối Chrome THÀNH CÔNG!
+📂 Lọc danh sách nhóm cho từ khóa: 'ly nhựa'
+📂 Đã đọc danh sách nhóm. Tìm thấy 75 nhóm.
+🔍 Đang quét danh sách các nhóm bạn đã tham gia từ trước...
+✅ Đã phát hiện 11 nhóm bạn đã tham gia trên Facebook.
+⏭️ Bỏ qua nhóm đã tham gia (phát hiện nhanh trước): UnreadVIỆC LÀM TRẢNG BÀNG TÂY NINH has 3 new posts.9m (https://www.facebook.com/groups/1068909688587181/)
+📝 Sau khi lọc nhanh, còn lại 74/75 nhóm chưa tham gia.
+
+👉 [1/74] Đang truy cập nhóm: 'UnreadYou can now post and comment in HỘI IN LY NHỰA BÌNH DƯƠNG - HỒ CHÍ MINH.4m'
+🔗 URL: https://www.facebook.com/groups/249998187945859/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [2/74] Đang truy cập nhóm: 'UnreadYou can now post and comment in phi nhựa.7m'
+🔗 URL: https://www.facebook.com/groups/183975246265744/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [3/74] Đang truy cập nhóm: 'UnreadYou can now post and comment in Hội nhựa phế liệu Bình Dương.19m'
+🔗 URL: https://www.facebook.com/groups/622623067392244/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [4/74] Đang truy cập nhóm: 'UnreadYou can now post and comment in Ly nhựa, ly giấy, muỗng, ống hút - Bao bì trà sữa, cà phê.29m'
+🔗 URL: https://www.facebook.com/groups/lynhua/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [5/74] Đang truy cập nhóm: 'UnreadSóng Nhựa, Khay Nhựa, Pallet,... has a new post.3m'
+🔗 URL: https://www.facebook.com/groups/616983099565815/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [6/74] Đang truy cập nhóm: 'UnreadLy Nhựa Kim Trang tagged you in a photo in In Ly nhựa bình Tân.32m'
+🔗 URL: https://www.facebook.com/groups/775989539979959/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [7/74] Đang truy cập nhóm: 'Hộp xốp ly nhựa bao bì nhựa dùng 1 lần sỉ số lượng'
+🔗 URL: https://www.facebook.com/groups/2049558025229937/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [8/74] Đang truy cập nhóm: 'Hộp nhựa, ly nhựa dùng 1 lần Bình Dương'
+🔗 URL: https://www.facebook.com/groups/1558689858039122/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [9/74] Đang truy cập nhóm: 'Nhựa Việt Nam'
+🔗 URL: https://www.facebook.com/groups/1012674882650608/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [10/74] Đang truy cập nhóm: 'Mua Bán Nhựa PP , HDPE giá sỉ lẻ toàn quốc'
+🔗 URL: https://www.facebook.com/groups/1162800612527065/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [11/74] Đang truy cập nhóm: 'Ly Nhựa, Ly Giấy, Tô Giấy, Chai Nhựa, Ly Thủy Tinh, Khay Hộp, Muỗng Nhựa'
+🔗 URL: https://www.facebook.com/groups/lynhualygiay/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [12/74] Đang truy cập nhóm: 'Cung cấp - In ấn ly nhựa_cốc giấy CHẤT LƯỢNG toàn quốc.'
+🔗 URL: https://www.facebook.com/groups/964665721625809/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [13/74] Đang truy cập nhóm: 'Mua Bán Nhựa & Máy Nhựa'
+🔗 URL: https://www.facebook.com/groups/2901837893466715/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [14/74] Đang truy cập nhóm: 'HIỆP HỘI NHỰA VIỆT NAM (VPA)'
+🔗 URL: https://www.facebook.com/groups/3565219470186919/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [15/74] Đang truy cập nhóm: 'LY NHỰA,HỘP XỐP,BỌC NILON GIÁ SỈ'
+🔗 URL: https://www.facebook.com/groups/3449275055388090/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [16/74] Đang truy cập nhóm: 'Ly nhựa 700ml Tân Bình'
+🔗 URL: https://www.facebook.com/groups/inlynhua700ml/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [17/74] Đang truy cập nhóm: 'Nhóm mua bán sản phẩm dùng 1 lần: ly nhựa, tô nhựa, ống hút, tô giấ'
+🔗 URL: https://www.facebook.com/groups/1068135602041074/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [18/74] Đang truy cập nhóm: 'DIỄN ĐÀN IN ẤN LY NHỰA'
+🔗 URL: https://www.facebook.com/groups/1753275161480915/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [19/74] Đang truy cập nhóm: 'Ly nhựa, Ly giấy, Màng dập, Ống hút, Tô giấy và bao bì dùng một lần'
+🔗 URL: https://www.facebook.com/groups/thegioilynhua.vn/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [20/74] Đang truy cập nhóm: 'LY NHỰA , LY GIẤY , IN ẤN LOGO , ĐỒ DÙNG 1 LẦN QUẬN 8'
+🔗 URL: https://www.facebook.com/groups/720164462960359/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [21/74] Đang truy cập nhóm: 'hiệp hội gia công sản xuất nhựa toàn quốc - gia công nhựa theo yêu cầu'
+🔗 URL: https://www.facebook.com/groups/708248795620760/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [22/74] Đang truy cập nhóm: 'HỘI NHỰA CÔNG NGHIỆP VIỆT NAM'
+🔗 URL: https://www.facebook.com/groups/1629356797105446/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [23/74] Đang truy cập nhóm: 'Chợ sỉ lẻ ly nhựa , ly giấy , thuỷ tinh , sứ Hải Phòng'
+🔗 URL: https://www.facebook.com/groups/667980393856485/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [24/74] Đang truy cập nhóm: '✅ HIỆP HỘI LY NHỰA PP, PET TPHCM ✅'
+🔗 URL: https://www.facebook.com/groups/918051223357204/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [25/74] Đang truy cập nhóm: 'HIỆP HỘI NHỰA BĂC-TRUNG-NAM'
+🔗 URL: https://www.facebook.com/groups/272925501800540/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [26/74] Đang truy cập nhóm: 'Ly hộp nhựa đồ dùng 1 lần'
+🔗 URL: https://www.facebook.com/groups/494796792066306/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [27/74] Đang truy cập nhóm: 'Nhựa Phế Liệu Hải Phòng'
+🔗 URL: https://www.facebook.com/groups/934510947950197/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [28/74] Đang truy cập nhóm: 'VẬT TƯ NGÀNH NƯỚC - ỐNG NHỰA'
+🔗 URL: https://www.facebook.com/groups/1107455386603080/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [29/74] Đang truy cập nhóm: 'Rổ nhựa -Khay nhựa- Thùng nhựa - Pallet nhựa- Thùng rác nhựa thanh lý'
+🔗 URL: https://www.facebook.com/groups/1060043048373863/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [30/74] Đang truy cập nhóm: 'Hội Nhựa Phế Liệu Miền Bắc'
+🔗 URL: https://www.facebook.com/groups/532304423159401/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [31/74] Đang truy cập nhóm: 'CHỢ MUA BÁN TRAO ĐỔI NHỰA VIỆT NAM UY TÍN'
+🔗 URL: https://www.facebook.com/groups/611273778374533/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [32/74] Đang truy cập nhóm: 'Nhóm mua bán nhựa Nguyên sinh - Nhựa Tái sinh'
+🔗 URL: https://www.facebook.com/groups/1215442158637835/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [33/74] Đang truy cập nhóm: 'MÁY MÓC NGÀNH NHỰA MIỀN NAM'
+🔗 URL: https://www.facebook.com/groups/maymocnganhnhuamiennam/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [34/74] Đang truy cập nhóm: 'mua bán phế liệu nhựa miền Bắc'
+🔗 URL: https://www.facebook.com/groups/587342460038288/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [35/74] Đang truy cập nhóm: 'Khay nhựa, Thùng nhựa, Sóng nhựa, Pallet, Nhựa kỹ thuật...'
+🔗 URL: https://www.facebook.com/groups/1343024366351888/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [36/74] Đang truy cập nhóm: 'Ngành Nhựa TP.HCM - Nguyên Liệu Và Máy Móc Sản Xuất'
+🔗 URL: https://www.facebook.com/groups/861137775226554/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [37/74] Đang truy cập nhóm: 'Chợ Mua Bán Nhựa Phế Liệu Việt Nam ✅'
+🔗 URL: https://www.facebook.com/groups/chomuabannhuaphelieu/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [38/74] Đang truy cập nhóm: 'MUA - BÁN NHỰA PHẾ LIỆU MIỀN BẮC'
+🔗 URL: https://www.facebook.com/groups/335987405899357/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [39/74] Đang truy cập nhóm: 'Mua Bán Phế Liệu Nhựa'
+🔗 URL: https://www.facebook.com/groups/muabanphelieunhua/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [40/74] Đang truy cập nhóm: 'Ly nhựa - In logo, ống hút, bao bì'
+🔗 URL: https://www.facebook.com/groups/lynhuagiare/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [41/74] Đang truy cập nhóm: 'IN LY NHỰA & LY GIẤY'
+🔗 URL: https://www.facebook.com/groups/583883450018577/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [42/74] Đang truy cập nhóm: 'Hội Mua Bán Nhựa Phế Liệu Bình Dương'
+🔗 URL: https://www.facebook.com/groups/2293643007473747/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [43/74] Đang truy cập nhóm: 'Mua Bán Pallet Nhựa Cũ - Mới TPHCM'
+🔗 URL: https://www.facebook.com/groups/muabanpalletnhua/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [44/74] Đang truy cập nhóm: 'Mua Bán Trao Đổi Phế Liệu Bọc Nilong - Hạt Nhựa Miền Nam'
+🔗 URL: https://www.facebook.com/groups/1683102348380712/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [45/74] Đang truy cập nhóm: 'Ống nhựa giá rẻ'
+🔗 URL: https://www.facebook.com/groups/862768664388781/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [46/74] Đang truy cập nhóm: 'máy móc ngành nhựa cũ và mới'
+🔗 URL: https://www.facebook.com/groups/1282207675521346/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [47/74] Đang truy cập nhóm: 'Hội Gia Công Ép_ THổi Nhựa'
+🔗 URL: https://www.facebook.com/groups/2768902006691435/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [48/74] Đang truy cập nhóm: 'Hiệp Hội Nhựa Phế Liệu Toàn Cầu'
+🔗 URL: https://www.facebook.com/groups/647015278700345/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [49/74] Đang truy cập nhóm: 'tank, phi, lu nhựa giá sỉ'
+🔗 URL: https://www.facebook.com/groups/2137326246456932/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [50/74] Đang truy cập nhóm: 'CHỢ PHẾ LIỆU NHỰA ĐÀ NẴNG'
+🔗 URL: https://www.facebook.com/groups/455467245406494/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [51/74] Đang truy cập nhóm: 'Mua bán phế liệu và máy móc ngành nhựa'
+🔗 URL: https://www.facebook.com/groups/164192502166209/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [52/74] Đang truy cập nhóm: 'HỘI CHUYÊN MUA BÁN MÁY MÓC NGÀNH NHỰA CÁC LOẠI'
+🔗 URL: https://www.facebook.com/groups/650916313075304/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [53/74] Đang truy cập nhóm: 'Hiệp Hội Nhựa Hải Phòng (Nhóm Chính)'
+🔗 URL: https://www.facebook.com/groups/436713191658064/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [54/74] Đang truy cập nhóm: 'Mua bán nhựa phế liệu'
+🔗 URL: https://www.facebook.com/groups/686315114821544/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [55/74] Đang truy cập nhóm: 'Hội Những Người Buôn Bán Phế Liệu Ngành Nhựa'
+🔗 URL: https://www.facebook.com/groups/292743238716455/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [56/74] Đang truy cập nhóm: 'Nhựa PP -HĐ Sài Gòn'
+🔗 URL: https://www.facebook.com/groups/1511327602544174/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [57/74] Đang truy cập nhóm: 'MUA BÁN PHẾ LIỆU NHỰA CÔNG NGHIỆP'
+🔗 URL: https://www.facebook.com/groups/1470199704119078/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [58/74] Đang truy cập nhóm: 'MUA BÁN NHỰA NGUYÊN SINH VÀ TÁI SINH'
+🔗 URL: https://www.facebook.com/groups/muabannhuanguyensinhvanhuataisinh/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [59/74] Đang truy cập nhóm: 'Sỉ Lẻ Đồ Dùng Gia Dụng Nhựa'
+🔗 URL: https://www.facebook.com/groups/242928847699141/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [60/74] Đang truy cập nhóm: 'Đồ dùng 1 lần, hộp cơm, ly nhựa Giá Rẻ ✅'
+🔗 URL: https://www.facebook.com/groups/1776569313189896/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [61/74] Đang truy cập nhóm: 'Ly Giấy Ly Nhựa Giá Rẻ'
+🔗 URL: https://www.facebook.com/groups/4197724996921021/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [62/74] Đang truy cập nhóm: 'in logo ly nhựa ly giấy'
+🔗 URL: https://www.facebook.com/groups/411132132416385/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [63/74] Đang truy cập nhóm: 'Mua bán phế liệu bao bì nhựa'
+🔗 URL: https://www.facebook.com/groups/510292407230947/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [64/74] Đang truy cập nhóm: 'Hội mua bán Thùng Nhựa Cũ Mới ( thùng nhựa công nghiệp - nhựa nguyên sinh)'
+🔗 URL: https://www.facebook.com/groups/muabanthungnhuacongnghiepnguensinh/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [65/74] Đang truy cập nhóm: 'Nguồn Ly Giấy -Ly Nhựa - Ly nhựa Toàn Quốc'
+🔗 URL: https://www.facebook.com/groups/1523113619465891/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [66/74] Đang truy cập nhóm: 'Hội nhựa phế liệu PVC'
+🔗 URL: https://www.facebook.com/groups/1521694355026787/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [67/74] Đang truy cập nhóm: 'CHỢ CUNG CẤP VẬT TƯ Ống Nhựa Việt Nam HDPE - LDPE - PVC - PPR'
+🔗 URL: https://www.facebook.com/groups/283114852748350/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [68/74] Đang truy cập nhóm: 'Thanh lý khay nhựa sọt nhựa giá rẻ'
+🔗 URL: https://www.facebook.com/groups/3495780164076409/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [69/74] Đang truy cập nhóm: 'HỘP NHỰA DÙNG 1 LẦN'
+🔗 URL: https://www.facebook.com/groups/834840010807183/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [70/74] Đang truy cập nhóm: 'Sỉ Đồ Dùng Một Lần - Hộp Cơm, Ly Nhựa & Túi Nilon Giá Rẻ'
+🔗 URL: https://www.facebook.com/groups/827658868946541/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [71/74] Đang truy cập nhóm: 'Giá sỉ Ly Nhựa-Ly Giấy-Ống hút-Muỗng nhựa-Cuộn màng ép-Túi ly-In ấn logo'
+🔗 URL: https://www.facebook.com/groups/nguonhangbaobidungmotlan/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [72/74] Đang truy cập nhóm: 'Mua bán can nhựa, phi nhựa'
+🔗 URL: https://www.facebook.com/groups/2109023779472066/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [73/74] Đang truy cập nhóm: 'Hiệp hội nhựa Việt Nam'
+🔗 URL: https://www.facebook.com/groups/419546037570890/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [74/74] Đang truy cập nhóm: 'CHỢ PALLET NHỰA CŨ SỌT NHỰA KHAY NHỰA THANH LÝ'
+🔗 URL: https://www.facebook.com/groups/palletnhuasotnhua/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+🎉 HOÀN THÀNH! Đã thực hiện gửi yêu cầu tham gia 0 nhóm mới từ file crawled.
+Nhật ký chạy được lưu tại: D:\Cong_Tu_Vinh_Long\postiz-app\apps\geta_claw_ai\scripts\joined_log.txt
+ℹ️ Đã đóng tab tự động hóa.
+
+[2026-07-23 11:44:15] === FINISHED GROUP SEARCH & JOIN TASK ===
