@@ -46,13 +46,11 @@ from langchain_openai import ChatOpenAI
 
 
 
-DB_URL = os.getenv("POSTGRES_URL", "postgresql://user:password@localhost:5432/automation_db")
+from dotenv import load_dotenv
+load_dotenv(os.path.join(os.path.dirname(__file__), '..', '..', '..', '.env'))
 
-
-
+DB_URL = os.getenv("DATABASE_URL", "postgresql://postiz-local:postiz-local-pwd@localhost:5432/postiz-db-local")
 url_sync = DB_URL.replace("postgresql://", "postgres://")
-
-
 
 OLLAMA_BASE_URL = "http://ollama:11434"
 
@@ -193,6 +191,55 @@ def search_products(query: str) -> str:
 
 
 
+
+@tool
+def get_subagent_reports(date_str: str = None) -> str:
+    """Lấy báo cáo tình hình hoạt động của các sub-agent (VD: đăng bài Facebook, CSKH) trong một ngày cụ thể (YYYY-MM-DD). Nếu không truyền date_str, mặc định là hôm nay."""
+    conn = get_db_connection()
+    cursor = conn.cursor()
+    
+    query = """
+        SELECT agent_type, status, COUNT(*) as count, ARRAY_AGG(details) as details_list
+        FROM subagent_logs
+        WHERE DATE(created_at) = COALESCE(%s::DATE, CURRENT_DATE)
+        GROUP BY agent_type, status
+    """
+    try:
+        cursor.execute(query, (date_str,))
+        results = cursor.fetchall()
+    except Exception as e:
+        return f"Lỗi khi truy vấn báo cáo: {e}"
+    finally:
+        cursor.close()
+        conn.close()
+
+    if not results:
+        return f"Không có hoạt động nào của sub-agent được ghi nhận vào ngày {date_str or 'hôm nay'}."
+
+    report = f"📊 BÁO CÁO HOẠT ĐỘNG SUB-AGENT ({date_str or 'Hôm nay'}):\n"
+    
+    # Gom nhóm theo agent
+    agents_data = {}
+    for row in results:
+        agent_type, status, count, details = row
+        if agent_type not in agents_data:
+            agents_data[agent_type] = {"SUCCESS": 0, "ERROR": 0, "DETAILS": []}
+        agents_data[agent_type][status] += count
+        if status == "ERROR":
+            # Lưu lại vài lỗi tiêu biểu
+            agents_data[agent_type]["DETAILS"].extend(details[:3])
+
+    for agent, data in agents_data.items():
+        report += f"\n🤖 [Agent: {agent}]\n"
+        report += f"  ✅ Thành công: {data['SUCCESS']} tác vụ\n"
+        report += f"  ❌ Thất bại (Lỗi): {data['ERROR']} tác vụ\n"
+        if data["ERROR"] > 0 and data["DETAILS"]:
+            report += "  ⚠️ Lỗi tiêu biểu:\n"
+            for d in set(data["DETAILS"]):
+                if d:
+                    report += f"    - {d}\n"
+                    
+    return report
 
 # Định nghĩa các Tools dành cho Master Agent điều phối
 
@@ -638,6 +685,64 @@ def delegate_facebook_auto_post() -> str:
     except Exception as e:
         return f"Lỗi khi giao việc cho Sub-agent: {e}"
 @tool
+def mass_post_facebook_groups(content: str, specific_group_names: str = "all") -> str:
+    """Giao việc cho Sub-agent đăng bài tự động hàng loạt vào các nhóm Facebook cụ thể (hoặc tất cả các nhóm đã tham gia).
+    - content: Nội dung bài viết muốn đăng.
+    - specific_group_names: Danh sách tên các nhóm (phân cách bằng dấu phẩy) hoặc "all" để đăng tất cả.
+    """
+    try:
+        from celery_app import celery_app
+        import json
+        import os
+        import time
+        
+        config_path = "D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts/campaign_config.json"
+        config = {}
+        if os.path.exists(config_path):
+            with open(config_path, "r", encoding="utf-8") as f:
+                try: config = json.load(f)
+                except: pass
+                
+        timestamp = int(time.time())
+        content_file = f"agent_manual_input_{timestamp}.txt"
+        content_dir = "D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts/content"
+        os.makedirs(content_dir, exist_ok=True)
+        with open(os.path.join(content_dir, content_file), "w", encoding="utf-8") as f:
+            f.write(content)
+            
+        config["content_source"] = "manual"
+        config["content_file"] = content_file
+        config["image_source"] = "none"
+        config["image_file"] = ""
+        
+        urls_to_post = []
+        joined_file = "D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts/joined_groups.json"
+        if os.path.exists(joined_file):
+            with open(joined_file, "r", encoding="utf-8") as f:
+                joined_groups = json.load(f)
+                
+            if specific_group_names.lower().strip() == "all":
+                urls_to_post = [g["url"] for g in joined_groups]
+            else:
+                names = [n.strip().lower() for n in specific_group_names.split(",")]
+                for g in joined_groups:
+                    g_name = g.get("name", "").lower()
+                    if any(n in g_name for n in names):
+                        urls_to_post.append(g["url"])
+                        
+        if not urls_to_post:
+            return "Không tìm thấy nhóm nào phù hợp để đăng bài (hoặc chưa lấy dữ liệu nhóm đã tham gia)."
+            
+        config["groups"] = urls_to_post
+        with open(config_path, "w", encoding="utf-8") as f:
+            json.dump(config, f, ensure_ascii=False, indent=2)
+            
+        celery_app.send_task("tasks.run_group_auto_poster_selected_task", args=[urls_to_post])
+        return f"Tuyệt vời! Đã soạn xong nội dung và ra lệnh Sub-agent tự động đăng vào {len(urls_to_post)} nhóm Facebook."
+    except Exception as e:
+        return f"Lỗi khi ra lệnh đăng bài hàng loạt: {e}"
+
+@tool
 
 
 
@@ -937,7 +1042,9 @@ QUY TẮC CỰC KỲ QUAN TRỌNG:
 
 12. Nếu người dùng yêu cầu tự động đăng bài (post) vào các nhóm Facebook -> dùng công cụ `delegate_facebook_auto_post`.
 
-13. Nếu người dùng chỉ hỏi han thông thường hoặc chat xã giao -> trả lời lịch sự không cần gọi công cụ.
+13. Nếu người dùng yêu cầu kiểm tra báo cáo, tình hình hoạt động, tiến độ làm việc của các sub-agent (công nhân, bot đăng bài) -> dùng công cụ `get_subagent_reports`.
+
+14. Nếu người dùng chỉ hỏi han thông thường hoặc chat xã giao -> trả lời lịch sự không cần gọi công cụ.
 
 """
 
@@ -955,7 +1062,7 @@ QUY TẮC CỰC KỲ QUAN TRỌNG:
 
 
 
-    agent_tools = [search_local_inventory, run_market_research_tool, export_leads_to_zalo_crm, get_cron_jobs_status, toggle_cron_job, write_blog_now, create_faceless_tiktok, delegate_facebook_crawler, delegate_facebook_auto_join, delegate_facebook_auto_post]
+    agent_tools = [search_local_inventory, run_market_research_tool, export_leads_to_zalo_crm, get_cron_jobs_status, toggle_cron_job, write_blog_now, create_faceless_tiktok, delegate_facebook_crawler, delegate_facebook_auto_join, delegate_facebook_auto_post, mass_post_facebook_groups, get_subagent_reports]
 
 
 
@@ -1152,6 +1259,10 @@ QUY TẮC CỰC KỲ QUAN TRỌNG:
 
 
         has_cron_status = any(k in msg_lower for k in ["trạng thái tiến trình", "trạng thái tự động", "trạng thái auto"])
+
+
+
+        has_mass_post_keyword = any(k in msg_lower for k in ["đăng bài hàng loạt", "đăng hàng loạt", "đăng vào nhóm", "post vào group", "đăng bài vào các nhóm"])
 
 
 
@@ -1637,19 +1748,31 @@ QUY TẮC CỰC KỲ QUAN TRỌNG:
 
             final_response = llm.invoke(current_msgs)
 
-
-
             ai_reply = final_response.content
 
 
 
+        elif has_mass_post_keyword:
+
+            print("[!] Fail-safe triggered: Forcing mass_post_facebook_groups...")
+
+            clean_query = user_message
+
+            tool_result = mass_post_facebook_groups.invoke({"content": clean_query, "specific_group_names": "all"})
+
+            current_msgs.append(AIMessage(content="", tool_calls=[{"name": "mass_post_facebook_groups", "args": {"content": clean_query, "specific_group_names": "all"}, "id": "forced_call_masspost"}]))
+
+            current_msgs.append(ToolMessage(content=str(tool_result), tool_call_id="forced_call_masspost"))
+
             
 
+            final_response = llm.invoke(current_msgs)
 
+            ai_reply = final_response.content
+
+            
 
         else:
-
-
 
             ai_reply = response.content
 

@@ -262,13 +262,13 @@ def run_group_auto_poster_task():
         print("Stderr:", e.stderr)
 
 @celery_app.task
-def run_group_auto_poster_selected_task(urls):
+def run_group_auto_poster_selected_task(urls, profile_id="default_profile", content=""):
     """Chạy ngầm script tự động đăng bài vào nhóm ĐƯỢC CHỌN."""
-    print(f"=== STARTING GROUP AUTO POSTER SELECTED TASK ({len(urls)} groups) ===")
+    print(f"=== STARTING GROUP AUTO POSTER SELECTED TASK ({len(urls)} groups, profile: {profile_id}) ===")
     try:
         script_path = "D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts/group_auto_poster.py"
         result = subprocess.run(
-            [sys.executable, script_path, "--urls", json.dumps(urls)],
+            [sys.executable, script_path, "--urls", json.dumps(urls), "--profile_id", profile_id, "--content", content],
             capture_output=True,
             text=True, encoding="utf-8",
             check=True

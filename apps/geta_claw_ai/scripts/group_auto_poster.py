@@ -6,6 +6,27 @@ import traceback
 from datetime import datetime
 import argparse
 from playwright.sync_api import sync_playwright
+import psycopg2
+from dotenv import load_dotenv
+
+# Load môi trường DB
+load_dotenv(os.path.join(os.path.dirname(__file__), '..', '..', '..', '.env'))
+DB_URL = os.getenv("DATABASE_URL", "postgresql://postiz-local:postiz-local-pwd@localhost:5432/postiz-db-local")
+url_sync = DB_URL.replace("postgresql://", "postgres://")
+
+def log_subagent_activity(agent_type, action, status, details=""):
+    try:
+        conn = psycopg2.connect(url_sync)
+        cursor = conn.cursor()
+        cursor.execute(
+            "INSERT INTO subagent_logs (agent_type, action, status, details) VALUES (%s, %s, %s, %s)",
+            (agent_type, action, status, details)
+        )
+        conn.commit()
+        cursor.close()
+        conn.close()
+    except Exception as e:
+        print(f"⚠️ Không thể lưu log DB: {e}")
 
 # Nội dung bài đăng mặc định (fallback nếu không chạy chiến dịch tùy chọn)
 DEFAULT_CONTENT = """🚀 [GÓC TUYỂN DỤNG] TÌM ĐỒNG ĐỘI THIẾT KẾ 3D VỀ CHUNG NHÀ! 🚀
@@ -25,6 +46,8 @@ def random_delay(min_sec=2, max_sec=5):
 def run(playwright):
     parser = argparse.ArgumentParser()
     parser.add_argument("--urls", type=str, help="JSON list of URLs to post to")
+    parser.add_argument("--profile_id", type=str, default="default_profile", help="Profile ID for Playwright isolation")
+    parser.add_argument("--content", type=str, default="", help="Post content from UI")
     args, unknown = parser.parse_known_args()
 
     script_dir = os.path.dirname(os.path.abspath(__file__))
@@ -33,14 +56,14 @@ def run(playwright):
     # 1. Khởi động cấu hình chiến dịch
     profile_type = "user"
     page_name = ""
-    post_content = DEFAULT_CONTENT
+    post_content = args.content if args.content else DEFAULT_CONTENT
     image_file = None
     groups = []
     
     if args.urls:
         try:
             groups = json.loads(args.urls)
-            print(f"📖 Sử dụng danh sách {len(groups)} group được truyền từ UI.")
+            print(f"📖 Sử dụng danh sách {len(groups)} group được truyền từ UI. Profile: {args.profile_id}")
         except Exception as e:
             print(f"❌ Lỗi parse danh sách URLs: {e}")
     elif os.path.exists(config_file_path):
@@ -126,42 +149,29 @@ def run(playwright):
         return
 
     # 2. Kết nối tới Chrome
-    import requests
-    import socket
-    cdp_host = os.getenv("CDP_HOST", "127.0.0.1:9222")
-    print(f"👉 Đang cố gắng kết nối tới trình duyệt Chrome ở {cdp_host}...")
+    print(f"👉 Đang khởi chạy Chrome cho Profile: {args.profile_id}...")
+    base_dir = "D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/backend/chrome_profiles"
+    profile_path = os.path.join(base_dir, f"facebook_{args.profile_id}")
+    os.makedirs(profile_path, exist_ok=True)
     
-    host_part = cdp_host
-    port_part = "9222"
-    if ":" in cdp_host:
-        host_part, port_part = cdp_host.split(":", 1)
+    try:
+        browser = playwright.chromium.launch_persistent_context(
+            user_data_dir=profile_path,
+            headless=False,
+            args=["--start-maximized", "--disable-blink-features=AutomationControlled"]
+        )
+        page = browser.new_page()
+        print("✅ Khởi chạy Chrome THÀNH CÔNG!")
         
-    if host_part == "host.docker.internal":
-        try:
-            host_part = socket.gethostbyname("host.docker.internal")
-        except Exception:
-            pass
+        # Check login status
+        page.goto("https://www.facebook.com/")
+        time.sleep(5)
+        if "login" in page.url:
+            print(f"⚠️ Profile {args.profile_id} CHƯA ĐĂNG NHẬP FACEBOOK! Vui lòng đăng nhập trong vòng 60 giây...")
+            time.sleep(60)
             
-    resolved_host = f"{host_part}:{port_part}"
-    ws_url = None
-    try:
-        res = requests.get(f"http://{resolved_host}/json/version", timeout=2)
-        if res.status_code == 200:
-            ws_url = res.json().get("webSocketDebuggerUrl")
     except Exception as e:
-        print(f"[!] Error resolving WebSocket URL: {e}")
-
-    if not ws_url:
-        print(f"❌ LỖI KẾT NỐI: Không thể phân giải WebSocket URL ở {cdp_host} (IP: {host_part}).")
-        return
-
-    try:
-        browser = playwright.chromium.connect_over_cdp(ws_url)
-        context = browser.contexts[0] if browser.contexts else browser.new_context()
-        page = context.new_page() # Luôn mở tab mới
-        print("✅ Kết nối Chrome THÀNH CÔNG!")
-    except Exception as e:
-        print(f"❌ LỖI KẾT NỐI: Không thể kết nối tới Chrome ở {cdp_host}. Chi tiết: {e}")
+        print(f"❌ LỖI KHỞI CHẠY TRÌNH DUYỆT: {e}")
         traceback.print_exc()
         return
     
@@ -454,6 +464,10 @@ def run(playwright):
                         print("💾 Đã ghi nhận link bài viết vào posted_links.json")
                     except Exception as le:
                         print(f"⚠️ Không thể lưu link bài viết: {le}")
+                        
+                    # Ghi LOG vào Database cho Supervisor Agent
+                    log_details = f"URL: {post_url}" if post_url else "Bài viết chờ duyệt hoặc ẩn link."
+                    log_subagent_activity("FACEBOOK_POSTER", f"Đăng bài nhóm {clean_url}", "SUCCESS", log_details)
 
                     # Trả lời câu hỏi / duyệt nội quy (được bọc trong try-except riêng biệt để không ảnh hưởng đến luồng chính)
                     try:
@@ -540,6 +554,7 @@ def run(playwright):
         except Exception as e:
             print(f"❌ Lỗi khi đăng bài vào {url}: {str(e)}")
             traceback.print_exc()
+            log_subagent_activity("FACEBOOK_POSTER", f"Đăng bài nhóm {url}", "ERROR", str(e))
 
     print("🎉 KẾT THÚC CHIẾN DỊCH AUTO POST!")
     

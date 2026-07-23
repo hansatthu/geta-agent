@@ -57,3 +57,13 @@ CREATE TABLE IF NOT EXISTS browser_profiles (
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
     updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
+
+-- B?ng luu log ho?t d?ng c?a các Sub-agents
+CREATE TABLE IF NOT EXISTS subagent_logs (
+    id SERIAL PRIMARY KEY,
+    agent_type VARCHAR(50) NOT NULL, -- e.g., 'FACEBOOK_POSTER', 'CSKH_AGENT'
+    action VARCHAR(255) NOT NULL,
+    status VARCHAR(50) NOT NULL, -- 'SUCCESS', 'ERROR'
+    details TEXT,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);

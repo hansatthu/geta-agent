@@ -13,6 +13,7 @@ import { AddEditModalProps } from '@gitroom/frontend/components/new-launch/add.e
 import clsx from 'clsx';
 import { useT } from '@gitroom/react/translation/get.transation.service.client';
 import { PicksSocialsComponent } from '@gitroom/frontend/components/new-launch/picks.socials.component';
+import { GetaGroupsSelector } from '@gitroom/frontend/components/new-launch/geta.groups.selector';
 import { EditorWrapper } from '@gitroom/frontend/components/new-launch/editor';
 import { SelectCurrent } from '@gitroom/frontend/components/new-launch/select.current';
 import { ShowAllProviders } from '@gitroom/frontend/components/new-launch/providers/show.all.providers';
@@ -54,6 +55,7 @@ export const ManageModal: FC<AddEditModalProps> = (props) => {
   const modal = useModals();
   const [showSettings, setShowSettings] = useState(false);
   const { data: shortlinkPreferenceData } = useShortlinkPreference();
+  const [selectedGetaGroups, setSelectedGetaGroups] = useState<string[]>([]);
 
   const { addEditSets, mutate, customClose, dummy } = props;
 
@@ -436,6 +438,37 @@ export const ManageModal: FC<AddEditModalProps> = (props) => {
     [ref, repeater, tags, date, addEditSets, dummy, shortlinkPreferenceData]
   );
 
+  const postToGetaGroups = useCallback(async () => {
+    if (selectedGetaGroups.length === 0) return;
+    setLoading(true);
+    try {
+      const allValues = await ref.current.getAllValues();
+      const content = allValues[0]?.values?.[0]?.content || '';
+      const profileId = selectedIntegrations[0]?.id || 'default_profile';
+      
+      const res = await window.fetch('http://localhost:8000/api/facebook/run-group-poster-selected', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          urls: selectedGetaGroups,
+          content: content,
+          profile_id: profileId,
+        }),
+      });
+      const data = await res.json();
+      if (data.status === 'success') {
+        toaster.show('Đã gửi lệnh đăng nhóm (Playwright)');
+        setSelectedGetaGroups([]);
+      } else {
+        toaster.show('Lỗi: ' + data.message, 'warning');
+      }
+    } catch (err) {
+      toaster.show('Lỗi kết nối đến Sub-agent', 'warning');
+    } finally {
+      setLoading(false);
+    }
+  }, [selectedGetaGroups, ref]);
+
   return (
     <div className="w-full h-full flex-1 p-[40px] flex relative">
       <div className="flex flex-1 bg-newBgColorInner rounded-[20px] flex-col">
@@ -457,8 +490,9 @@ export const ManageModal: FC<AddEditModalProps> = (props) => {
                   className="gap-[32px] flex flex-col pe-[8px] pt-[20px] ps-[20px] absolute top-0 left-0 w-full h-full overflow-x-hidden overflow-y-scroll scrollbar scrollbar-thumb-newColColor scrollbar-track-newBgColorInner"
                 >
                   <div className="flex w-full">
-                    <div className="flex flex-1">
+                    <div className="flex flex-1 flex-col">
                       <PicksSocialsComponent toolTip={true} />
+                      <GetaGroupsSelector selectedUrls={selectedGetaGroups} onSelectionChange={setSelectedGetaGroups} />
                     </div>
                     <div>
                       {!dummy && (
@@ -606,6 +640,24 @@ export const ManageModal: FC<AddEditModalProps> = (props) => {
                 Save Set
               </button>
             )}
+            
+            <button
+              disabled={loading || selectedGetaGroups.length === 0}
+              onClick={postToGetaGroups}
+              className="relative cursor-pointer disabled:cursor-not-allowed disabled:opacity-50 px-[20px] h-[44px] bg-[#622FF6] justify-center items-center flex rounded-[8px] text-[15px] font-[600] text-white"
+            >
+              {loading && (
+                <div className="absolute left-[50%] top-[50%] -translate-y-[50%] -translate-x-[50%]">
+                  <div className="animate-spin h-[20px] w-[20px] border-4 border-white border-t-transparent rounded-full" />
+                </div>
+              )}
+              <div className={clsx(loading && 'invisible')}>
+                {selectedGetaGroups.length > 0 
+                  ? `Geta Post (${selectedGetaGroups.length} Nhóm)`
+                  : 'Geta Post (Đăng Group)'}
+              </div>
+            </button>
+
             {!addEditSets && (
               <div className="group cursor-pointer relative">
                 <button

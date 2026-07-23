@@ -852,8 +852,8 @@ export default function Dashboard() {
   };
 
   const handleRunCampaign = () => {
-    if (selectedTargetGroups.size === 0) {
-      showMessage('error', 'Vui lòng tích chọn ít nhất 1 group mục tiêu để đăng bài!');
+    if (selectedJoinedUrls.size === 0) {
+      showMessage('error', 'Vui lòng tích chọn ít nhất 1 group đã tham gia để đăng bài!');
       return;
     }
 
@@ -868,7 +868,7 @@ export default function Dashboard() {
         content_file: selectedContentFile,
         image_source: selectedImageFile ? 'library' : 'none',
         image_file: selectedImageFile,
-        groups: Array.from(selectedTargetGroups)
+        groups: Array.from(selectedJoinedUrls)
       })
     })
       .then(res => res.json())
@@ -1628,78 +1628,7 @@ export default function Dashboard() {
                 </div>
               )}
 
-                {/* Joined Groups Results Table */}
-                {fbSubTab === 'joined' && (
-                  <div className="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm space-y-4">
-                    <div className="flex justify-between items-center">
-                      <h3 className="text-sm font-bold text-slate-800">
-                        Danh sách nhóm đã tham gia ({joinedGroups.length} nhóm):
-                      </h3>
-                      <div className="flex gap-2">
-                        <button 
-                          onClick={handleRunFetchJoinedGroups}
-                          disabled={isFetchingJoined}
-                          className="px-3 py-1.5 bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs rounded-lg transition-colors font-medium border border-slate-200 flex items-center gap-1"
-                        >
-                          {isFetchingJoined ? <RefreshCw className="animate-spin" size={14} /> : <RefreshCw size={14} />}
-                          <span>Làm mới danh sách</span>
-                        </button>
-                        <button 
-                          onClick={handleSelectAllJoined}
-                          className="px-3 py-1.5 bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs rounded-lg transition-colors font-medium border border-slate-200"
-                        >
-                          {selectedJoinedUrls.size === joinedGroups.length && joinedGroups.length > 0 ? 'Bỏ chọn hết' : 'Chọn hết'}
-                        </button>
-                        <button 
-                          onClick={handleRunGroupPosterSelected}
-                          disabled={selectedJoinedUrls.size === 0 || isPostingSelected}
-                          className="px-3 py-1.5 bg-blue-600 hover:bg-blue-500 text-white font-bold text-xs rounded-lg transition-colors disabled:opacity-50 flex items-center gap-1 shadow-sm"
-                        >
-                          {isPostingSelected ? <RefreshCw className="animate-spin" size={14} /> : <Send size={14} />}
-                          <span>Đăng bài {selectedJoinedUrls.size} nhóm</span>
-                        </button>
-                      </div>
-                    </div>
 
-                    {joinedGroups.length > 0 ? (
-                      <div className="max-h-96 overflow-y-auto border border-slate-200 rounded-xl">
-                        <table className="w-full text-xs text-left text-slate-500">
-                          <thead className="text-[10px] text-slate-700 uppercase bg-slate-50 sticky top-0 shadow-sm">
-                            <tr>
-                              <th className="p-2.5 w-10 text-center">#</th>
-                              <th className="p-2.5 font-bold">Tên Group</th>
-                            </tr>
-                          </thead>
-                          <tbody className="divide-y divide-slate-100">
-                            {joinedGroups.map((g, idx) => (
-                              <tr key={idx} className="hover:bg-slate-50 transition-colors">
-                                <td className="p-2.5 text-center">
-                                  <input 
-                                    type="checkbox" 
-                                    checked={selectedJoinedUrls.has(g.url)}
-                                    onChange={() => handleSelectJoined(g.url)}
-                                    className="w-4 h-4 accent-blue-600 rounded border-slate-300 bg-white cursor-pointer"
-                                  />
-                                </td>
-                                <td className="p-2.5">
-                                  <a href={g.url} target="_blank" rel="noreferrer" className="font-semibold text-slate-700 hover:text-blue-600 hover:underline inline-flex items-center gap-1">
-                                    {g.name || 'Không rõ tên'} <ExternalLink size={12} className="text-slate-400" />
-                                  </a>
-                                </td>
-                              </tr>
-                            ))}
-                          </tbody>
-                        </table>
-                      </div>
-                    ) : (
-                      <div className="text-center p-8 bg-slate-50 rounded-xl border border-dashed border-slate-200">
-                        <Users size={32} className="mx-auto text-slate-300 mb-3" />
-                        <p className="text-slate-500 text-sm">Chưa có dữ liệu nhóm đã tham gia.</p>
-                        <p className="text-slate-400 text-xs mt-1">Bấm "Làm mới danh sách" để bot lấy dữ liệu mới nhất từ Facebook.</p>
-                      </div>
-                    )}
-                  </div>
-                )}
 
               {/* Logs Card */}
               {fbSubTab === 'campaign' && (
@@ -1741,6 +1670,70 @@ export default function Dashboard() {
             {/* Right Side: Group List Selector & Editor (4 cols) */}
             <div className={`${fbSubTab === 'content' ? 'lg:col-span-12' : 'lg:col-span-4'} space-y-6`}>
               
+              {/* Joined Groups Results Table */}
+              {(fbSubTab === 'joined' || fbSubTab === 'campaign') && (
+                  <div className="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm space-y-4">
+                    <div className="flex justify-between items-center">
+                      <h3 className="text-sm font-bold text-slate-800">
+                        Danh sách nhóm đã tham gia ({joinedGroups.length} nhóm):
+                      </h3>
+                      <div className="flex gap-2">
+                        <button 
+                          onClick={handleRunFetchJoinedGroups}
+                          disabled={isFetchingJoined}
+                          className="px-3 py-1.5 bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs rounded-lg transition-colors font-medium border border-slate-200 flex items-center gap-1"
+                          title="Làm mới"
+                        >
+                          {isFetchingJoined ? <RefreshCw className="animate-spin" size={14} /> : <RefreshCw size={14} />}
+                        </button>
+                        <button 
+                          onClick={handleSelectAllJoined}
+                          className="px-3 py-1.5 bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs rounded-lg transition-colors font-medium border border-slate-200"
+                        >
+                          {selectedJoinedUrls.size === joinedGroups.length && joinedGroups.length > 0 ? 'Bỏ hết' : 'Chọn hết'}
+                        </button>
+                      </div>
+                    </div>
+
+                    {joinedGroups.length > 0 ? (
+                      <div className="max-h-[30rem] overflow-y-auto border border-slate-200 rounded-xl">
+                        <table className="w-full text-xs text-left text-slate-500">
+                          <thead className="text-[10px] text-slate-700 uppercase bg-slate-50 sticky top-0 shadow-sm">
+                            <tr>
+                              <th className="p-2.5 w-10 text-center">#</th>
+                              <th className="p-2.5 font-bold">Tên Group</th>
+                            </tr>
+                          </thead>
+                          <tbody className="divide-y divide-slate-100">
+                            {joinedGroups.map((g, idx) => (
+                              <tr key={idx} className="hover:bg-slate-50 transition-colors">
+                                <td className="p-2.5 text-center">
+                                  <input 
+                                    type="checkbox" 
+                                    checked={selectedJoinedUrls.has(g.url)}
+                                    onChange={() => handleSelectJoined(g.url)}
+                                    className="w-4 h-4 accent-blue-600 rounded border-slate-300 bg-white cursor-pointer"
+                                  />
+                                </td>
+                                <td className="p-2.5">
+                                  <a href={g.url} target="_blank" rel="noreferrer" className="font-semibold text-slate-700 hover:text-blue-600 hover:underline inline-flex items-center gap-1">
+                                    {g.name || 'Không rõ tên'} <ExternalLink size={12} className="text-slate-400" />
+                                  </a>
+                                </td>
+                              </tr>
+                            ))}
+                          </tbody>
+                        </table>
+                      </div>
+                    ) : (
+                      <div className="text-center p-8 bg-slate-50 rounded-xl border border-dashed border-slate-200">
+                        <Users size={32} className="mx-auto text-slate-300 mb-3" />
+                        <p className="text-slate-500 text-sm">Chưa có dữ liệu nhóm đã tham gia.</p>
+                      </div>
+                    )}
+                  </div>
+                )}
+              
               {/* Group Selector List */}
               {fbSubTab === 'group' && (
               <div className="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col max-h-[30rem] space-y-3">
@@ -1779,7 +1772,7 @@ export default function Dashboard() {
               )}
 
               {/* Group Links List Editor */}
-              {(fbSubTab === 'group' || fbSubTab === 'campaign') && (
+              {fbSubTab === 'group' && (
               <div className="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col space-y-3">
                 <div className="flex justify-between items-center">
                   <h2 className="text-sm font-bold text-slate-850 flex items-center gap-1">

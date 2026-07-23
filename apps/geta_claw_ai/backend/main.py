@@ -860,6 +860,8 @@ class CrawlRequest(BaseModel):
 
 class ImportGroupsRequest(BaseModel):
     urls: List[str]
+    profile_id: Optional[str] = "default_profile"
+    content: Optional[str] = ""
 
 @app.post("/api/facebook/run-crawl")
 def trigger_group_crawler(payload: CrawlRequest):
@@ -918,7 +920,7 @@ def trigger_fetch_joined_groups():
 def trigger_group_poster_selected(payload: ImportGroupsRequest):
     """Kích hoạt Celery task đăng bài vào các nhóm ĐƯỢC CHỌN."""
     try:
-        celery_app.send_task("tasks.run_group_auto_poster_selected_task", args=[payload.urls])
+        celery_app.send_task("tasks.run_group_auto_poster_selected_task", args=[payload.urls, payload.profile_id, payload.content])
         return {"status": "success", "message": f"Đã kích hoạt đăng bài tự động vào {len(payload.urls)} nhóm được chọn!"}
     except Exception as e:
         raise HTTPException(status_code=500, detail=f"Lỗi kích hoạt task: {str(e)}")

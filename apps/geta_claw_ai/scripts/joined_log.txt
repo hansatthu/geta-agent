@@ -1,0 +1,1890 @@
+
+[2026-07-22 14:43:20] === KHỞI ĐỘNG CÀO THU THẬP NHÓM ===
+Từ khóa tìm kiếm: ly nhựa
+Traceback (most recent call last):
+  File "D:\Cong_Tu_Vinh_Long\postiz-app\apps\geta_claw_ai\scripts\group_crawler.py", line 191, in <module>
+    run(p, keyword_input)
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "D:\Cong_Tu_Vinh_Long\postiz-app\apps\geta_claw_ai\scripts\group_crawler.py", line 17, in run
+    print(f"\U0001f449 \u0110ang k\u1ebft n\u1ed1i t\u1edbi Chrome \u1edf {cdp_host}...")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Programs\Python\Python314\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f449' in position 0: character maps to <undefined>
+[2026-07-22 14:43:25] ❌ CÀO NHÓM THẤT BẠI với mã lỗi 1
+
+[2026-07-22 14:43:25] === KHỞI ĐỘNG CÀO THU THẬP NHÓM ===
+Từ khóa tìm kiếm: ly nhựa
+Traceback (most recent call last):
+  File "D:\Cong_Tu_Vinh_Long\postiz-app\apps\geta_claw_ai\scripts\group_crawler.py", line 191, in <module>
+    run(p, keyword_input)
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "D:\Cong_Tu_Vinh_Long\postiz-app\apps\geta_claw_ai\scripts\group_crawler.py", line 17, in run
+    print(f"\U0001f449 \u0110ang k\u1ebft n\u1ed1i t\u1edbi Chrome \u1edf {cdp_host}...")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Programs\Python\Python314\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f449' in position 0: character maps to <undefined>
+[2026-07-22 14:43:26] ❌ CÀO NHÓM THẤT BẠI với mã lỗi 1
+
+[2026-07-22 14:43:26] === KHỞI ĐỘNG CÀO THU THẬP NHÓM ===
+Từ khóa tìm kiếm: ly nhựa
+Traceback (most recent call last):
+  File "D:\Cong_Tu_Vinh_Long\postiz-app\apps\geta_claw_ai\scripts\group_crawler.py", line 191, in <module>
+    run(p, keyword_input)
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "D:\Cong_Tu_Vinh_Long\postiz-app\apps\geta_claw_ai\scripts\group_crawler.py", line 17, in run
+    print(f"\U0001f449 \u0110ang k\u1ebft n\u1ed1i t\u1edbi Chrome \u1edf {cdp_host}...")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Programs\Python\Python314\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f449' in position 0: character maps to <undefined>
+[2026-07-22 14:43:27] ❌ CÀO NHÓM THẤT BẠI với mã lỗi 1
+
+[2026-07-22 14:43:27] === KHỞI ĐỘNG CÀO THU THẬP NHÓM ===
+Từ khóa tìm kiếm: ly nhựa
+Traceback (most recent call last):
+  File "D:\Cong_Tu_Vinh_Long\postiz-app\apps\geta_claw_ai\scripts\group_crawler.py", line 191, in <module>
+    run(p, keyword_input)
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "D:\Cong_Tu_Vinh_Long\postiz-app\apps\geta_claw_ai\scripts\group_crawler.py", line 17, in run
+    print(f"\U0001f449 \u0110ang k\u1ebft n\u1ed1i t\u1edbi Chrome \u1edf {cdp_host}...")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Programs\Python\Python314\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f449' in position 0: character maps to <undefined>
+[2026-07-22 14:43:28] ❌ CÀO NHÓM THẤT BẠI với mã lỗi 1
+
+[2026-07-22 14:43:28] === STARTING GROUP SEARCH & JOIN TASK ===
+❌ Error running search and join task: Command '['C:\\Users\\ADMIN\\AppData\\Local\\Programs\\Python\\Python314\\python.exe', 'D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts/group_search_join.py', 'ly nhựa']' returned non-zero exit status 1.
+Stdout: 
+Stderr: Traceback (most recent call last):
+  File "D:\Cong_Tu_Vinh_Long\postiz-app\apps\geta_claw_ai\scripts\group_search_join.py", line 231, in <module>
+    run(p, keyword_input)
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "D:\Cong_Tu_Vinh_Long\postiz-app\apps\geta_claw_ai\scripts\group_search_join.py", line 40, in run
+    print(f"\U0001f449 \u0110ang c\u1ed1 g\u1eafng k\u1ebft n\u1ed1i t\u1edbi trình duy\u1ec7t Chrome \u1edf {cdp_host}...")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Programs\Python\Python314\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f449' in position 0: character maps to <undefined>
+
+
+[2026-07-22 14:43:29] === STARTING GROUP SEARCH & JOIN TASK ===
+❌ Error running search and join task: Command '['C:\\Users\\ADMIN\\AppData\\Local\\Programs\\Python\\Python314\\python.exe', 'D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts/group_search_join.py', 'ly nhựa']' returned non-zero exit status 1.
+Stdout: 
+Stderr: Traceback (most recent call last):
+  File "D:\Cong_Tu_Vinh_Long\postiz-app\apps\geta_claw_ai\scripts\group_search_join.py", line 231, in <module>
+    run(p, keyword_input)
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "D:\Cong_Tu_Vinh_Long\postiz-app\apps\geta_claw_ai\scripts\group_search_join.py", line 40, in run
+    print(f"\U0001f449 \u0110ang c\u1ed1 g\u1eafng k\u1ebft n\u1ed1i t\u1edbi trình duy\u1ec7t Chrome \u1edf {cdp_host}...")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Programs\Python\Python314\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f449' in position 0: character maps to <undefined>
+
+
+[2026-07-22 14:43:29] === STARTING GROUP SEARCH & JOIN TASK ===
+❌ Error running search and join task: Command '['C:\\Users\\ADMIN\\AppData\\Local\\Programs\\Python\\Python314\\python.exe', 'D:/Cong_Tu_Vinh_Long/postiz-app/apps/geta_claw_ai/scripts/group_search_join.py', 'ly nhựa']' returned non-zero exit status 1.
+Stdout: 
+Stderr: Traceback (most recent call last):
+  File "D:\Cong_Tu_Vinh_Long\postiz-app\apps\geta_claw_ai\scripts\group_search_join.py", line 231, in <module>
+    run(p, keyword_input)
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "D:\Cong_Tu_Vinh_Long\postiz-app\apps\geta_claw_ai\scripts\group_search_join.py", line 40, in run
+    print(f"\U0001f449 \u0110ang c\u1ed1 g\u1eafng k\u1ebft n\u1ed1i t\u1edbi trình duy\u1ec7t Chrome \u1edf {cdp_host}...")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Programs\Python\Python314\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f449' in position 0: character maps to <undefined>
+
+
+[2026-07-22 14:46:16] === KHỞI ĐỘNG CÀO THU THẬP NHÓM ===
+Từ khóa tìm kiếm: ly nhựa
+👉 Đang kết nối tới Chrome ở 127.0.0.1:9222...
+❌ LỖI KẾT NỐI: Không thể kết nối tới Chrome ở 127.0.0.1:9222. Chi tiết: BrowserType.connect_over_cdp: Timeout 180000ms exceeded.
+Call log:
+  - <ws connecting> ws://127.0.0.1:9222/devtools/browser/8a74c506-224a-45d0-b7a7-c70a5eea8be3
+  - <ws connected> ws://127.0.0.1:9222/devtools/browser/8a74c506-224a-45d0-b7a7-c70a5eea8be3
+
+[2026-07-22 14:49:17] === CÀO NHÓM HOÀN TẤT THÀNH CÔNG ===
+
+[2026-07-22 14:49:17] === KHỞI ĐỘNG CÀO THU THẬP NHÓM ===
+Từ khóa tìm kiếm: ly nhựa
+👉 Đang kết nối tới Chrome ở 127.0.0.1:9222...
+✅ Kết nối Chrome THÀNH CÔNG!
+➡️ Đang mở trang tìm kiếm nhóm với từ khóa 'ly nhựa'...
+Đang cuộn trang xuống để load thêm nhóm...
+Đang phân tích trang để trích xuất link nhóm...
+✅ Đã quét xong! Tìm thấy 0 nhóm cho từ khóa 'ly nhựa'.
+Lưu danh sách tại: D:\Cong_Tu_Vinh_Long\postiz-app\apps\geta_claw_ai\scripts\crawled_groups.json
+ℹ️ Đã đóng tab tự động hóa.
+[2026-07-22 14:50:43] === CÀO NHÓM HOÀN TẤT THÀNH CÔNG ===
+
+[2026-07-22 14:50:43] === KHỞI ĐỘNG CÀO THU THẬP NHÓM ===
+Từ khóa tìm kiếm: ly nhựa
+👉 Đang kết nối tới Chrome ở 127.0.0.1:9222...
+✅ Kết nối Chrome THÀNH CÔNG!
+➡️ Đang mở trang tìm kiếm nhóm với từ khóa 'ly nhựa'...
+Đang cuộn trang xuống để load thêm nhóm...
+Đang phân tích trang để trích xuất link nhóm...
+✅ Đã quét xong! Tìm thấy 0 nhóm cho từ khóa 'ly nhựa'.
+Lưu danh sách tại: D:\Cong_Tu_Vinh_Long\postiz-app\apps\geta_claw_ai\scripts\crawled_groups.json
+ℹ️ Đã đóng tab tự động hóa.
+[2026-07-22 14:51:00] === CÀO NHÓM HOÀN TẤT THÀNH CÔNG ===
+
+[2026-07-22 14:51:00] === KHỞI ĐỘNG CÀO THU THẬP NHÓM ===
+Từ khóa tìm kiếm: ly nhựa
+👉 Đang kết nối tới Chrome ở 127.0.0.1:9222...
+✅ Kết nối Chrome THÀNH CÔNG!
+➡️ Đang mở trang tìm kiếm nhóm với từ khóa 'ly nhựa'...
+Đang cuộn trang xuống để load thêm nhóm...
+Đang phân tích trang để trích xuất link nhóm...
+✅ Đã quét xong! Tìm thấy 0 nhóm cho từ khóa 'ly nhựa'.
+Lưu danh sách tại: D:\Cong_Tu_Vinh_Long\postiz-app\apps\geta_claw_ai\scripts\crawled_groups.json
+ℹ️ Đã đóng tab tự động hóa.
+[2026-07-22 14:51:17] === CÀO NHÓM HOÀN TẤT THÀNH CÔNG ===
+
+[2026-07-22 14:51:17] === KHỞI ĐỘNG CÀO THU THẬP NHÓM ===
+Từ khóa tìm kiếm: ly nhựa
+👉 Đang kết nối tới Chrome ở 127.0.0.1:9222...
+✅ Kết nối Chrome THÀNH CÔNG!
+➡️ Đang mở trang tìm kiếm nhóm với từ khóa 'ly nhựa'...
+Đang cuộn trang xuống để load thêm nhóm...
+Đang phân tích trang để trích xuất link nhóm...
+✅ Đã quét xong! Tìm thấy 0 nhóm cho từ khóa 'ly nhựa'.
+Lưu danh sách tại: D:\Cong_Tu_Vinh_Long\postiz-app\apps\geta_claw_ai\scripts\crawled_groups.json
+ℹ️ Đã đóng tab tự động hóa.
+[2026-07-22 14:51:33] === CÀO NHÓM HOÀN TẤT THÀNH CÔNG ===
+
+[2026-07-22 14:51:33] === KHỞI ĐỘNG CÀO THU THẬP NHÓM ===
+Từ khóa tìm kiếm: ly nhựa
+👉 Đang kết nối tới Chrome ở 127.0.0.1:9222...
+✅ Kết nối Chrome THÀNH CÔNG!
+➡️ Đang mở trang tìm kiếm nhóm với từ khóa 'ly nhựa'...
+Đang cuộn trang xuống để load thêm nhóm...
+Đang phân tích trang để trích xuất link nhóm...
+✅ Đã quét xong! Tìm thấy 0 nhóm cho từ khóa 'ly nhựa'.
+Lưu danh sách tại: D:\Cong_Tu_Vinh_Long\postiz-app\apps\geta_claw_ai\scripts\crawled_groups.json
+ℹ️ Đã đóng tab tự động hóa.
+[2026-07-22 14:51:50] === CÀO NHÓM HOÀN TẤT THÀNH CÔNG ===
+
+[2026-07-22 14:51:50] === STARTING GROUP SEARCH & JOIN TASK ===
+
+[2026-07-22 14:51:59] === STARTING GROUP SEARCH & JOIN TASK ===
+
+[2026-07-22 14:53:40] === KHỞI ĐỘNG CÀO THU THẬP NHÓM ===
+Từ khóa tìm kiếm: ly nhựa
+👉 Đang kết nối tới Chrome ở 127.0.0.1:9222...
+✅ Kết nối Chrome THÀNH CÔNG!
+➡️ Đang mở trang tìm kiếm nhóm với từ khóa 'ly nhựa'...
+Đang cuộn trang xuống để load thêm nhóm...
+Đang phân tích trang để trích xuất link nhóm...
+✅ Đã quét xong! Tìm thấy 0 nhóm cho từ khóa 'ly nhựa'.
+Lưu danh sách tại: D:\Cong_Tu_Vinh_Long\postiz-app\apps\geta_claw_ai\scripts\crawled_groups.json
+ℹ️ Đã đóng tab tự động hóa.
+[2026-07-22 14:53:57] === CÀO NHÓM HOÀN TẤT THÀNH CÔNG ===
+
+[2026-07-22 14:54:15] === KHỞI ĐỘNG CÀO THU THẬP NHÓM ===
+Từ khóa tìm kiếm: ly nhựa
+👉 Đang kết nối tới Chrome ở 127.0.0.1:9222...
+[!] Error resolving WebSocket URL: HTTPConnectionPool(host='127.0.0.1', port=9222): Max retries exceeded with url: /json/version (Caused by ConnectTimeoutError(<HTTPConnection(host='127.0.0.1', port=9222) at 0x26c3df7f620>, 'Connection to 127.0.0.1 timed out. (connect timeout=2)'))
+❌ LỖI KẾT NỐI: Không thể cào/phân giải WebSocket URL ở 127.0.0.1:9222 (IP: 127.0.0.1).
+[2026-07-22 14:54:18] === CÀO NHÓM HOÀN TẤT THÀNH CÔNG ===
+
+[2026-07-22 14:54:18] === KHỞI ĐỘNG CÀO THU THẬP NHÓM ===
+Từ khóa tìm kiếm: ly nhựa
+👉 Đang kết nối tới Chrome ở 127.0.0.1:9222...
+[!] Error resolving WebSocket URL: HTTPConnectionPool(host='127.0.0.1', port=9222): Max retries exceeded with url: /json/version (Caused by ConnectTimeoutError(<HTTPConnection(host='127.0.0.1', port=9222) at 0x1b9a638f620>, 'Connection to 127.0.0.1 timed out. (connect timeout=2)'))
+❌ LỖI KẾT NỐI: Không thể cào/phân giải WebSocket URL ở 127.0.0.1:9222 (IP: 127.0.0.1).
+[2026-07-22 14:54:21] === CÀO NHÓM HOÀN TẤT THÀNH CÔNG ===
+
+[2026-07-22 14:54:21] === KHỞI ĐỘNG CÀO THU THẬP NHÓM ===
+Từ khóa tìm kiếm: ly nhựa
+👉 Đang kết nối tới Chrome ở 127.0.0.1:9222...
+[!] Error resolving WebSocket URL: HTTPConnectionPool(host='127.0.0.1', port=9222): Max retries exceeded with url: /json/version (Caused by ConnectTimeoutError(<HTTPConnection(host='127.0.0.1', port=9222) at 0x1717ac2f620>, 'Connection to 127.0.0.1 timed out. (connect timeout=2)'))
+❌ LỖI KẾT NỐI: Không thể cào/phân giải WebSocket URL ở 127.0.0.1:9222 (IP: 127.0.0.1).
+[2026-07-22 14:54:26] === CÀO NHÓM HOÀN TẤT THÀNH CÔNG ===
+
+[2026-07-22 14:54:26] === KHỞI ĐỘNG CÀO THU THẬP NHÓM ===
+Từ khóa tìm kiếm: ly nhựa
+👉 Đang kết nối tới Chrome ở 127.0.0.1:9222...
+[!] Error resolving WebSocket URL: HTTPConnectionPool(host='127.0.0.1', port=9222): Max retries exceeded with url: /json/version (Caused by ConnectTimeoutError(<HTTPConnection(host='127.0.0.1', port=9222) at 0x1b793b1f620>, 'Connection to 127.0.0.1 timed out. (connect timeout=2)'))
+❌ LỖI KẾT NỐI: Không thể cào/phân giải WebSocket URL ở 127.0.0.1:9222 (IP: 127.0.0.1).
+[2026-07-22 14:54:30] === CÀO NHÓM HOÀN TẤT THÀNH CÔNG ===
+
+[2026-07-22 15:00:22] === KHỞI ĐỘNG CÀO THU THẬP NHÓM ===
+Từ khóa tìm kiếm: ly nhựa
+👉 Đang kết nối tới Chrome ở 127.0.0.1:9222...
+[!] Error resolving WebSocket URL: HTTPConnectionPool(host='127.0.0.1', port=9222): Max retries exceeded with url: /json/version (Caused by ConnectTimeoutError(<HTTPConnection(host='127.0.0.1', port=9222) at 0x25841bef620>, 'Connection to 127.0.0.1 timed out. (connect timeout=2)'))
+❌ LỖI KẾT NỐI: Không thể cào/phân giải WebSocket URL ở 127.0.0.1:9222 (IP: 127.0.0.1).
+[2026-07-22 15:00:25] === CÀO NHÓM HOÀN TẤT THÀNH CÔNG ===
+
+[2026-07-22 15:00:31] === STARTING GROUP SEARCH & JOIN TASK ===
+👉 Đang cố gắng kết nối tới trình duyệt Chrome ở 127.0.0.1:9222...
+[!] Error resolving WebSocket URL: HTTPConnectionPool(host='127.0.0.1', port=9222): Max retries exceeded with url: /json/version (Caused by ConnectTimeoutError(<HTTPConnection(host='127.0.0.1', port=9222) at 0x2448dbd7620>, 'Connection to 127.0.0.1 timed out. (connect timeout=2)'))
+❌ LỖI KẾT NỐI: Không thể phân giải WebSocket URL ở 127.0.0.1:9222 (IP: 127.0.0.1).
+
+[2026-07-22 15:00:34] === FINISHED GROUP SEARCH & JOIN TASK ===
+
+[2026-07-22 15:00:34] === STARTING GROUP SEARCH & JOIN TASK ===
+👉 Đang cố gắng kết nối tới trình duyệt Chrome ở 127.0.0.1:9222...
+[!] Error resolving WebSocket URL: HTTPConnectionPool(host='127.0.0.1', port=9222): Max retries exceeded with url: /json/version (Caused by ConnectTimeoutError(<HTTPConnection(host='127.0.0.1', port=9222) at 0x222c865b620>, 'Connection to 127.0.0.1 timed out. (connect timeout=2)'))
+❌ LỖI KẾT NỐI: Không thể phân giải WebSocket URL ở 127.0.0.1:9222 (IP: 127.0.0.1).
+
+[2026-07-22 15:00:37] === FINISHED GROUP SEARCH & JOIN TASK ===
+
+[2026-07-22 15:00:37] === STARTING GROUP SEARCH & JOIN TASK ===
+👉 Đang cố gắng kết nối tới trình duyệt Chrome ở 127.0.0.1:9222...
+[!] Error resolving WebSocket URL: HTTPConnectionPool(host='127.0.0.1', port=9222): Max retries exceeded with url: /json/version (Caused by ConnectTimeoutError(<HTTPConnection(host='127.0.0.1', port=9222) at 0x1afa4b87620>, 'Connection to 127.0.0.1 timed out. (connect timeout=2)'))
+❌ LỖI KẾT NỐI: Không thể phân giải WebSocket URL ở 127.0.0.1:9222 (IP: 127.0.0.1).
+
+[2026-07-22 15:00:40] === FINISHED GROUP SEARCH & JOIN TASK ===
+
+[2026-07-22 15:00:40] === STARTING GROUP SEARCH & JOIN TASK ===
+👉 Đang cố gắng kết nối tới trình duyệt Chrome ở 127.0.0.1:9222...
+[!] Error resolving WebSocket URL: HTTPConnectionPool(host='127.0.0.1', port=9222): Max retries exceeded with url: /json/version (Caused by ConnectTimeoutError(<HTTPConnection(host='127.0.0.1', port=9222) at 0x1e6d56a3620>, 'Connection to 127.0.0.1 timed out. (connect timeout=2)'))
+❌ LỖI KẾT NỐI: Không thể phân giải WebSocket URL ở 127.0.0.1:9222 (IP: 127.0.0.1).
+
+[2026-07-22 15:00:43] === FINISHED GROUP SEARCH & JOIN TASK ===
+
+[2026-07-22 15:00:43] === KHỞI ĐỘNG CÀO THU THẬP NHÓM ===
+Từ khóa tìm kiếm: ly nhựa
+👉 Đang kết nối tới Chrome ở 127.0.0.1:9222...
+[!] Error resolving WebSocket URL: HTTPConnectionPool(host='127.0.0.1', port=9222): Max retries exceeded with url: /json/version (Caused by ConnectTimeoutError(<HTTPConnection(host='127.0.0.1', port=9222) at 0x1fd87b5f620>, 'Connection to 127.0.0.1 timed out. (connect timeout=2)'))
+❌ LỖI KẾT NỐI: Không thể cào/phân giải WebSocket URL ở 127.0.0.1:9222 (IP: 127.0.0.1).
+[2026-07-22 15:00:46] === CÀO NHÓM HOÀN TẤT THÀNH CÔNG ===
+
+[2026-07-22 15:00:53] === KHỞI ĐỘNG CÀO THU THẬP NHÓM ===
+Từ khóa tìm kiếm: ly nhựa
+👉 Đang kết nối tới Chrome ở 127.0.0.1:9222...
+[!] Error resolving WebSocket URL: HTTPConnectionPool(host='127.0.0.1', port=9222): Max retries exceeded with url: /json/version (Caused by ConnectTimeoutError(<HTTPConnection(host='127.0.0.1', port=9222) at 0x1df59fbf620>, 'Connection to 127.0.0.1 timed out. (connect timeout=2)'))
+❌ LỖI KẾT NỐI: Không thể cào/phân giải WebSocket URL ở 127.0.0.1:9222 (IP: 127.0.0.1).
+[2026-07-22 15:00:56] === CÀO NHÓM HOÀN TẤT THÀNH CÔNG ===
+
+[2026-07-22 15:00:56] === KHỞI ĐỘNG CÀO THU THẬP NHÓM ===
+Từ khóa tìm kiếm: ly nhựa
+👉 Đang kết nối tới Chrome ở 127.0.0.1:9222...
+[!] Error resolving WebSocket URL: HTTPConnectionPool(host='127.0.0.1', port=9222): Max retries exceeded with url: /json/version (Caused by ConnectTimeoutError(<HTTPConnection(host='127.0.0.1', port=9222) at 0x17389daf620>, 'Connection to 127.0.0.1 timed out. (connect timeout=2)'))
+❌ LỖI KẾT NỐI: Không thể cào/phân giải WebSocket URL ở 127.0.0.1:9222 (IP: 127.0.0.1).
+[2026-07-22 15:00:59] === CÀO NHÓM HOÀN TẤT THÀNH CÔNG ===
+
+[2026-07-22 15:00:59] === KHỞI ĐỘNG CÀO THU THẬP NHÓM ===
+Từ khóa tìm kiếm: ly nhựa
+👉 Đang kết nối tới Chrome ở 127.0.0.1:9222...
+[!] Error resolving WebSocket URL: HTTPConnectionPool(host='127.0.0.1', port=9222): Max retries exceeded with url: /json/version (Caused by ConnectTimeoutError(<HTTPConnection(host='127.0.0.1', port=9222) at 0x2897d3ef620>, 'Connection to 127.0.0.1 timed out. (connect timeout=2)'))
+❌ LỖI KẾT NỐI: Không thể cào/phân giải WebSocket URL ở 127.0.0.1:9222 (IP: 127.0.0.1).
+[2026-07-22 15:01:02] === CÀO NHÓM HOÀN TẤT THÀNH CÔNG ===
+
+[2026-07-22 15:01:02] === STARTING GROUP SEARCH & JOIN TASK ===
+👉 Đang cố gắng kết nối tới trình duyệt Chrome ở 127.0.0.1:9222...
+[!] Error resolving WebSocket URL: HTTPConnectionPool(host='127.0.0.1', port=9222): Max retries exceeded with url: /json/version (Caused by ConnectTimeoutError(<HTTPConnection(host='127.0.0.1', port=9222) at 0x17971cfb620>, 'Connection to 127.0.0.1 timed out. (connect timeout=2)'))
+❌ LỖI KẾT NỐI: Không thể phân giải WebSocket URL ở 127.0.0.1:9222 (IP: 127.0.0.1).
+
+[2026-07-22 15:01:05] === FINISHED GROUP SEARCH & JOIN TASK ===
+
+[2026-07-22 15:01:05] === STARTING GROUP SEARCH & JOIN TASK ===
+👉 Đang cố gắng kết nối tới trình duyệt Chrome ở 127.0.0.1:9222...
+[!] Error resolving WebSocket URL: HTTPConnectionPool(host='127.0.0.1', port=9222): Max retries exceeded with url: /json/version (Caused by ConnectTimeoutError(<HTTPConnection(host='127.0.0.1', port=9222) at 0x1c4148e7620>, 'Connection to 127.0.0.1 timed out. (connect timeout=2)'))
+❌ LỖI KẾT NỐI: Không thể phân giải WebSocket URL ở 127.0.0.1:9222 (IP: 127.0.0.1).
+
+[2026-07-22 15:01:08] === FINISHED GROUP SEARCH & JOIN TASK ===
+
+[2026-07-22 15:04:14] === KHỞI ĐỘNG CÀO THU THẬP NHÓM ===
+Từ khóa tìm kiếm: ly nhựa
+👉 Đang kết nối tới Chrome ở 127.0.0.1:9222...
+[!] Error resolving WebSocket URL: HTTPConnectionPool(host='127.0.0.1', port=9222): Max retries exceeded with url: /json/version (Caused by ConnectTimeoutError(<HTTPConnection(host='127.0.0.1', port=9222) at 0x2d79202f620>, 'Connection to 127.0.0.1 timed out. (connect timeout=2)'))
+❌ LỖI KẾT NỐI: Không thể cào/phân giải WebSocket URL ở 127.0.0.1:9222 (IP: 127.0.0.1).
+[2026-07-22 15:04:17] === CÀO NHÓM HOÀN TẤT THÀNH CÔNG ===
+
+[2026-07-22 15:04:17] === KHỞI ĐỘNG CÀO THU THẬP NHÓM ===
+Từ khóa tìm kiếm: ly nhựa
+👉 Đang kết nối tới Chrome ở 127.0.0.1:9222...
+[!] Error resolving WebSocket URL: HTTPConnectionPool(host='127.0.0.1', port=9222): Max retries exceeded with url: /json/version (Caused by ConnectTimeoutError(<HTTPConnection(host='127.0.0.1', port=9222) at 0x2290f45f620>, 'Connection to 127.0.0.1 timed out. (connect timeout=2)'))
+❌ LỖI KẾT NỐI: Không thể cào/phân giải WebSocket URL ở 127.0.0.1:9222 (IP: 127.0.0.1).
+[2026-07-22 15:04:20] === CÀO NHÓM HOÀN TẤT THÀNH CÔNG ===
+
+[2026-07-22 15:04:20] === KHỞI ĐỘNG CÀO THU THẬP NHÓM ===
+Từ khóa tìm kiếm: ly nhựa
+👉 Đang kết nối tới Chrome ở 127.0.0.1:9222...
+[!] Error resolving WebSocket URL: HTTPConnectionPool(host='127.0.0.1', port=9222): Max retries exceeded with url: /json/version (Caused by ConnectTimeoutError(<HTTPConnection(host='127.0.0.1', port=9222) at 0x1a0456df620>, 'Connection to 127.0.0.1 timed out. (connect timeout=2)'))
+❌ LỖI KẾT NỐI: Không thể cào/phân giải WebSocket URL ở 127.0.0.1:9222 (IP: 127.0.0.1).
+[2026-07-22 15:04:23] === CÀO NHÓM HOÀN TẤT THÀNH CÔNG ===
+
+[2026-07-22 15:04:28] === KHỞI ĐỘNG CÀO THU THẬP NHÓM ===
+Từ khóa tìm kiếm: ly nhựa
+👉 Đang kết nối tới Chrome ở 127.0.0.1:9222...
+[!] Error resolving WebSocket URL: HTTPConnectionPool(host='127.0.0.1', port=9222): Max retries exceeded with url: /json/version (Caused by ConnectTimeoutError(<HTTPConnection(host='127.0.0.1', port=9222) at 0x201a482f620>, 'Connection to 127.0.0.1 timed out. (connect timeout=2)'))
+❌ LỖI KẾT NỐI: Không thể cào/phân giải WebSocket URL ở 127.0.0.1:9222 (IP: 127.0.0.1).
+[2026-07-22 15:04:30] === CÀO NHÓM HOÀN TẤT THÀNH CÔNG ===
+
+[2026-07-22 15:04:31] === KHỞI ĐỘNG CÀO THU THẬP NHÓM ===
+Từ khóa tìm kiếm: ly nhựa
+👉 Đang kết nối tới Chrome ở 127.0.0.1:9222...
+[!] Error resolving WebSocket URL: HTTPConnectionPool(host='127.0.0.1', port=9222): Max retries exceeded with url: /json/version (Caused by ConnectTimeoutError(<HTTPConnection(host='127.0.0.1', port=9222) at 0x21c93f5f620>, 'Connection to 127.0.0.1 timed out. (connect timeout=2)'))
+❌ LỖI KẾT NỐI: Không thể cào/phân giải WebSocket URL ở 127.0.0.1:9222 (IP: 127.0.0.1).
+[2026-07-22 15:04:33] === CÀO NHÓM HOÀN TẤT THÀNH CÔNG ===
+
+[2026-07-22 15:42:47] === STARTING GROUP CRAWLER TASK FOR 'ly nhựa' ===
+👉 Đang kết nối tới Chrome ở 127.0.0.1:9222...
+[!] Error resolving WebSocket URL: HTTPConnectionPool(host='127.0.0.1', port=9222): Max retries exceeded with url: /json/version (Caused by ConnectTimeoutError(<HTTPConnection(host='127.0.0.1', port=9222) at 0x2673654f620>, 'Connection to 127.0.0.1 timed out. (connect timeout=2)'))
+❌ LỖI KẾT NỐI: Không thể cào/phân giải WebSocket URL ở 127.0.0.1:9222 (IP: 127.0.0.1).
+
+[2026-07-22 15:42:51] === FINISHED GROUP CRAWLER TASK ===
+
+[2026-07-22 15:42:57] === STARTING GROUP SEARCH & JOIN TASK ===
+👉 Đang cố gắng kết nối tới trình duyệt Chrome ở 127.0.0.1:9222...
+[!] Error resolving WebSocket URL: HTTPConnectionPool(host='127.0.0.1', port=9222): Max retries exceeded with url: /json/version (Caused by ConnectTimeoutError(<HTTPConnection(host='127.0.0.1', port=9222) at 0x1c650997620>, 'Connection to 127.0.0.1 timed out. (connect timeout=2)'))
+❌ LỖI KẾT NỐI: Không thể phân giải WebSocket URL ở 127.0.0.1:9222 (IP: 127.0.0.1).
+
+[2026-07-22 15:43:00] === FINISHED GROUP SEARCH & JOIN TASK ===
+
+[2026-07-22 15:46:21] === STARTING GROUP CRAWLER TASK FOR 'ly nhựa' ===
+👉 Đang kết nối tới Chrome ở 127.0.0.1:9222...
+[!] Error resolving WebSocket URL: HTTPConnectionPool(host='127.0.0.1', port=9222): Max retries exceeded with url: /json/version (Caused by ConnectTimeoutError(<HTTPConnection(host='127.0.0.1', port=9222) at 0x17755aef620>, 'Connection to 127.0.0.1 timed out. (connect timeout=2)'))
+❌ LỖI KẾT NỐI: Không thể cào/phân giải WebSocket URL ở 127.0.0.1:9222 (IP: 127.0.0.1).
+
+[2026-07-22 15:46:25] === FINISHED GROUP CRAWLER TASK ===
+
+[2026-07-22 15:46:25] === STARTING GROUP CRAWLER TASK FOR 'ly nhựa' ===
+👉 Đang kết nối tới Chrome ở 127.0.0.1:9222...
+[!] Error resolving WebSocket URL: HTTPConnectionPool(host='127.0.0.1', port=9222): Max retries exceeded with url: /json/version (Caused by ConnectTimeoutError(<HTTPConnection(host='127.0.0.1', port=9222) at 0x1429b9fb620>, 'Connection to 127.0.0.1 timed out. (connect timeout=2)'))
+❌ LỖI KẾT NỐI: Không thể cào/phân giải WebSocket URL ở 127.0.0.1:9222 (IP: 127.0.0.1).
+
+[2026-07-22 15:46:28] === FINISHED GROUP CRAWLER TASK ===
+
+[2026-07-22 15:46:28] === STARTING GROUP CRAWLER TASK FOR 'ly nhựa' ===
+👉 Đang kết nối tới Chrome ở 127.0.0.1:9222...
+[!] Error resolving WebSocket URL: HTTPConnectionPool(host='127.0.0.1', port=9222): Max retries exceeded with url: /json/version (Caused by ConnectTimeoutError(<HTTPConnection(host='127.0.0.1', port=9222) at 0x1c86ac5f620>, 'Connection to 127.0.0.1 timed out. (connect timeout=2)'))
+❌ LỖI KẾT NỐI: Không thể cào/phân giải WebSocket URL ở 127.0.0.1:9222 (IP: 127.0.0.1).
+
+[2026-07-22 15:46:31] === FINISHED GROUP CRAWLER TASK ===
+
+[2026-07-22 15:46:31] === STARTING GROUP CRAWLER TASK FOR 'ly nhựa' ===
+👉 Đang kết nối tới Chrome ở 127.0.0.1:9222...
+[!] Error resolving WebSocket URL: HTTPConnectionPool(host='127.0.0.1', port=9222): Max retries exceeded with url: /json/version (Caused by ConnectTimeoutError(<HTTPConnection(host='127.0.0.1', port=9222) at 0x18c9e0fb620>, 'Connection to 127.0.0.1 timed out. (connect timeout=2)'))
+❌ LỖI KẾT NỐI: Không thể cào/phân giải WebSocket URL ở 127.0.0.1:9222 (IP: 127.0.0.1).
+
+[2026-07-22 15:46:34] === FINISHED GROUP CRAWLER TASK ===
+
+[2026-07-22 15:48:15] === STARTING GROUP CRAWLER TASK FOR 'ly nhựa' ===
+👉 Đang kết nối tới Chrome ở 127.0.0.1:9222...
+[!] Error resolving WebSocket URL: HTTPConnectionPool(host='127.0.0.1', port=9222): Max retries exceeded with url: /json/version (Caused by ConnectTimeoutError(<HTTPConnection(host='127.0.0.1', port=9222) at 0x23cc15bf620>, 'Connection to 127.0.0.1 timed out. (connect timeout=2)'))
+❌ LỖI KẾT NỐI: Không thể cào/phân giải WebSocket URL ở 127.0.0.1:9222 (IP: 127.0.0.1).
+
+[2026-07-22 15:48:18] === FINISHED GROUP CRAWLER TASK ===
+
+[2026-07-22 15:48:18] === STARTING GROUP CRAWLER TASK FOR 'ly nhựa' ===
+👉 Đang kết nối tới Chrome ở 127.0.0.1:9222...
+[!] Error resolving WebSocket URL: HTTPConnectionPool(host='127.0.0.1', port=9222): Max retries exceeded with url: /json/version (Caused by ConnectTimeoutError(<HTTPConnection(host='127.0.0.1', port=9222) at 0x12275fa3620>, 'Connection to 127.0.0.1 timed out. (connect timeout=2)'))
+❌ LỖI KẾT NỐI: Không thể cào/phân giải WebSocket URL ở 127.0.0.1:9222 (IP: 127.0.0.1).
+
+[2026-07-22 15:48:21] === FINISHED GROUP CRAWLER TASK ===
+
+[2026-07-22 15:48:22] === STARTING GROUP CRAWLER TASK FOR 'ly nhựa' ===
+👉 Đang kết nối tới Chrome ở 127.0.0.1:9222...
+[!] Error resolving WebSocket URL: HTTPConnectionPool(host='127.0.0.1', port=9222): Max retries exceeded with url: /json/version (Caused by ConnectTimeoutError(<HTTPConnection(host='127.0.0.1', port=9222) at 0x20f2035b620>, 'Connection to 127.0.0.1 timed out. (connect timeout=2)'))
+❌ LỖI KẾT NỐI: Không thể cào/phân giải WebSocket URL ở 127.0.0.1:9222 (IP: 127.0.0.1).
+
+[2026-07-22 15:48:25] === FINISHED GROUP CRAWLER TASK ===
+
+[2026-07-22 15:48:28] === STARTING GROUP CRAWLER TASK FOR 'ly nhựa' ===
+👉 Đang kết nối tới Chrome ở 127.0.0.1:9222...
+[!] Error resolving WebSocket URL: HTTPConnectionPool(host='127.0.0.1', port=9222): Max retries exceeded with url: /json/version (Caused by ConnectTimeoutError(<HTTPConnection(host='127.0.0.1', port=9222) at 0x2a6ddf7b620>, 'Connection to 127.0.0.1 timed out. (connect timeout=2)'))
+❌ LỖI KẾT NỐI: Không thể cào/phân giải WebSocket URL ở 127.0.0.1:9222 (IP: 127.0.0.1).
+
+[2026-07-22 15:48:31] === FINISHED GROUP CRAWLER TASK ===
+
+[2026-07-22 15:48:31] === STARTING GROUP CRAWLER TASK FOR 'ly nhựa' ===
+👉 Đang kết nối tới Chrome ở 127.0.0.1:9222...
+[!] Error resolving WebSocket URL: HTTPConnectionPool(host='127.0.0.1', port=9222): Max retries exceeded with url: /json/version (Caused by ConnectTimeoutError(<HTTPConnection(host='127.0.0.1', port=9222) at 0x1e35307f620>, 'Connection to 127.0.0.1 timed out. (connect timeout=2)'))
+❌ LỖI KẾT NỐI: Không thể cào/phân giải WebSocket URL ở 127.0.0.1:9222 (IP: 127.0.0.1).
+
+[2026-07-22 15:48:34] === FINISHED GROUP CRAWLER TASK ===
+
+[2026-07-22 15:48:34] === STARTING GROUP CRAWLER TASK FOR 'ly nhựa' ===
+👉 Đang kết nối tới Chrome ở 127.0.0.1:9222...
+[!] Error resolving WebSocket URL: HTTPConnectionPool(host='127.0.0.1', port=9222): Max retries exceeded with url: /json/version (Caused by ConnectTimeoutError(<HTTPConnection(host='127.0.0.1', port=9222) at 0x278538bb620>, 'Connection to 127.0.0.1 timed out. (connect timeout=2)'))
+❌ LỖI KẾT NỐI: Không thể cào/phân giải WebSocket URL ở 127.0.0.1:9222 (IP: 127.0.0.1).
+
+[2026-07-22 15:48:37] === FINISHED GROUP CRAWLER TASK ===
+
+[2026-07-22 15:48:37] === STARTING GROUP CRAWLER TASK FOR 'ly nhựa' ===
+👉 Đang kết nối tới Chrome ở 127.0.0.1:9222...
+[!] Error resolving WebSocket URL: HTTPConnectionPool(host='127.0.0.1', port=9222): Max retries exceeded with url: /json/version (Caused by ConnectTimeoutError(<HTTPConnection(host='127.0.0.1', port=9222) at 0x221e79af620>, 'Connection to 127.0.0.1 timed out. (connect timeout=2)'))
+❌ LỖI KẾT NỐI: Không thể cào/phân giải WebSocket URL ở 127.0.0.1:9222 (IP: 127.0.0.1).
+
+[2026-07-22 15:48:41] === FINISHED GROUP CRAWLER TASK ===
+
+[2026-07-22 15:48:41] === STARTING GROUP CRAWLER TASK FOR 'ly nhựa' ===
+👉 Đang kết nối tới Chrome ở 127.0.0.1:9222...
+[!] Error resolving WebSocket URL: HTTPConnectionPool(host='127.0.0.1', port=9222): Max retries exceeded with url: /json/version (Caused by ConnectTimeoutError(<HTTPConnection(host='127.0.0.1', port=9222) at 0x1b9b165f620>, 'Connection to 127.0.0.1 timed out. (connect timeout=2)'))
+❌ LỖI KẾT NỐI: Không thể cào/phân giải WebSocket URL ở 127.0.0.1:9222 (IP: 127.0.0.1).
+
+[2026-07-22 15:48:44] === FINISHED GROUP CRAWLER TASK ===
+
+[2026-07-22 15:49:52] === STARTING GROUP CRAWLER TASK FOR 'ly nhựa' ===
+👉 Đang kết nối tới Chrome ở 127.0.0.1:9222...
+[!] Error resolving WebSocket URL: HTTPConnectionPool(host='127.0.0.1', port=9222): Max retries exceeded with url: /json/version (Caused by ConnectTimeoutError(<HTTPConnection(host='127.0.0.1', port=9222) at 0x1cb7b2df620>, 'Connection to 127.0.0.1 timed out. (connect timeout=2)'))
+❌ LỖI KẾT NỐI: Không thể cào/phân giải WebSocket URL ở 127.0.0.1:9222 (IP: 127.0.0.1).
+
+[2026-07-22 15:49:55] === FINISHED GROUP CRAWLER TASK ===
+
+[2026-07-22 15:49:55] === STARTING GROUP CRAWLER TASK FOR 'ly nhựa' ===
+👉 Đang kết nối tới Chrome ở 127.0.0.1:9222...
+[!] Error resolving WebSocket URL: HTTPConnectionPool(host='127.0.0.1', port=9222): Max retries exceeded with url: /json/version (Caused by ConnectTimeoutError(<HTTPConnection(host='127.0.0.1', port=9222) at 0x1e09f07f620>, 'Connection to 127.0.0.1 timed out. (connect timeout=2)'))
+❌ LỖI KẾT NỐI: Không thể cào/phân giải WebSocket URL ở 127.0.0.1:9222 (IP: 127.0.0.1).
+
+[2026-07-22 15:49:58] === FINISHED GROUP CRAWLER TASK ===
+
+[2026-07-22 15:49:58] === STARTING GROUP CRAWLER TASK FOR 'ly nhựa' ===
+👉 Đang kết nối tới Chrome ở 127.0.0.1:9222...
+[!] Error resolving WebSocket URL: HTTPConnectionPool(host='127.0.0.1', port=9222): Max retries exceeded with url: /json/version (Caused by ConnectTimeoutError(<HTTPConnection(host='127.0.0.1', port=9222) at 0x2085776b620>, 'Connection to 127.0.0.1 timed out. (connect timeout=2)'))
+❌ LỖI KẾT NỐI: Không thể cào/phân giải WebSocket URL ở 127.0.0.1:9222 (IP: 127.0.0.1).
+
+[2026-07-22 15:50:01] === FINISHED GROUP CRAWLER TASK ===
+
+[2026-07-22 15:50:01] === STARTING GROUP CRAWLER TASK FOR 'ly nhựa' ===
+👉 Đang kết nối tới Chrome ở 127.0.0.1:9222...
+[!] Error resolving WebSocket URL: HTTPConnectionPool(host='127.0.0.1', port=9222): Max retries exceeded with url: /json/version (Caused by ConnectTimeoutError(<HTTPConnection(host='127.0.0.1', port=9222) at 0x2457640f620>, 'Connection to 127.0.0.1 timed out. (connect timeout=2)'))
+❌ LỖI KẾT NỐI: Không thể cào/phân giải WebSocket URL ở 127.0.0.1:9222 (IP: 127.0.0.1).
+
+[2026-07-22 15:50:05] === FINISHED GROUP CRAWLER TASK ===
+
+[2026-07-22 15:50:05] === STARTING GROUP CRAWLER TASK FOR 'ly nhựa' ===
+👉 Đang kết nối tới Chrome ở 127.0.0.1:9222...
+[!] Error resolving WebSocket URL: HTTPConnectionPool(host='127.0.0.1', port=9222): Max retries exceeded with url: /json/version (Caused by ConnectTimeoutError(<HTTPConnection(host='127.0.0.1', port=9222) at 0x1ce4947b620>, 'Connection to 127.0.0.1 timed out. (connect timeout=2)'))
+❌ LỖI KẾT NỐI: Không thể cào/phân giải WebSocket URL ở 127.0.0.1:9222 (IP: 127.0.0.1).
+
+[2026-07-22 15:50:08] === FINISHED GROUP CRAWLER TASK ===
+
+[2026-07-22 15:50:08] === STARTING GROUP CRAWLER TASK FOR 'ly nhựa' ===
+👉 Đang kết nối tới Chrome ở 127.0.0.1:9222...
+[!] Error resolving WebSocket URL: HTTPConnectionPool(host='127.0.0.1', port=9222): Max retries exceeded with url: /json/version (Caused by ConnectTimeoutError(<HTTPConnection(host='127.0.0.1', port=9222) at 0x267b6ca3620>, 'Connection to 127.0.0.1 timed out. (connect timeout=2)'))
+❌ LỖI KẾT NỐI: Không thể cào/phân giải WebSocket URL ở 127.0.0.1:9222 (IP: 127.0.0.1).
+
+[2026-07-22 15:50:11] === FINISHED GROUP CRAWLER TASK ===
+
+[2026-07-22 15:50:11] === STARTING GROUP CRAWLER TASK FOR 'ly nhựa' ===
+👉 Đang kết nối tới Chrome ở 127.0.0.1:9222...
+[!] Error resolving WebSocket URL: HTTPConnectionPool(host='127.0.0.1', port=9222): Max retries exceeded with url: /json/version (Caused by ConnectTimeoutError(<HTTPConnection(host='127.0.0.1', port=9222) at 0x22628683620>, 'Connection to 127.0.0.1 timed out. (connect timeout=2)'))
+❌ LỖI KẾT NỐI: Không thể cào/phân giải WebSocket URL ở 127.0.0.1:9222 (IP: 127.0.0.1).
+
+[2026-07-22 15:50:14] === FINISHED GROUP CRAWLER TASK ===
+
+[2026-07-22 15:50:14] === STARTING GROUP CRAWLER TASK FOR 'ly nhựa' ===
+👉 Đang kết nối tới Chrome ở 127.0.0.1:9222...
+[!] Error resolving WebSocket URL: HTTPConnectionPool(host='127.0.0.1', port=9222): Max retries exceeded with url: /json/version (Caused by ConnectTimeoutError(<HTTPConnection(host='127.0.0.1', port=9222) at 0x174b9eff620>, 'Connection to 127.0.0.1 timed out. (connect timeout=2)'))
+❌ LỖI KẾT NỐI: Không thể cào/phân giải WebSocket URL ở 127.0.0.1:9222 (IP: 127.0.0.1).
+
+[2026-07-22 15:50:17] === FINISHED GROUP CRAWLER TASK ===
+
+[2026-07-22 15:50:17] === STARTING GROUP CRAWLER TASK FOR 'ly nhựa' ===
+👉 Đang kết nối tới Chrome ở 127.0.0.1:9222...
+[!] Error resolving WebSocket URL: HTTPConnectionPool(host='127.0.0.1', port=9222): Max retries exceeded with url: /json/version (Caused by ConnectTimeoutError(<HTTPConnection(host='127.0.0.1', port=9222) at 0x25d2152f620>, 'Connection to 127.0.0.1 timed out. (connect timeout=2)'))
+❌ LỖI KẾT NỐI: Không thể cào/phân giải WebSocket URL ở 127.0.0.1:9222 (IP: 127.0.0.1).
+
+[2026-07-22 15:50:21] === FINISHED GROUP CRAWLER TASK ===
+
+[2026-07-22 15:50:21] === STARTING GROUP SEARCH & JOIN TASK ===
+👉 Đang cố gắng kết nối tới trình duyệt Chrome ở 127.0.0.1:9222...
+[!] Error resolving WebSocket URL: HTTPConnectionPool(host='127.0.0.1', port=9222): Max retries exceeded with url: /json/version (Caused by ConnectTimeoutError(<HTTPConnection(host='127.0.0.1', port=9222) at 0x198ab1a7620>, 'Connection to 127.0.0.1 timed out. (connect timeout=2)'))
+❌ LỖI KẾT NỐI: Không thể phân giải WebSocket URL ở 127.0.0.1:9222 (IP: 127.0.0.1).
+
+[2026-07-22 15:50:24] === FINISHED GROUP SEARCH & JOIN TASK ===
+
+[2026-07-22 15:53:30] === STARTING GROUP CRAWLER TASK FOR 'ly nhựa' ===
+👉 Đang kết nối tới Chrome ở 127.0.0.1:9222...
+✅ Kết nối Chrome THÀNH CÔNG!
+➡️ Đang mở trang tìm kiếm nhóm với từ khóa 'ly nhựa'...
+Đang cuộn trang xuống để load thêm nhóm...
+Đang phân tích trang để trích xuất link nhóm...
+✅ Đã quét xong! Tìm thấy 68 nhóm cho từ khóa 'ly nhựa'.
+Lưu danh sách tại: D:\Cong_Tu_Vinh_Long\postiz-app\apps\geta_claw_ai\scripts\crawled_groups.json
+ℹ️ Đã đóng tab tự động hóa.
+
+[2026-07-22 15:53:56] === FINISHED GROUP CRAWLER TASK ===
+
+[2026-07-22 15:53:56] === STARTING GROUP SEARCH & JOIN TASK ===
+Đã tham gia nhóm 'Ly Nhựa, Ly Giấy, Ống Hút, Chai Nhựa 💕' (https://www.facebook.com/groups/206966577240582/) vào lúc 2026-07-22 15:54:34
+Đã tham gia nhóm 'In Ly Nhựa - In Cốc Nhựa - In Cốc Giấy - Ly Nhựa - In Ly Nhựa Theo Yêu Cầu' (https://www.facebook.com/groups/649539414286627/) vào lúc 2026-07-22 15:54:59
+Đã tham gia nhóm 'Nguồn sỉ : Hộp cơm, ly nhựa, đồ dùng 1 lần GIÁ RẺ ✅✅​' (https://www.facebook.com/groups/sihopcomlynhua/) vào lúc 2026-07-22 15:55:27
+Đã tham gia nhóm 'Hội ly nhựa , ly giấy in logo giá rẻ' (https://www.facebook.com/groups/704262857433967/) vào lúc 2026-07-22 15:55:54
+Đã tham gia nhóm 'Hộp cơm, ly nhựa, đồ dùng 1 lần GIÁ RẺ ✅✅' (https://www.facebook.com/groups/267018808832085/) vào lúc 2026-07-22 15:56:30
+Đã tham gia nhóm 'Hiệp Hội Mua Bán Nhựa Phế Liệu Việt Nam' (https://www.facebook.com/groups/muabannhuaphelieuvn/) vào lúc 2026-07-22 15:57:19
+Đã tham gia nhóm 'Hiệp hội nhựa Việt Nam' (https://www.facebook.com/groups/vinaplas/) vào lúc 2026-07-22 15:57:47
+Đã tham gia nhóm 'Ly nhựa hộp cơm ống hút đồ sử dụng 1 lần' (https://www.facebook.com/groups/4679680962043632/) vào lúc 2026-07-22 15:58:24
+Đã tham gia nhóm 'THANH LÝ KHAY NHỰA, SỌT NHỰA, SÓNG NHỰA GIÁ RẺ' (https://www.facebook.com/groups/1201042140469620/) vào lúc 2026-07-22 15:58:54
+Đã tham gia nhóm 'Mua Bán Nhựa Phế Liệu' (https://www.facebook.com/groups/378506965966200/) vào lúc 2026-07-22 15:59:26
+Đã tham gia nhóm 'Nguồn Hàng: Ly Nhựa, Ly Giấy, Muỗng, Ống Hút, Bao Bì, Hộp Nhựa' (https://www.facebook.com/groups/nguonhangbaobi/) vào lúc 2026-07-22 16:00:14
+Đã tham gia nhóm 'HỘI IN LY NHỰA - LY GIẤY GIÁ RẺ MIỀN NAM' (https://www.facebook.com/groups/694492995173645/) vào lúc 2026-07-22 16:00:42
+Đã tham gia nhóm 'Hiệp Hội Sản Xuất Bao Bì Can Nhựa,Chai Lọ Nhựa Pet,Hdpe,Pp,Pc' (https://www.facebook.com/groups/sanxuatbaobinhua/) vào lúc 2026-07-22 16:01:11
+Đã tham gia nhóm 'Hiệp Hội Nhựa Miền Nam' (https://www.facebook.com/groups/HiepHoiNhuaVietNam/) vào lúc 2026-07-22 16:01:41
+Đã tham gia nhóm 'Hội Thổi Can Nhựa, Phao Nhựa, Bồn, Thùng Nhựa, Chai Lọ Nhựa, Máy Ngành Nhựa' (https://www.facebook.com/groups/4849869711711409/) vào lúc 2026-07-22 16:02:11
+Đã tham gia nhóm 'In Ly nhựa bình Tân' (https://www.facebook.com/groups/775989539979959/) vào lúc 2026-07-22 16:02:59
+Đã tham gia nhóm 'Cung Cấp Hũ Nhựa, Chai lọ nhựa giá sỉ' (https://www.facebook.com/groups/328953620620947/) vào lúc 2026-07-22 16:03:35
+Đã tham gia nhóm 'Nhóm Ly nhựa in logo giá rẻ' (https://www.facebook.com/groups/743924255796119/) vào lúc 2026-07-22 16:04:05
+Đã tham gia nhóm 'Hội chai, can, lọ Nhựa HDPE♻️ Miền Nam' (https://www.facebook.com/groups/914322506218229/) vào lúc 2026-07-22 16:04:35
+Đã tham gia nhóm 'Hội Thu Mua - Trao Đổi Nhựa Phế Liệu Miền Bắc' (https://www.facebook.com/groups/654722068515088/) vào lúc 2026-07-22 16:05:05
+Đã tham gia nhóm 'Hội Mua Bán - Thanh Lý Ống Nhựa Toàn Quốc (PVC_HDPE_PPR)' (https://www.facebook.com/groups/512059156896968/) vào lúc 2026-07-22 16:05:57
+Đã tham gia nhóm 'Ly nhựa, ly giấy, muỗng, ống hút - Bao bì trà sữa, cà phê' (https://www.facebook.com/groups/lynhua/) vào lúc 2026-07-22 16:06:30
+Đã tham gia nhóm 'Hội Thương Mại Nhựa TPHCM' (https://www.facebook.com/groups/986573081406809/) vào lúc 2026-07-22 16:07:01
+Đã tham gia nhóm 'nguồn si : ly nhựa ukp muỗng ống hút ly giấy tô giấy. các loại ly nhựa' (https://www.facebook.com/groups/756614280196132/) vào lúc 2026-07-22 16:07:35
+Đã tham gia nhóm 'Sóng Nhựa, Khay Nhựa, Pallet, Thùng Nhựa Thành Phố Hồ Chí Minh' (https://www.facebook.com/groups/616983099565815/) vào lúc 2026-07-22 16:08:04
+Đã tham gia nhóm 'In Ly Nhựa - Ly Trà Sữa' (https://www.facebook.com/groups/573151294823823/) vào lúc 2026-07-22 16:08:57
+
+[2026-07-22 16:09:52] === STARTING GROUP SEARCH & JOIN TASK ===
+Đã tham gia nhóm 'Ly nhựa, Ly giấy, Ống hút,Muỗng, Túi ly, In Logo Trà Sữa_Cafe.' (https://www.facebook.com/groups/baobidungmotlan/) vào lúc 2026-07-22 16:14:45
+Đã tham gia nhóm 'Hộp xốp, bao bì nhựa, ly nhựa, ống hút, muỗng, đũa, đồ dùng 1 lần GIÁ RẺ ✅✅' (https://www.facebook.com/groups/379465990307377/) vào lúc 2026-07-22 16:15:10
+Đã tham gia nhóm 'Hội Mua Bán Nhựa Pet' (https://www.facebook.com/groups/2157652107711035/) vào lúc 2026-07-22 16:15:38
+Đã tham gia nhóm 'Hội nhựa phế liệu Bình Dương' (https://www.facebook.com/groups/622623067392244/) vào lúc 2026-07-22 16:16:04
+Đã tham gia nhóm 'tổng kho đồ dùng 1 lần - 1lan.vn' (https://www.facebook.com/groups/916459789448081/) vào lúc 2026-07-22 16:16:30
+Đã tham gia nhóm 'HỘI MUA BÁN MÁY NGÀNH NHỰA' (https://www.facebook.com/groups/614011946296378/) vào lúc 2026-07-22 16:17:20
+Đã tham gia nhóm 'Thùng nhựa thanh lý' (https://www.facebook.com/groups/205044072552584/) vào lúc 2026-07-22 16:17:42
+Đã tham gia nhóm 'Bao bì, ly nhựa, ống hút..... đồ dùng 1 lần <3' (https://www.facebook.com/groups/1054238925442907/) vào lúc 2026-07-22 16:18:08
+Đã tham gia nhóm 'Nhựa Phế Liệu Miền Bắc (Nhóm Chính)' (https://www.facebook.com/groups/1282205506010952/) vào lúc 2026-07-22 16:18:34
+Đã tham gia nhóm 'HỘI NHỰA MIỀN NAM' (https://www.facebook.com/groups/725574352577779/) vào lúc 2026-07-22 16:18:56
+Đã tham gia nhóm 'In ly nhựa - Sài Gòn giá rẻ' (https://www.facebook.com/groups/779282496058029/) vào lúc 2026-07-22 16:19:43
+Đã tham gia nhóm 'Mua Bán Phế Liệu Nhựa Các Loại' (https://www.facebook.com/groups/124667387866535/) vào lúc 2026-07-22 16:20:07
+Đã tham gia nhóm 'ĐỒ DÙNG MỘT LẦN , HỘP XỐP , LY NHỰA, NILON ….' (https://www.facebook.com/groups/5649059461815765/) vào lúc 2026-07-22 16:20:35
+Đã tham gia nhóm 'sỉ, lẻ chai nhựa' (https://www.facebook.com/groups/268853825340897/) vào lúc 2026-07-22 16:21:02
+Đã tham gia nhóm 'Ống hút , Màng Ép , Ly Nhựa , Ly giấy , Ly Trà Sữa - Đồ Nhựa' (https://www.facebook.com/groups/405462485816128/) vào lúc 2026-07-22 16:21:27
+Đã tham gia nhóm 'NGHIỆN NHỰA' (https://www.facebook.com/groups/1246286956929415/) vào lúc 2026-07-22 16:22:16
+Đã tham gia nhóm 'Bao bì, ly nhựa, hộp cơm, đồ dùng 1 lần GIÁ RẺ NHẤT TPHCM ✅✅' (https://www.facebook.com/groups/957067591908421/) vào lúc 2026-07-22 16:22:42
+Đã tham gia nhóm 'Hiệp Hội Nhựa Miền Bắc' (https://www.facebook.com/groups/1650256838591593/) vào lúc 2026-07-22 16:23:05
+Đã tham gia nhóm 'Nguồn sỉ lẻ: Ly giấy - Cốc giấy - Ly nhựa - Cốc nhựa toàn quốc.' (https://www.facebook.com/groups/3432934370286709/) vào lúc 2026-07-22 16:23:28
+Đã tham gia nhóm 'Khay Nhựa - Cũ , Mới' (https://www.facebook.com/groups/1909943769336861/) vào lúc 2026-07-22 16:23:54
+Đã tham gia nhóm 'Mua Bán Phế Liệu Nhựa(kv miền nam)' (https://www.facebook.com/groups/403365877564385/) vào lúc 2026-07-22 16:24:39
+Đã tham gia nhóm 'hiệp hội nhựa miền bắc' (https://www.facebook.com/groups/4462689453782759/) vào lúc 2026-07-22 16:25:09
+Đã tham gia nhóm 'Hội Phế Liệu Nhựa PVC' (https://www.facebook.com/groups/3179080249011961/) vào lúc 2026-07-22 16:25:33
+Đã tham gia nhóm 'Chợ mua bán ĐỒ NHỰA DÙNG 1 LẦN ( BỌC NYLON, LY -CHÉN -CHAI NHỰA, HỘP XỐP )' (https://www.facebook.com/groups/922584909139274/) vào lúc 2026-07-22 16:25:59
+Đã tham gia nhóm 'Hội mua bán trao đổi các loại nhựa PE, PP, PET, HD… (Uy Tín)' (https://www.facebook.com/groups/1062660564613311/) vào lúc 2026-07-22 16:26:24
+Đã tham gia nhóm 'Hội mua bán nhựa hd và pp' (https://www.facebook.com/groups/640793381417925/) vào lúc 2026-07-22 16:27:09
+Đã tham gia nhóm 'Hội In Ly Nhựa, Cóc Nhựa Giá Xưởng - Toàn Quốc' (https://www.facebook.com/groups/933201888682253/) vào lúc 2026-07-22 16:27:35
+Đã tham gia nhóm 'Hội mua bán nhựa phế liệu khu vực Bình Dương' (https://www.facebook.com/groups/2391298914385172/) vào lúc 2026-07-22 16:28:00
+Đã tham gia nhóm 'phi nhựa' (https://www.facebook.com/groups/183975246265744/) vào lúc 2026-07-22 16:28:23
+Đã tham gia nhóm 'HỘI MUA BÁN MÁY MÓC NGÀNH NHỰA CŨ' (https://www.facebook.com/groups/204069392495430/) vào lúc 2026-07-22 16:28:50
+Đã tham gia nhóm 'Mua bán thùng nhựa công nghiệp mới và cũ' (https://www.facebook.com/groups/muabanthungnhua/) vào lúc 2026-07-22 16:29:38
+Đã tham gia nhóm 'In Ly Nhựa, Ly Giấy Trà Sữa Biên Hòa Đồng Nai | Sỉ Lẻ Bao Bì Dùng Một Lần' (https://www.facebook.com/groups/1609709573652983/) vào lúc 2026-07-22 16:30:04
+Đã tham gia nhóm 'HỘI IN LY NHỰA BÌNH DƯƠNG - HỒ CHÍ MINH' (https://www.facebook.com/groups/249998187945859/) vào lúc 2026-07-22 16:30:31
+Đã tham gia nhóm 'MÁY MÓC NGÀNH NHỰA' (https://www.facebook.com/groups/383304989878167/) vào lúc 2026-07-22 16:30:58
+Đã tham gia nhóm 'Chợ Nhựa Phế Liệu - Máy Ngành Nhựa Cũ Các Loại' (https://www.facebook.com/groups/2392296357665045/) vào lúc 2026-07-22 16:31:22
+Đã tham gia nhóm 'Khay nhựa cũ thành lý' (https://www.facebook.com/groups/2642391662580131/) vào lúc 2026-07-22 16:32:09
+Đã tham gia nhóm 'Khay nhựa thanh lý' (https://www.facebook.com/groups/1457428848058525/) vào lúc 2026-07-22 16:32:36
+Đã tham gia nhóm 'Hội Mua Bán Phế Liệu Nhựa' (https://www.facebook.com/groups/2904690299588737/) vào lúc 2026-07-22 16:33:04
+Đã tham gia nhóm 'Nhựa Phế Liệu Miền Nam (Nhóm Chính)' (https://www.facebook.com/groups/231035542882410/) vào lúc 2026-07-22 16:33:30
+Đã tham gia nhóm 'Nhựa Phế Liệu Miền Nam' (https://www.facebook.com/groups/735069337616348/) vào lúc 2026-07-22 16:34:03
+Đã tham gia nhóm 'Ngành Nhựa Việt Nam - Vietnam Plastics' (https://www.facebook.com/groups/miennamhatnhua/) vào lúc 2026-07-22 16:34:58
+👉 Đang cố gắng kết nối tới trình duyệt Chrome ở 127.0.0.1:9222...
+✅ Kết nối Chrome THÀNH CÔNG!
+📂 Lọc danh sách nhóm cho từ khóa: 'ly nhựa'
+📂 Đã đọc danh sách nhóm. Tìm thấy 68 nhóm.
+🔍 Đang quét danh sách các nhóm bạn đã tham gia từ trước...
+✅ Đã phát hiện 13 nhóm bạn đã tham gia trên Facebook.
+⏭️ Bỏ qua nhóm đã tham gia (phát hiện nhanh trước): In Ly nhựa bình Tân (https://www.facebook.com/groups/775989539979959/)
+⏭️ Bỏ qua nhóm đã tham gia (phát hiện nhanh trước): Ly nhựa, ly giấy, muỗng, ống hút - Bao bì trà sữa, cà phê (https://www.facebook.com/groups/lynhua/)
+📝 Sau khi lọc nhanh, còn lại 66/68 nhóm chưa tham gia.
+
+👉 [1/66] Đang truy cập nhóm: 'Ly Nhựa, Ly Giấy, Ống Hút, Chai Nhựa 💕'
+🔗 URL: https://www.facebook.com/groups/206966577240582/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [2/66] Đang truy cập nhóm: 'In Ly Nhựa - In Cốc Nhựa - In Cốc Giấy - Ly Nhựa - In Ly Nhựa Theo Yêu Cầu'
+🔗 URL: https://www.facebook.com/groups/649539414286627/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [3/66] Đang truy cập nhóm: 'Nguồn sỉ : Hộp cơm, ly nhựa, đồ dùng 1 lần GIÁ RẺ ✅✅​'
+🔗 URL: https://www.facebook.com/groups/sihopcomlynhua/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [4/66] Đang truy cập nhóm: 'Hội ly nhựa , ly giấy in logo giá rẻ'
+🔗 URL: https://www.facebook.com/groups/704262857433967/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [5/66] Đang truy cập nhóm: 'Hộp cơm, ly nhựa, đồ dùng 1 lần GIÁ RẺ ✅✅'
+🔗 URL: https://www.facebook.com/groups/267018808832085/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [6/66] Đang truy cập nhóm: 'Hiệp Hội Mua Bán Nhựa Phế Liệu Việt Nam'
+🔗 URL: https://www.facebook.com/groups/muabannhuaphelieuvn/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [7/66] Đang truy cập nhóm: 'Hiệp hội nhựa Việt Nam'
+🔗 URL: https://www.facebook.com/groups/vinaplas/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [8/66] Đang truy cập nhóm: 'Ly nhựa hộp cơm ống hút đồ sử dụng 1 lần'
+🔗 URL: https://www.facebook.com/groups/4679680962043632/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [9/66] Đang truy cập nhóm: 'THANH LÝ KHAY NHỰA, SỌT NHỰA, SÓNG NHỰA GIÁ RẺ'
+🔗 URL: https://www.facebook.com/groups/1201042140469620/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [10/66] Đang truy cập nhóm: 'Mua Bán Nhựa Phế Liệu'
+🔗 URL: https://www.facebook.com/groups/378506965966200/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [11/66] Đang truy cập nhóm: 'Nguồn Hàng: Ly Nhựa, Ly Giấy, Muỗng, Ống Hút, Bao Bì, Hộp Nhựa'
+🔗 URL: https://www.facebook.com/groups/nguonhangbaobi/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [12/66] Đang truy cập nhóm: 'HỘI IN LY NHỰA - LY GIẤY GIÁ RẺ MIỀN NAM'
+🔗 URL: https://www.facebook.com/groups/694492995173645/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [13/66] Đang truy cập nhóm: 'Hiệp Hội Sản Xuất Bao Bì Can Nhựa,Chai Lọ Nhựa Pet,Hdpe,Pp,Pc'
+🔗 URL: https://www.facebook.com/groups/sanxuatbaobinhua/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [14/66] Đang truy cập nhóm: 'Hiệp Hội Nhựa Miền Nam'
+🔗 URL: https://www.facebook.com/groups/HiepHoiNhuaVietNam/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [15/66] Đang truy cập nhóm: 'Hội Thổi Can Nhựa, Phao Nhựa, Bồn, Thùng Nhựa, Chai Lọ Nhựa, Máy Ngành Nhựa'
+🔗 URL: https://www.facebook.com/groups/4849869711711409/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [16/66] Đang truy cập nhóm: 'Cung Cấp Hũ Nhựa, Chai lọ nhựa giá sỉ'
+🔗 URL: https://www.facebook.com/groups/328953620620947/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [17/66] Đang truy cập nhóm: 'Nhóm Ly nhựa in logo giá rẻ'
+🔗 URL: https://www.facebook.com/groups/743924255796119/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [18/66] Đang truy cập nhóm: 'Hội chai, can, lọ Nhựa HDPE♻️ Miền Nam'
+🔗 URL: https://www.facebook.com/groups/914322506218229/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [19/66] Đang truy cập nhóm: 'Hội Thu Mua - Trao Đổi Nhựa Phế Liệu Miền Bắc'
+🔗 URL: https://www.facebook.com/groups/654722068515088/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [20/66] Đang truy cập nhóm: 'Hội Mua Bán - Thanh Lý Ống Nhựa Toàn Quốc (PVC_HDPE_PPR)'
+🔗 URL: https://www.facebook.com/groups/512059156896968/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [21/66] Đang truy cập nhóm: 'Hội Thương Mại Nhựa TPHCM'
+🔗 URL: https://www.facebook.com/groups/986573081406809/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [22/66] Đang truy cập nhóm: 'nguồn si : ly nhựa ukp muỗng ống hút ly giấy tô giấy. các loại ly nhựa'
+🔗 URL: https://www.facebook.com/groups/756614280196132/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [23/66] Đang truy cập nhóm: 'Sóng Nhựa, Khay Nhựa, Pallet, Thùng Nhựa Thành Phố Hồ Chí Minh'
+🔗 URL: https://www.facebook.com/groups/616983099565815/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [24/66] Đang truy cập nhóm: 'In Ly Nhựa - Ly Trà Sữa'
+🔗 URL: https://www.facebook.com/groups/573151294823823/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [25/66] Đang truy cập nhóm: 'HỘI THANH LÝ MÁY MÓC NGÀNH NHỰA'
+🔗 URL: https://www.facebook.com/groups/680884813015557/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [26/66] Đang truy cập nhóm: 'Ly nhựa, Ly giấy, Ống hút,Muỗng, Túi ly, In Logo Trà Sữa_Cafe.'
+🔗 URL: https://www.facebook.com/groups/baobidungmotlan/
+👉 Đang click nút: 'Join group'
+⚠️ Nhóm này yêu cầu trả lời câu hỏi thành viên.
+✅ Đã gửi yêu cầu tham gia thành công. Chờ 8-10 giây giãn cách để xử lý nhóm tiếp theo...
+
+👉 [27/66] Đang truy cập nhóm: 'Hộp xốp, bao bì nhựa, ly nhựa, ống hút, muỗng, đũa, đồ dùng 1 lần GIÁ RẺ ✅✅'
+🔗 URL: https://www.facebook.com/groups/379465990307377/
+👉 Đang click nút: 'Join group'
+⚠️ Nhóm này yêu cầu trả lời câu hỏi thành viên.
+✅ Đã gửi yêu cầu tham gia thành công. Chờ 8-10 giây giãn cách để xử lý nhóm tiếp theo...
+
+👉 [28/66] Đang truy cập nhóm: 'Hội Mua Bán Nhựa Pet'
+🔗 URL: https://www.facebook.com/groups/2157652107711035/
+👉 Đang click nút: 'Join group'
+⚠️ Nhóm này yêu cầu trả lời câu hỏi thành viên.
+✅ Đã gửi yêu cầu tham gia thành công. Chờ 8-10 giây giãn cách để xử lý nhóm tiếp theo...
+
+👉 [29/66] Đang truy cập nhóm: 'Hội nhựa phế liệu Bình Dương'
+🔗 URL: https://www.facebook.com/groups/622623067392244/
+👉 Đang click nút: 'Join group'
+⚠️ Nhóm này yêu cầu trả lời câu hỏi thành viên.
+✅ Đã gửi yêu cầu tham gia thành công. Chờ 8-10 giây giãn cách để xử lý nhóm tiếp theo...
+
+👉 [30/66] Đang truy cập nhóm: 'tổng kho đồ dùng 1 lần - 1lan.vn'
+🔗 URL: https://www.facebook.com/groups/916459789448081/
+👉 Đang click nút: 'Join group'
+⚠️ Nhóm này yêu cầu trả lời câu hỏi thành viên.
+✅ Đã gửi yêu cầu tham gia thành công. Đã xong 1 batch 5 nhóm (Tổng cộng: 5 nhóm). Nghỉ 30 giây...
+
+👉 [31/66] Đang truy cập nhóm: 'HỘI MUA BÁN MÁY NGÀNH NHỰA'
+🔗 URL: https://www.facebook.com/groups/614011946296378/
+👉 Đang click nút: 'Join group'
+⚠️ Nhóm này yêu cầu trả lời câu hỏi thành viên.
+✅ Đã gửi yêu cầu tham gia thành công. Chờ 8-10 giây giãn cách để xử lý nhóm tiếp theo...
+
+👉 [32/66] Đang truy cập nhóm: 'Thùng nhựa thanh lý'
+🔗 URL: https://www.facebook.com/groups/205044072552584/
+👉 Đang click nút: 'Join group'
+⚠️ Nhóm này yêu cầu trả lời câu hỏi thành viên.
+✅ Đã gửi yêu cầu tham gia thành công. Chờ 8-10 giây giãn cách để xử lý nhóm tiếp theo...
+
+👉 [33/66] Đang truy cập nhóm: 'Bao bì, ly nhựa, ống hút..... đồ dùng 1 lần <3'
+🔗 URL: https://www.facebook.com/groups/1054238925442907/
+👉 Đang click nút: 'Join group'
+⚠️ Nhóm này yêu cầu trả lời câu hỏi thành viên.
+✅ Đã gửi yêu cầu tham gia thành công. Chờ 8-10 giây giãn cách để xử lý nhóm tiếp theo...
+
+👉 [34/66] Đang truy cập nhóm: 'Nhựa Phế Liệu Miền Bắc (Nhóm Chính)'
+🔗 URL: https://www.facebook.com/groups/1282205506010952/
+👉 Đang click nút: 'Join group'
+⚠️ Nhóm này yêu cầu trả lời câu hỏi thành viên.
+✅ Đã gửi yêu cầu tham gia thành công. Chờ 8-10 giây giãn cách để xử lý nhóm tiếp theo...
+
+👉 [35/66] Đang truy cập nhóm: 'HỘI NHỰA MIỀN NAM'
+🔗 URL: https://www.facebook.com/groups/725574352577779/
+👉 Đang click nút: 'Join group'
+⚠️ Nhóm này yêu cầu trả lời câu hỏi thành viên.
+✅ Đã gửi yêu cầu tham gia thành công. Đã xong 1 batch 5 nhóm (Tổng cộng: 10 nhóm). Nghỉ 30 giây...
+
+👉 [36/66] Đang truy cập nhóm: 'In ly nhựa - Sài Gòn giá rẻ'
+🔗 URL: https://www.facebook.com/groups/779282496058029/
+👉 Đang click nút: 'Join group'
+⚠️ Nhóm này yêu cầu trả lời câu hỏi thành viên.
+✅ Đã gửi yêu cầu tham gia thành công. Chờ 8-10 giây giãn cách để xử lý nhóm tiếp theo...
+
+👉 [37/66] Đang truy cập nhóm: 'Mua Bán Phế Liệu Nhựa Các Loại'
+🔗 URL: https://www.facebook.com/groups/124667387866535/
+👉 Đang click nút: 'Join group'
+⚠️ Nhóm này yêu cầu trả lời câu hỏi thành viên.
+✅ Đã gửi yêu cầu tham gia thành công. Chờ 8-10 giây giãn cách để xử lý nhóm tiếp theo...
+
+👉 [38/66] Đang truy cập nhóm: 'ĐỒ DÙNG MỘT LẦN , HỘP XỐP , LY NHỰA, NILON ….'
+🔗 URL: https://www.facebook.com/groups/5649059461815765/
+👉 Đang click nút: 'Join group'
+⚠️ Nhóm này yêu cầu trả lời câu hỏi thành viên.
+✅ Đã gửi yêu cầu tham gia thành công. Chờ 8-10 giây giãn cách để xử lý nhóm tiếp theo...
+
+👉 [39/66] Đang truy cập nhóm: 'sỉ, lẻ chai nhựa'
+🔗 URL: https://www.facebook.com/groups/268853825340897/
+👉 Đang click nút: 'Join group'
+⚠️ Nhóm này yêu cầu trả lời câu hỏi thành viên.
+✅ Đã gửi yêu cầu tham gia thành công. Chờ 8-10 giây giãn cách để xử lý nhóm tiếp theo...
+
+👉 [40/66] Đang truy cập nhóm: 'Ống hút , Màng Ép , Ly Nhựa , Ly giấy , Ly Trà Sữa - Đồ Nhựa'
+🔗 URL: https://www.facebook.com/groups/405462485816128/
+👉 Đang click nút: 'Join group'
+⚠️ Nhóm này yêu cầu trả lời câu hỏi thành viên.
+✅ Đã gửi yêu cầu tham gia thành công. Đã xong 1 batch 5 nhóm (Tổng cộng: 15 nhóm). Nghỉ 30 giây...
+
+👉 [41/66] Đang truy cập nhóm: 'NGHIỆN NHỰA'
+🔗 URL: https://www.facebook.com/groups/1246286956929415/
+👉 Đang click nút: 'Join group'
+⚠️ Nhóm này yêu cầu trả lời câu hỏi thành viên.
+✅ Đã gửi yêu cầu tham gia thành công. Chờ 8-10 giây giãn cách để xử lý nhóm tiếp theo...
+
+👉 [42/66] Đang truy cập nhóm: 'Bao bì, ly nhựa, hộp cơm, đồ dùng 1 lần GIÁ RẺ NHẤT TPHCM ✅✅'
+🔗 URL: https://www.facebook.com/groups/957067591908421/
+👉 Đang click nút: 'Join group'
+⚠️ Nhóm này yêu cầu trả lời câu hỏi thành viên.
+✅ Đã gửi yêu cầu tham gia thành công. Chờ 8-10 giây giãn cách để xử lý nhóm tiếp theo...
+
+👉 [43/66] Đang truy cập nhóm: 'Hiệp Hội Nhựa Miền Bắc'
+🔗 URL: https://www.facebook.com/groups/1650256838591593/
+👉 Đang click nút: 'Join group'
+⚠️ Nhóm này yêu cầu trả lời câu hỏi thành viên.
+✅ Đã gửi yêu cầu tham gia thành công. Chờ 8-10 giây giãn cách để xử lý nhóm tiếp theo...
+
+👉 [44/66] Đang truy cập nhóm: 'Nguồn sỉ lẻ: Ly giấy - Cốc giấy - Ly nhựa - Cốc nhựa toàn quốc.'
+🔗 URL: https://www.facebook.com/groups/3432934370286709/
+👉 Đang click nút: 'Join group'
+⚠️ Nhóm này yêu cầu trả lời câu hỏi thành viên.
+✅ Đã gửi yêu cầu tham gia thành công. Chờ 8-10 giây giãn cách để xử lý nhóm tiếp theo...
+
+👉 [45/66] Đang truy cập nhóm: 'Khay Nhựa - Cũ , Mới'
+🔗 URL: https://www.facebook.com/groups/1909943769336861/
+👉 Đang click nút: 'Join group'
+⚠️ Nhóm này yêu cầu trả lời câu hỏi thành viên.
+✅ Đã gửi yêu cầu tham gia thành công. Đã xong 1 batch 5 nhóm (Tổng cộng: 20 nhóm). Nghỉ 30 giây...
+
+👉 [46/66] Đang truy cập nhóm: 'Mua Bán Phế Liệu Nhựa(kv miền nam)'
+🔗 URL: https://www.facebook.com/groups/403365877564385/
+👉 Đang click nút: 'Join group'
+⚠️ Nhóm này yêu cầu trả lời câu hỏi thành viên.
+✅ Đã gửi yêu cầu tham gia thành công. Chờ 8-10 giây giãn cách để xử lý nhóm tiếp theo...
+
+👉 [47/66] Đang truy cập nhóm: 'hiệp hội nhựa miền bắc'
+🔗 URL: https://www.facebook.com/groups/4462689453782759/
+👉 Đang click nút: 'Join group'
+⚠️ Nhóm này yêu cầu trả lời câu hỏi thành viên.
+✅ Đã gửi yêu cầu tham gia thành công. Chờ 8-10 giây giãn cách để xử lý nhóm tiếp theo...
+
+👉 [48/66] Đang truy cập nhóm: 'Hội Phế Liệu Nhựa PVC'
+🔗 URL: https://www.facebook.com/groups/3179080249011961/
+👉 Đang click nút: 'Join group'
+⚠️ Nhóm này yêu cầu trả lời câu hỏi thành viên.
+✅ Đã gửi yêu cầu tham gia thành công. Chờ 8-10 giây giãn cách để xử lý nhóm tiếp theo...
+
+👉 [49/66] Đang truy cập nhóm: 'Chợ mua bán ĐỒ NHỰA DÙNG 1 LẦN ( BỌC NYLON, LY -CHÉN -CHAI NHỰA, HỘP XỐP )'
+🔗 URL: https://www.facebook.com/groups/922584909139274/
+👉 Đang click nút: 'Join group'
+⚠️ Nhóm này yêu cầu trả lời câu hỏi thành viên.
+✅ Đã gửi yêu cầu tham gia thành công. Chờ 8-10 giây giãn cách để xử lý nhóm tiếp theo...
+
+👉 [50/66] Đang truy cập nhóm: 'Hội mua bán trao đổi các loại nhựa PE, PP, PET, HD… (Uy Tín)'
+🔗 URL: https://www.facebook.com/groups/1062660564613311/
+👉 Đang click nút: 'Join group'
+⚠️ Nhóm này yêu cầu trả lời câu hỏi thành viên.
+✅ Đã gửi yêu cầu tham gia thành công. Đã xong 1 batch 5 nhóm (Tổng cộng: 25 nhóm). Nghỉ 30 giây...
+
+👉 [51/66] Đang truy cập nhóm: 'Hội mua bán nhựa hd và pp'
+🔗 URL: https://www.facebook.com/groups/640793381417925/
+👉 Đang click nút: 'Join group'
+⚠️ Nhóm này yêu cầu trả lời câu hỏi thành viên.
+✅ Đã gửi yêu cầu tham gia thành công. Chờ 8-10 giây giãn cách để xử lý nhóm tiếp theo...
+
+👉 [52/66] Đang truy cập nhóm: 'Hội In Ly Nhựa, Cóc Nhựa Giá Xưởng - Toàn Quốc'
+🔗 URL: https://www.facebook.com/groups/933201888682253/
+👉 Đang click nút: 'Join group'
+⚠️ Nhóm này yêu cầu trả lời câu hỏi thành viên.
+✅ Đã gửi yêu cầu tham gia thành công. Chờ 8-10 giây giãn cách để xử lý nhóm tiếp theo...
+
+👉 [53/66] Đang truy cập nhóm: 'Hội mua bán nhựa phế liệu khu vực Bình Dương'
+🔗 URL: https://www.facebook.com/groups/2391298914385172/
+👉 Đang click nút: 'Join group'
+⚠️ Nhóm này yêu cầu trả lời câu hỏi thành viên.
+✅ Đã gửi yêu cầu tham gia thành công. Chờ 8-10 giây giãn cách để xử lý nhóm tiếp theo...
+
+👉 [54/66] Đang truy cập nhóm: 'phi nhựa'
+🔗 URL: https://www.facebook.com/groups/183975246265744/
+👉 Đang click nút: 'Join group'
+⚠️ Nhóm này yêu cầu trả lời câu hỏi thành viên.
+✅ Đã gửi yêu cầu tham gia thành công. Chờ 8-10 giây giãn cách để xử lý nhóm tiếp theo...
+
+👉 [55/66] Đang truy cập nhóm: 'HỘI MUA BÁN MÁY MÓC NGÀNH NHỰA CŨ'
+🔗 URL: https://www.facebook.com/groups/204069392495430/
+👉 Đang click nút: 'Join group'
+⚠️ Nhóm này yêu cầu trả lời câu hỏi thành viên.
+✅ Đã gửi yêu cầu tham gia thành công. Đã xong 1 batch 5 nhóm (Tổng cộng: 30 nhóm). Nghỉ 30 giây...
+
+👉 [56/66] Đang truy cập nhóm: 'Mua bán thùng nhựa công nghiệp mới và cũ'
+🔗 URL: https://www.facebook.com/groups/muabanthungnhua/
+👉 Đang click nút: 'Join group'
+⚠️ Nhóm này yêu cầu trả lời câu hỏi thành viên.
+✅ Đã gửi yêu cầu tham gia thành công. Chờ 8-10 giây giãn cách để xử lý nhóm tiếp theo...
+
+👉 [57/66] Đang truy cập nhóm: 'In Ly Nhựa, Ly Giấy Trà Sữa Biên Hòa Đồng Nai | Sỉ Lẻ Bao Bì Dùng Một Lần'
+🔗 URL: https://www.facebook.com/groups/1609709573652983/
+👉 Đang click nút: 'Join group'
+⚠️ Nhóm này yêu cầu trả lời câu hỏi thành viên.
+✅ Đã gửi yêu cầu tham gia thành công. Chờ 8-10 giây giãn cách để xử lý nhóm tiếp theo...
+
+👉 [58/66] Đang truy cập nhóm: 'HỘI IN LY NHỰA BÌNH DƯƠNG - HỒ CHÍ MINH'
+🔗 URL: https://www.facebook.com/groups/249998187945859/
+👉 Đang click nút: 'Join group'
+⚠️ Nhóm này yêu cầu trả lời câu hỏi thành viên.
+✅ Đã gửi yêu cầu tham gia thành công. Chờ 8-10 giây giãn cách để xử lý nhóm tiếp theo...
+
+👉 [59/66] Đang truy cập nhóm: 'MÁY MÓC NGÀNH NHỰA'
+🔗 URL: https://www.facebook.com/groups/383304989878167/
+👉 Đang click nút: 'Join group'
+⚠️ Nhóm này yêu cầu trả lời câu hỏi thành viên.
+✅ Đã gửi yêu cầu tham gia thành công. Chờ 8-10 giây giãn cách để xử lý nhóm tiếp theo...
+
+👉 [60/66] Đang truy cập nhóm: 'Chợ Nhựa Phế Liệu - Máy Ngành Nhựa Cũ Các Loại'
+🔗 URL: https://www.facebook.com/groups/2392296357665045/
+👉 Đang click nút: 'Join group'
+⚠️ Nhóm này yêu cầu trả lời câu hỏi thành viên.
+✅ Đã gửi yêu cầu tham gia thành công. Đã xong 1 batch 5 nhóm (Tổng cộng: 35 nhóm). Nghỉ 30 giây...
+
+👉 [61/66] Đang truy cập nhóm: 'Khay nhựa cũ thành lý'
+🔗 URL: https://www.facebook.com/groups/2642391662580131/
+👉 Đang click nút: 'Join group'
+⚠️ Nhóm này yêu cầu trả lời câu hỏi thành viên.
+✅ Đã gửi yêu cầu tham gia thành công. Chờ 8-10 giây giãn cách để xử lý nhóm tiếp theo...
+
+👉 [62/66] Đang truy cập nhóm: 'Khay nhựa thanh lý'
+🔗 URL: https://www.facebook.com/groups/1457428848058525/
+👉 Đang click nút: 'Join group'
+⚠️ Nhóm này yêu cầu trả lời câu hỏi thành viên.
+✅ Đã gửi yêu cầu tham gia thành công. Chờ 8-10 giây giãn cách để xử lý nhóm tiếp theo...
+
+👉 [63/66] Đang truy cập nhóm: 'Hội Mua Bán Phế Liệu Nhựa'
+🔗 URL: https://www.facebook.com/groups/2904690299588737/
+👉 Đang click nút: 'Join group'
+⚠️ Nhóm này yêu cầu trả lời câu hỏi thành viên.
+✅ Đã gửi yêu cầu tham gia thành công. Chờ 8-10 giây giãn cách để xử lý nhóm tiếp theo...
+
+👉 [64/66] Đang truy cập nhóm: 'Nhựa Phế Liệu Miền Nam (Nhóm Chính)'
+🔗 URL: https://www.facebook.com/groups/231035542882410/
+👉 Đang click nút: 'Join group'
+⚠️ Nhóm này yêu cầu trả lời câu hỏi thành viên.
+✅ Đã gửi yêu cầu tham gia thành công. Chờ 8-10 giây giãn cách để xử lý nhóm tiếp theo...
+
+👉 [65/66] Đang truy cập nhóm: 'Nhựa Phế Liệu Miền Nam'
+🔗 URL: https://www.facebook.com/groups/735069337616348/
+👉 Đang click nút: 'Join group'
+⚠️ Nhóm này yêu cầu trả lời câu hỏi thành viên.
+✅ Đã gửi yêu cầu tham gia thành công. Đã xong 1 batch 5 nhóm (Tổng cộng: 40 nhóm). Nghỉ 30 giây...
+
+👉 [66/66] Đang truy cập nhóm: 'Ngành Nhựa Việt Nam - Vietnam Plastics'
+🔗 URL: https://www.facebook.com/groups/miennamhatnhua/
+👉 Đang click nút: 'Join group'
+⚠️ Nhóm này yêu cầu trả lời câu hỏi thành viên.
+✅ Đã gửi yêu cầu tham gia thành công. Chờ 8-10 giây giãn cách để xử lý nhóm tiếp theo...
+
+🎉 HOÀN THÀNH! Đã thực hiện gửi yêu cầu tham gia 41 nhóm mới từ file crawled.
+Nhật ký chạy được lưu tại: D:\Cong_Tu_Vinh_Long\postiz-app\apps\geta_claw_ai\scripts\joined_log.txt
+ℹ️ Đã đóng tab tự động hóa.
+
+[2026-07-22 16:35:10] === FINISHED GROUP SEARCH & JOIN TASK ===
+
+[2026-07-22 16:35:11] === STARTING GROUP CRAWLER TASK FOR 'ly nhựa' ===
+👉 Đang kết nối tới Chrome ở 127.0.0.1:9222...
+✅ Kết nối Chrome THÀNH CÔNG!
+➡️ Đang mở trang tìm kiếm nhóm với từ khóa 'ly nhựa'...
+Đang cuộn trang xuống để load thêm nhóm...
+Đang phân tích trang để trích xuất link nhóm...
+✅ Đã quét xong! Tìm thấy 75 nhóm cho từ khóa 'ly nhựa'.
+Lưu danh sách tại: D:\Cong_Tu_Vinh_Long\postiz-app\apps\geta_claw_ai\scripts\crawled_groups.json
+ℹ️ Đã đóng tab tự động hóa.
+
+[2026-07-22 16:36:02] === FINISHED GROUP CRAWLER TASK ===
+
+[2026-07-22 16:36:02] === STARTING GROUP SEARCH & JOIN TASK ===
+Đã tham gia nhóm 'Hộp xốp ly nhựa bao bì nhựa dùng 1 lần sỉ số lượng' (https://www.facebook.com/groups/2049558025229937/) vào lúc 2026-07-22 16:36:40
+Đã tham gia nhóm 'Hộp nhựa, ly nhựa dùng 1 lần Bình Dương' (https://www.facebook.com/groups/1558689858039122/) vào lúc 2026-07-22 16:37:06
+Đã tham gia nhóm 'Nhựa Việt Nam' (https://www.facebook.com/groups/1012674882650608/) vào lúc 2026-07-22 16:37:30
+Đã tham gia nhóm 'Mua Bán Nhựa PP , HDPE giá sỉ lẻ toàn quốc' (https://www.facebook.com/groups/1162800612527065/) vào lúc 2026-07-22 16:37:56
+Đã tham gia nhóm 'Ly Nhựa, Ly Giấy, Tô Giấy, Chai Nhựa, Ly Thủy Tinh, Khay Hộp, Muỗng Nhựa' (https://www.facebook.com/groups/lynhualygiay/) vào lúc 2026-07-22 16:38:21
+Đã tham gia nhóm 'Cung cấp - In ấn ly nhựa_cốc giấy CHẤT LƯỢNG toàn quốc.' (https://www.facebook.com/groups/964665721625809/) vào lúc 2026-07-22 16:39:11
+Đã tham gia nhóm 'Mua Bán Nhựa & Máy Nhựa' (https://www.facebook.com/groups/2901837893466715/) vào lúc 2026-07-22 16:39:38
+Đã tham gia nhóm 'HIỆP HỘI NHỰA VIỆT NAM (VPA)' (https://www.facebook.com/groups/3565219470186919/) vào lúc 2026-07-22 16:40:09
+Đã tham gia nhóm 'LY NHỰA,HỘP XỐP,BỌC NILON GIÁ SỈ' (https://www.facebook.com/groups/3449275055388090/) vào lúc 2026-07-22 16:40:38
+Đã tham gia nhóm 'Ly nhựa 700ml Tân Bình' (https://www.facebook.com/groups/inlynhua700ml/) vào lúc 2026-07-22 16:41:05
+Đã tham gia nhóm 'Nhóm mua bán sản phẩm dùng 1 lần: ly nhựa, tô nhựa, ống hút, tô giấ' (https://www.facebook.com/groups/1068135602041074/) vào lúc 2026-07-22 16:41:53
+Đã tham gia nhóm 'DIỄN ĐÀN IN ẤN LY NHỰA' (https://www.facebook.com/groups/1753275161480915/) vào lúc 2026-07-22 16:42:21
+Đã tham gia nhóm 'Ly nhựa, Ly giấy, Màng dập, Ống hút, Tô giấy và bao bì dùng một lần' (https://www.facebook.com/groups/thegioilynhua.vn/) vào lúc 2026-07-22 16:42:46
+Đã tham gia nhóm 'LY NHỰA , LY GIẤY , IN ẤN LOGO , ĐỒ DÙNG 1 LẦN QUẬN 8' (https://www.facebook.com/groups/720164462960359/) vào lúc 2026-07-22 16:43:10
+Đã tham gia nhóm 'hiệp hội gia công sản xuất nhựa toàn quốc - gia công nhựa theo yêu cầu' (https://www.facebook.com/groups/708248795620760/) vào lúc 2026-07-22 16:43:35
+Đã tham gia nhóm 'HỘI NHỰA CÔNG NGHIỆP VIỆT NAM' (https://www.facebook.com/groups/1629356797105446/) vào lúc 2026-07-22 16:44:20
+Đã tham gia nhóm 'Chợ sỉ lẻ ly nhựa , ly giấy , thuỷ tinh , sứ Hải Phòng' (https://www.facebook.com/groups/667980393856485/) vào lúc 2026-07-22 16:44:45
+Đã tham gia nhóm '✅ HIỆP HỘI LY NHỰA PP, PET TPHCM ✅' (https://www.facebook.com/groups/918051223357204/) vào lúc 2026-07-22 16:45:11
+Đã tham gia nhóm 'HIỆP HỘI NHỰA BĂC-TRUNG-NAM' (https://www.facebook.com/groups/272925501800540/) vào lúc 2026-07-22 16:45:35
+Đã tham gia nhóm 'Ly hộp nhựa đồ dùng 1 lần' (https://www.facebook.com/groups/494796792066306/) vào lúc 2026-07-22 16:45:59
+Đã tham gia nhóm 'Nhựa Phế Liệu Hải Phòng' (https://www.facebook.com/groups/934510947950197/) vào lúc 2026-07-22 16:46:44
+Đã tham gia nhóm 'VẬT TƯ NGÀNH NƯỚC - ỐNG NHỰA' (https://www.facebook.com/groups/1107455386603080/) vào lúc 2026-07-22 16:47:13
+Đã tham gia nhóm 'Rổ nhựa -Khay nhựa- Thùng nhựa - Pallet nhựa- Thùng rác nhựa thanh lý' (https://www.facebook.com/groups/1060043048373863/) vào lúc 2026-07-22 16:47:38
+Đã tham gia nhóm 'Hội Nhựa Phế Liệu Miền Bắc' (https://www.facebook.com/groups/532304423159401/) vào lúc 2026-07-22 16:48:02
+Đã tham gia nhóm 'CHỢ MUA BÁN TRAO ĐỔI NHỰA VIỆT NAM UY TÍN' (https://www.facebook.com/groups/611273778374533/) vào lúc 2026-07-22 16:48:27
+Đã tham gia nhóm 'Nhóm mua bán nhựa Nguyên sinh - Nhựa Tái sinh' (https://www.facebook.com/groups/1215442158637835/) vào lúc 2026-07-22 16:49:14
+Đã tham gia nhóm 'MÁY MÓC NGÀNH NHỰA MIỀN NAM' (https://www.facebook.com/groups/maymocnganhnhuamiennam/) vào lúc 2026-07-22 16:49:40
+Đã tham gia nhóm 'mua bán phế liệu nhựa miền Bắc' (https://www.facebook.com/groups/587342460038288/) vào lúc 2026-07-22 16:50:04
+Đã tham gia nhóm 'Khay nhựa, Thùng nhựa, Sóng nhựa, Pallet, Nhựa kỹ thuật...' (https://www.facebook.com/groups/1343024366351888/) vào lúc 2026-07-22 16:50:32
+Đã tham gia nhóm 'Ngành Nhựa TP.HCM - Nguyên Liệu Và Máy Móc Sản Xuất' (https://www.facebook.com/groups/861137775226554/) vào lúc 2026-07-22 16:50:58
+Đã tham gia nhóm 'Chợ Mua Bán Nhựa Phế Liệu Việt Nam ✅' (https://www.facebook.com/groups/chomuabannhuaphelieu/) vào lúc 2026-07-22 16:51:44
+Đã tham gia nhóm 'MUA - BÁN NHỰA PHẾ LIỆU MIỀN BẮC' (https://www.facebook.com/groups/335987405899357/) vào lúc 2026-07-22 16:52:08
+Đã tham gia nhóm 'Mua Bán Phế Liệu Nhựa' (https://www.facebook.com/groups/muabanphelieunhua/) vào lúc 2026-07-22 16:52:34
+Đã tham gia nhóm 'Ly nhựa - In logo, ống hút, bao bì' (https://www.facebook.com/groups/lynhuagiare/) vào lúc 2026-07-22 16:53:00
+Đã tham gia nhóm 'IN LY NHỰA & LY GIẤY' (https://www.facebook.com/groups/583883450018577/) vào lúc 2026-07-22 16:53:28
+Đã tham gia nhóm 'Hội Mua Bán Nhựa Phế Liệu Bình Dương' (https://www.facebook.com/groups/2293643007473747/) vào lúc 2026-07-22 16:54:15
+Đã tham gia nhóm 'Mua Bán Pallet Nhựa Cũ - Mới TPHCM' (https://www.facebook.com/groups/muabanpalletnhua/) vào lúc 2026-07-22 16:54:42
+Đã tham gia nhóm 'Mua Bán Trao Đổi Phế Liệu Bọc Nilong - Hạt Nhựa Miền Nam' (https://www.facebook.com/groups/1683102348380712/) vào lúc 2026-07-22 16:55:10
+Đã tham gia nhóm 'Ống nhựa giá rẻ' (https://www.facebook.com/groups/862768664388781/) vào lúc 2026-07-22 16:55:33
+Đã tham gia nhóm 'máy móc ngành nhựa cũ và mới' (https://www.facebook.com/groups/1282207675521346/) vào lúc 2026-07-22 16:55:59
+Đã tham gia nhóm 'Hội Gia Công Ép_ THổi Nhựa' (https://www.facebook.com/groups/2768902006691435/) vào lúc 2026-07-22 16:56:45
+Đã tham gia nhóm 'Hiệp Hội Nhựa Phế Liệu Toàn Cầu' (https://www.facebook.com/groups/647015278700345/) vào lúc 2026-07-22 16:57:09
+Đã tham gia nhóm 'tank, phi, lu nhựa giá sỉ' (https://www.facebook.com/groups/2137326246456932/) vào lúc 2026-07-22 16:57:31
+Đã tham gia nhóm 'CHỢ PHẾ LIỆU NHỰA ĐÀ NẴNG' (https://www.facebook.com/groups/455467245406494/) vào lúc 2026-07-22 16:57:59
+Đã tham gia nhóm 'Mua bán phế liệu và máy móc ngành nhựa' (https://www.facebook.com/groups/164192502166209/) vào lúc 2026-07-22 16:58:24
+Đã tham gia nhóm 'HỘI CHUYÊN MUA BÁN MÁY MÓC NGÀNH NHỰA CÁC LOẠI' (https://www.facebook.com/groups/650916313075304/) vào lúc 2026-07-22 16:59:15
+Đã tham gia nhóm 'Hiệp Hội Nhựa Hải Phòng (Nhóm Chính)' (https://www.facebook.com/groups/436713191658064/) vào lúc 2026-07-22 16:59:42
+Đã tham gia nhóm 'Mua bán nhựa phế liệu' (https://www.facebook.com/groups/686315114821544/) vào lúc 2026-07-22 17:00:09
+Đã tham gia nhóm 'Hội Những Người Buôn Bán Phế Liệu Ngành Nhựa' (https://www.facebook.com/groups/292743238716455/) vào lúc 2026-07-22 17:00:37
+Đã tham gia nhóm 'Nhựa PP -HĐ Sài Gòn' (https://www.facebook.com/groups/1511327602544174/) vào lúc 2026-07-22 17:01:02
+Đã tham gia nhóm 'MUA BÁN PHẾ LIỆU NHỰA CÔNG NGHIỆP' (https://www.facebook.com/groups/1470199704119078/) vào lúc 2026-07-22 17:01:53
+Đã tham gia nhóm 'MUA BÁN NHỰA NGUYÊN SINH VÀ TÁI SINH' (https://www.facebook.com/groups/muabannhuanguyensinhvanhuataisinh/) vào lúc 2026-07-22 17:02:21
+Đã tham gia nhóm 'Sỉ Lẻ Đồ Dùng Gia Dụng Nhựa' (https://www.facebook.com/groups/242928847699141/) vào lúc 2026-07-22 17:02:47
+Đã tham gia nhóm 'Đồ dùng 1 lần, hộp cơm, ly nhựa Giá Rẻ ✅' (https://www.facebook.com/groups/1776569313189896/) vào lúc 2026-07-22 17:03:15
+Đã tham gia nhóm 'Ly Giấy Ly Nhựa Giá Rẻ' (https://www.facebook.com/groups/4197724996921021/) vào lúc 2026-07-22 17:03:42
+Đã tham gia nhóm 'in logo ly nhựa ly giấy' (https://www.facebook.com/groups/411132132416385/) vào lúc 2026-07-22 17:04:30
+Đã tham gia nhóm 'Mua bán phế liệu bao bì nhựa' (https://www.facebook.com/groups/510292407230947/) vào lúc 2026-07-22 17:04:57
+Đã tham gia nhóm 'Hội mua bán Thùng Nhựa Cũ Mới ( thùng nhựa công nghiệp - nhựa nguyên sinh)' (https://www.facebook.com/groups/muabanthungnhuacongnghiepnguensinh/) vào lúc 2026-07-22 17:05:26
+Đã tham gia nhóm 'Nguồn Ly Giấy -Ly Nhựa - Ly nhựa Toàn Quốc' (https://www.facebook.com/groups/1523113619465891/) vào lúc 2026-07-22 17:05:57
+Đã tham gia nhóm 'Hội nhựa phế liệu PVC' (https://www.facebook.com/groups/1521694355026787/) vào lúc 2026-07-22 17:06:27
+Đã tham gia nhóm 'CHỢ CUNG CẤP VẬT TƯ Ống Nhựa Việt Nam HDPE - LDPE - PVC - PPR' (https://www.facebook.com/groups/283114852748350/) vào lúc 2026-07-22 17:07:16
+Đã tham gia nhóm 'Thanh lý khay nhựa sọt nhựa giá rẻ' (https://www.facebook.com/groups/3495780164076409/) vào lúc 2026-07-22 17:07:43
+Đã tham gia nhóm 'HỘP NHỰA DÙNG 1 LẦN' (https://www.facebook.com/groups/834840010807183/) vào lúc 2026-07-22 17:08:18
+Đã tham gia nhóm 'Sỉ Đồ Dùng Một Lần - Hộp Cơm, Ly Nhựa & Túi Nilon Giá Rẻ' (https://www.facebook.com/groups/827658868946541/) vào lúc 2026-07-22 17:08:46
+Đã tham gia nhóm 'Giá sỉ Ly Nhựa-Ly Giấy-Ống hút-Muỗng nhựa-Cuộn màng ép-Túi ly-In ấn logo' (https://www.facebook.com/groups/nguonhangbaobidungmotlan/) vào lúc 2026-07-22 17:09:14
+Đã tham gia nhóm 'Mua bán can nhựa, phi nhựa' (https://www.facebook.com/groups/2109023779472066/) vào lúc 2026-07-22 17:10:04
+
+[2026-07-22 17:10:44] === STARTING GROUP SEARCH & JOIN TASK ===
+👉 Đang cố gắng kết nối tới trình duyệt Chrome ở 127.0.0.1:9222...
+✅ Kết nối Chrome THÀNH CÔNG!
+📂 Lọc danh sách nhóm cho từ khóa: 'ly nhựa'
+📂 Đã đọc danh sách nhóm. Tìm thấy 75 nhóm.
+🔍 Đang quét danh sách các nhóm bạn đã tham gia từ trước...
+✅ Đã phát hiện 39 nhóm bạn đã tham gia trên Facebook.
+⏭️ Bỏ qua nhóm đã tham gia (phát hiện nhanh trước): UnreadYou can now post and comment in HỘI IN LY NHỰA BÌNH DƯƠNG - HỒ CHÍ MINH.4m (https://www.facebook.com/groups/249998187945859/)
+⏭️ Bỏ qua nhóm đã tham gia (phát hiện nhanh trước): UnreadYou can now post and comment in phi nhựa.7m (https://www.facebook.com/groups/183975246265744/)
+⏭️ Bỏ qua nhóm đã tham gia (phát hiện nhanh trước): UnreadYou can now post and comment in Hội nhựa phế liệu Bình Dương.19m (https://www.facebook.com/groups/622623067392244/)
+⏭️ Bỏ qua nhóm đã tham gia (phát hiện nhanh trước): UnreadYou can now post and comment in Ly nhựa, ly giấy, muỗng, ống hút - Bao bì trà sữa, cà phê.29m (https://www.facebook.com/groups/lynhua/)
+⏭️ Bỏ qua nhóm đã tham gia (phát hiện nhanh trước): UnreadVIỆC LÀM TRẢNG BÀNG TÂY NINH has 3 new posts.9m (https://www.facebook.com/groups/1068909688587181/)
+⏭️ Bỏ qua nhóm đã tham gia (phát hiện nhanh trước): UnreadSóng Nhựa, Khay Nhựa, Pallet,... has a new post.3m (https://www.facebook.com/groups/616983099565815/)
+⏭️ Bỏ qua nhóm đã tham gia (phát hiện nhanh trước): UnreadLy Nhựa Kim Trang tagged you in a photo in In Ly nhựa bình Tân.32m (https://www.facebook.com/groups/775989539979959/)
+⏭️ Bỏ qua nhóm đã tham gia (phát hiện nhanh trước): Nhóm mua bán sản phẩm dùng 1 lần: ly nhựa, tô nhựa, ống hút, tô giấ (https://www.facebook.com/groups/1068135602041074/)
+⏭️ Bỏ qua nhóm đã tham gia (phát hiện nhanh trước): Mua Bán Trao Đổi Phế Liệu Bọc Nilong - Hạt Nhựa Miền Nam (https://www.facebook.com/groups/1683102348380712/)
+⏭️ Bỏ qua nhóm đã tham gia (phát hiện nhanh trước): Đồ dùng 1 lần, hộp cơm, ly nhựa Giá Rẻ ✅ (https://www.facebook.com/groups/1776569313189896/)
+📝 Sau khi lọc nhanh, còn lại 65/75 nhóm chưa tham gia.
+
+👉 [1/65] Đang truy cập nhóm: 'Hộp xốp ly nhựa bao bì nhựa dùng 1 lần sỉ số lượng'
+🔗 URL: https://www.facebook.com/groups/2049558025229937/
+❌ Gặp lỗi khi xử lý nhóm 'Hộp xốp ly nhựa bao bì nhựa dùng 1 lần sỉ số lượng': Locator.inner_text: Target page, context or browser has been closed
+Call log:
+  - waiting for locator("body")
+
+
+👉 [2/65] Đang truy cập nhóm: 'Hộp nhựa, ly nhựa dùng 1 lần Bình Dương'
+🔗 URL: https://www.facebook.com/groups/1558689858039122/
+❌ Gặp lỗi khi xử lý nhóm 'Hộp nhựa, ly nhựa dùng 1 lần Bình Dương': Page.goto: Target page, context or browser has been closed
+
+👉 [3/65] Đang truy cập nhóm: 'Nhựa Việt Nam'
+🔗 URL: https://www.facebook.com/groups/1012674882650608/
+❌ Gặp lỗi khi xử lý nhóm 'Nhựa Việt Nam': Page.goto: Target page, context or browser has been closed
+
+👉 [4/65] Đang truy cập nhóm: 'Mua Bán Nhựa PP , HDPE giá sỉ lẻ toàn quốc'
+🔗 URL: https://www.facebook.com/groups/1162800612527065/
+❌ Gặp lỗi khi xử lý nhóm 'Mua Bán Nhựa PP , HDPE giá sỉ lẻ toàn quốc': Page.goto: Target page, context or browser has been closed
+
+👉 [5/65] Đang truy cập nhóm: 'Ly Nhựa, Ly Giấy, Tô Giấy, Chai Nhựa, Ly Thủy Tinh, Khay Hộp, Muỗng Nhựa'
+🔗 URL: https://www.facebook.com/groups/lynhualygiay/
+❌ Gặp lỗi khi xử lý nhóm 'Ly Nhựa, Ly Giấy, Tô Giấy, Chai Nhựa, Ly Thủy Tinh, Khay Hộp, Muỗng Nhựa': Page.goto: Target page, context or browser has been closed
+
+👉 [6/65] Đang truy cập nhóm: 'Cung cấp - In ấn ly nhựa_cốc giấy CHẤT LƯỢNG toàn quốc.'
+🔗 URL: https://www.facebook.com/groups/964665721625809/
+❌ Gặp lỗi khi xử lý nhóm 'Cung cấp - In ấn ly nhựa_cốc giấy CHẤT LƯỢNG toàn quốc.': Page.goto: Target page, context or browser has been closed
+
+👉 [7/65] Đang truy cập nhóm: 'Mua Bán Nhựa & Máy Nhựa'
+🔗 URL: https://www.facebook.com/groups/2901837893466715/
+❌ Gặp lỗi khi xử lý nhóm 'Mua Bán Nhựa & Máy Nhựa': Page.goto: Target page, context or browser has been closed
+
+👉 [8/65] Đang truy cập nhóm: 'HIỆP HỘI NHỰA VIỆT NAM (VPA)'
+🔗 URL: https://www.facebook.com/groups/3565219470186919/
+❌ Gặp lỗi khi xử lý nhóm 'HIỆP HỘI NHỰA VIỆT NAM (VPA)': Page.goto: Target page, context or browser has been closed
+
+👉 [9/65] Đang truy cập nhóm: 'LY NHỰA,HỘP XỐP,BỌC NILON GIÁ SỈ'
+🔗 URL: https://www.facebook.com/groups/3449275055388090/
+❌ Gặp lỗi khi xử lý nhóm 'LY NHỰA,HỘP XỐP,BỌC NILON GIÁ SỈ': Page.goto: Target page, context or browser has been closed
+
+👉 [10/65] Đang truy cập nhóm: 'Ly nhựa 700ml Tân Bình'
+🔗 URL: https://www.facebook.com/groups/inlynhua700ml/
+❌ Gặp lỗi khi xử lý nhóm 'Ly nhựa 700ml Tân Bình': Page.goto: Target page, context or browser has been closed
+
+👉 [11/65] Đang truy cập nhóm: 'DIỄN ĐÀN IN ẤN LY NHỰA'
+🔗 URL: https://www.facebook.com/groups/1753275161480915/
+❌ Gặp lỗi khi xử lý nhóm 'DIỄN ĐÀN IN ẤN LY NHỰA': Page.goto: Target page, context or browser has been closed
+
+👉 [12/65] Đang truy cập nhóm: 'Ly nhựa, Ly giấy, Màng dập, Ống hút, Tô giấy và bao bì dùng một lần'
+🔗 URL: https://www.facebook.com/groups/thegioilynhua.vn/
+❌ Gặp lỗi khi xử lý nhóm 'Ly nhựa, Ly giấy, Màng dập, Ống hút, Tô giấy và bao bì dùng một lần': Page.goto: Target page, context or browser has been closed
+
+👉 [13/65] Đang truy cập nhóm: 'LY NHỰA , LY GIẤY , IN ẤN LOGO , ĐỒ DÙNG 1 LẦN QUẬN 8'
+🔗 URL: https://www.facebook.com/groups/720164462960359/
+❌ Gặp lỗi khi xử lý nhóm 'LY NHỰA , LY GIẤY , IN ẤN LOGO , ĐỒ DÙNG 1 LẦN QUẬN 8': Page.goto: Target page, context or browser has been closed
+
+👉 [14/65] Đang truy cập nhóm: 'hiệp hội gia công sản xuất nhựa toàn quốc - gia công nhựa theo yêu cầu'
+🔗 URL: https://www.facebook.com/groups/708248795620760/
+❌ Gặp lỗi khi xử lý nhóm 'hiệp hội gia công sản xuất nhựa toàn quốc - gia công nhựa theo yêu cầu': Page.goto: Target page, context or browser has been closed
+
+👉 [15/65] Đang truy cập nhóm: 'HỘI NHỰA CÔNG NGHIỆP VIỆT NAM'
+🔗 URL: https://www.facebook.com/groups/1629356797105446/
+❌ Gặp lỗi khi xử lý nhóm 'HỘI NHỰA CÔNG NGHIỆP VIỆT NAM': Page.goto: Target page, context or browser has been closed
+
+👉 [16/65] Đang truy cập nhóm: 'Chợ sỉ lẻ ly nhựa , ly giấy , thuỷ tinh , sứ Hải Phòng'
+🔗 URL: https://www.facebook.com/groups/667980393856485/
+❌ Gặp lỗi khi xử lý nhóm 'Chợ sỉ lẻ ly nhựa , ly giấy , thuỷ tinh , sứ Hải Phòng': Page.goto: Target page, context or browser has been closed
+
+👉 [17/65] Đang truy cập nhóm: '✅ HIỆP HỘI LY NHỰA PP, PET TPHCM ✅'
+🔗 URL: https://www.facebook.com/groups/918051223357204/
+❌ Gặp lỗi khi xử lý nhóm '✅ HIỆP HỘI LY NHỰA PP, PET TPHCM ✅': Page.goto: Target page, context or browser has been closed
+
+👉 [18/65] Đang truy cập nhóm: 'HIỆP HỘI NHỰA BĂC-TRUNG-NAM'
+🔗 URL: https://www.facebook.com/groups/272925501800540/
+❌ Gặp lỗi khi xử lý nhóm 'HIỆP HỘI NHỰA BĂC-TRUNG-NAM': Page.goto: Target page, context or browser has been closed
+
+👉 [19/65] Đang truy cập nhóm: 'Ly hộp nhựa đồ dùng 1 lần'
+🔗 URL: https://www.facebook.com/groups/494796792066306/
+❌ Gặp lỗi khi xử lý nhóm 'Ly hộp nhựa đồ dùng 1 lần': Page.goto: Target page, context or browser has been closed
+
+👉 [20/65] Đang truy cập nhóm: 'Nhựa Phế Liệu Hải Phòng'
+🔗 URL: https://www.facebook.com/groups/934510947950197/
+❌ Gặp lỗi khi xử lý nhóm 'Nhựa Phế Liệu Hải Phòng': Page.goto: Target page, context or browser has been closed
+
+👉 [21/65] Đang truy cập nhóm: 'VẬT TƯ NGÀNH NƯỚC - ỐNG NHỰA'
+🔗 URL: https://www.facebook.com/groups/1107455386603080/
+❌ Gặp lỗi khi xử lý nhóm 'VẬT TƯ NGÀNH NƯỚC - ỐNG NHỰA': Page.goto: Target page, context or browser has been closed
+
+👉 [22/65] Đang truy cập nhóm: 'Rổ nhựa -Khay nhựa- Thùng nhựa - Pallet nhựa- Thùng rác nhựa thanh lý'
+🔗 URL: https://www.facebook.com/groups/1060043048373863/
+❌ Gặp lỗi khi xử lý nhóm 'Rổ nhựa -Khay nhựa- Thùng nhựa - Pallet nhựa- Thùng rác nhựa thanh lý': Page.goto: Target page, context or browser has been closed
+
+👉 [23/65] Đang truy cập nhóm: 'Hội Nhựa Phế Liệu Miền Bắc'
+🔗 URL: https://www.facebook.com/groups/532304423159401/
+❌ Gặp lỗi khi xử lý nhóm 'Hội Nhựa Phế Liệu Miền Bắc': Page.goto: Target page, context or browser has been closed
+
+👉 [24/65] Đang truy cập nhóm: 'CHỢ MUA BÁN TRAO ĐỔI NHỰA VIỆT NAM UY TÍN'
+🔗 URL: https://www.facebook.com/groups/611273778374533/
+❌ Gặp lỗi khi xử lý nhóm 'CHỢ MUA BÁN TRAO ĐỔI NHỰA VIỆT NAM UY TÍN': Page.goto: Target page, context or browser has been closed
+
+👉 [25/65] Đang truy cập nhóm: 'Nhóm mua bán nhựa Nguyên sinh - Nhựa Tái sinh'
+🔗 URL: https://www.facebook.com/groups/1215442158637835/
+❌ Gặp lỗi khi xử lý nhóm 'Nhóm mua bán nhựa Nguyên sinh - Nhựa Tái sinh': Page.goto: Target page, context or browser has been closed
+
+👉 [26/65] Đang truy cập nhóm: 'MÁY MÓC NGÀNH NHỰA MIỀN NAM'
+🔗 URL: https://www.facebook.com/groups/maymocnganhnhuamiennam/
+❌ Gặp lỗi khi xử lý nhóm 'MÁY MÓC NGÀNH NHỰA MIỀN NAM': Page.goto: Target page, context or browser has been closed
+
+👉 [27/65] Đang truy cập nhóm: 'mua bán phế liệu nhựa miền Bắc'
+🔗 URL: https://www.facebook.com/groups/587342460038288/
+❌ Gặp lỗi khi xử lý nhóm 'mua bán phế liệu nhựa miền Bắc': Page.goto: Target page, context or browser has been closed
+
+👉 [28/65] Đang truy cập nhóm: 'Khay nhựa, Thùng nhựa, Sóng nhựa, Pallet, Nhựa kỹ thuật...'
+🔗 URL: https://www.facebook.com/groups/1343024366351888/
+❌ Gặp lỗi khi xử lý nhóm 'Khay nhựa, Thùng nhựa, Sóng nhựa, Pallet, Nhựa kỹ thuật...': Page.goto: Target page, context or browser has been closed
+
+👉 [29/65] Đang truy cập nhóm: 'Ngành Nhựa TP.HCM - Nguyên Liệu Và Máy Móc Sản Xuất'
+🔗 URL: https://www.facebook.com/groups/861137775226554/
+❌ Gặp lỗi khi xử lý nhóm 'Ngành Nhựa TP.HCM - Nguyên Liệu Và Máy Móc Sản Xuất': Page.goto: Target page, context or browser has been closed
+
+👉 [30/65] Đang truy cập nhóm: 'Chợ Mua Bán Nhựa Phế Liệu Việt Nam ✅'
+🔗 URL: https://www.facebook.com/groups/chomuabannhuaphelieu/
+❌ Gặp lỗi khi xử lý nhóm 'Chợ Mua Bán Nhựa Phế Liệu Việt Nam ✅': Page.goto: Target page, context or browser has been closed
+
+👉 [31/65] Đang truy cập nhóm: 'MUA - BÁN NHỰA PHẾ LIỆU MIỀN BẮC'
+🔗 URL: https://www.facebook.com/groups/335987405899357/
+❌ Gặp lỗi khi xử lý nhóm 'MUA - BÁN NHỰA PHẾ LIỆU MIỀN BẮC': Page.goto: Target page, context or browser has been closed
+
+👉 [32/65] Đang truy cập nhóm: 'Mua Bán Phế Liệu Nhựa'
+🔗 URL: https://www.facebook.com/groups/muabanphelieunhua/
+❌ Gặp lỗi khi xử lý nhóm 'Mua Bán Phế Liệu Nhựa': Page.goto: Target page, context or browser has been closed
+
+👉 [33/65] Đang truy cập nhóm: 'Ly nhựa - In logo, ống hút, bao bì'
+🔗 URL: https://www.facebook.com/groups/lynhuagiare/
+❌ Gặp lỗi khi xử lý nhóm 'Ly nhựa - In logo, ống hút, bao bì': Page.goto: Target page, context or browser has been closed
+
+👉 [34/65] Đang truy cập nhóm: 'IN LY NHỰA & LY GIẤY'
+🔗 URL: https://www.facebook.com/groups/583883450018577/
+❌ Gặp lỗi khi xử lý nhóm 'IN LY NHỰA & LY GIẤY': Page.goto: Target page, context or browser has been closed
+
+👉 [35/65] Đang truy cập nhóm: 'Hội Mua Bán Nhựa Phế Liệu Bình Dương'
+🔗 URL: https://www.facebook.com/groups/2293643007473747/
+❌ Gặp lỗi khi xử lý nhóm 'Hội Mua Bán Nhựa Phế Liệu Bình Dương': Page.goto: Target page, context or browser has been closed
+
+👉 [36/65] Đang truy cập nhóm: 'Mua Bán Pallet Nhựa Cũ - Mới TPHCM'
+🔗 URL: https://www.facebook.com/groups/muabanpalletnhua/
+❌ Gặp lỗi khi xử lý nhóm 'Mua Bán Pallet Nhựa Cũ - Mới TPHCM': Page.goto: Target page, context or browser has been closed
+
+👉 [37/65] Đang truy cập nhóm: 'Ống nhựa giá rẻ'
+🔗 URL: https://www.facebook.com/groups/862768664388781/
+❌ Gặp lỗi khi xử lý nhóm 'Ống nhựa giá rẻ': Page.goto: Target page, context or browser has been closed
+
+👉 [38/65] Đang truy cập nhóm: 'máy móc ngành nhựa cũ và mới'
+🔗 URL: https://www.facebook.com/groups/1282207675521346/
+❌ Gặp lỗi khi xử lý nhóm 'máy móc ngành nhựa cũ và mới': Page.goto: Target page, context or browser has been closed
+
+👉 [39/65] Đang truy cập nhóm: 'Hội Gia Công Ép_ THổi Nhựa'
+🔗 URL: https://www.facebook.com/groups/2768902006691435/
+❌ Gặp lỗi khi xử lý nhóm 'Hội Gia Công Ép_ THổi Nhựa': Page.goto: Target page, context or browser has been closed
+
+👉 [40/65] Đang truy cập nhóm: 'Hiệp Hội Nhựa Phế Liệu Toàn Cầu'
+🔗 URL: https://www.facebook.com/groups/647015278700345/
+❌ Gặp lỗi khi xử lý nhóm 'Hiệp Hội Nhựa Phế Liệu Toàn Cầu': Page.goto: Target page, context or browser has been closed
+
+👉 [41/65] Đang truy cập nhóm: 'tank, phi, lu nhựa giá sỉ'
+🔗 URL: https://www.facebook.com/groups/2137326246456932/
+❌ Gặp lỗi khi xử lý nhóm 'tank, phi, lu nhựa giá sỉ': Page.goto: Target page, context or browser has been closed
+
+👉 [42/65] Đang truy cập nhóm: 'CHỢ PHẾ LIỆU NHỰA ĐÀ NẴNG'
+🔗 URL: https://www.facebook.com/groups/455467245406494/
+❌ Gặp lỗi khi xử lý nhóm 'CHỢ PHẾ LIỆU NHỰA ĐÀ NẴNG': Page.goto: Target page, context or browser has been closed
+
+👉 [43/65] Đang truy cập nhóm: 'Mua bán phế liệu và máy móc ngành nhựa'
+🔗 URL: https://www.facebook.com/groups/164192502166209/
+❌ Gặp lỗi khi xử lý nhóm 'Mua bán phế liệu và máy móc ngành nhựa': Page.goto: Target page, context or browser has been closed
+
+👉 [44/65] Đang truy cập nhóm: 'HỘI CHUYÊN MUA BÁN MÁY MÓC NGÀNH NHỰA CÁC LOẠI'
+🔗 URL: https://www.facebook.com/groups/650916313075304/
+❌ Gặp lỗi khi xử lý nhóm 'HỘI CHUYÊN MUA BÁN MÁY MÓC NGÀNH NHỰA CÁC LOẠI': Page.goto: Target page, context or browser has been closed
+
+👉 [45/65] Đang truy cập nhóm: 'Hiệp Hội Nhựa Hải Phòng (Nhóm Chính)'
+🔗 URL: https://www.facebook.com/groups/436713191658064/
+❌ Gặp lỗi khi xử lý nhóm 'Hiệp Hội Nhựa Hải Phòng (Nhóm Chính)': Page.goto: Target page, context or browser has been closed
+
+👉 [46/65] Đang truy cập nhóm: 'Mua bán nhựa phế liệu'
+🔗 URL: https://www.facebook.com/groups/686315114821544/
+❌ Gặp lỗi khi xử lý nhóm 'Mua bán nhựa phế liệu': Page.goto: Target page, context or browser has been closed
+
+👉 [47/65] Đang truy cập nhóm: 'Hội Những Người Buôn Bán Phế Liệu Ngành Nhựa'
+🔗 URL: https://www.facebook.com/groups/292743238716455/
+❌ Gặp lỗi khi xử lý nhóm 'Hội Những Người Buôn Bán Phế Liệu Ngành Nhựa': Page.goto: Target page, context or browser has been closed
+
+👉 [48/65] Đang truy cập nhóm: 'Nhựa PP -HĐ Sài Gòn'
+🔗 URL: https://www.facebook.com/groups/1511327602544174/
+❌ Gặp lỗi khi xử lý nhóm 'Nhựa PP -HĐ Sài Gòn': Page.goto: Target page, context or browser has been closed
+
+👉 [49/65] Đang truy cập nhóm: 'MUA BÁN PHẾ LIỆU NHỰA CÔNG NGHIỆP'
+🔗 URL: https://www.facebook.com/groups/1470199704119078/
+❌ Gặp lỗi khi xử lý nhóm 'MUA BÁN PHẾ LIỆU NHỰA CÔNG NGHIỆP': Page.goto: Target page, context or browser has been closed
+
+👉 [50/65] Đang truy cập nhóm: 'MUA BÁN NHỰA NGUYÊN SINH VÀ TÁI SINH'
+🔗 URL: https://www.facebook.com/groups/muabannhuanguyensinhvanhuataisinh/
+❌ Gặp lỗi khi xử lý nhóm 'MUA BÁN NHỰA NGUYÊN SINH VÀ TÁI SINH': Page.goto: Target page, context or browser has been closed
+
+👉 [51/65] Đang truy cập nhóm: 'Sỉ Lẻ Đồ Dùng Gia Dụng Nhựa'
+🔗 URL: https://www.facebook.com/groups/242928847699141/
+❌ Gặp lỗi khi xử lý nhóm 'Sỉ Lẻ Đồ Dùng Gia Dụng Nhựa': Page.goto: Target page, context or browser has been closed
+
+👉 [52/65] Đang truy cập nhóm: 'Ly Giấy Ly Nhựa Giá Rẻ'
+🔗 URL: https://www.facebook.com/groups/4197724996921021/
+❌ Gặp lỗi khi xử lý nhóm 'Ly Giấy Ly Nhựa Giá Rẻ': Page.goto: Target page, context or browser has been closed
+
+👉 [53/65] Đang truy cập nhóm: 'in logo ly nhựa ly giấy'
+🔗 URL: https://www.facebook.com/groups/411132132416385/
+❌ Gặp lỗi khi xử lý nhóm 'in logo ly nhựa ly giấy': Page.goto: Target page, context or browser has been closed
+
+👉 [54/65] Đang truy cập nhóm: 'Mua bán phế liệu bao bì nhựa'
+🔗 URL: https://www.facebook.com/groups/510292407230947/
+❌ Gặp lỗi khi xử lý nhóm 'Mua bán phế liệu bao bì nhựa': Page.goto: Target page, context or browser has been closed
+
+👉 [55/65] Đang truy cập nhóm: 'Hội mua bán Thùng Nhựa Cũ Mới ( thùng nhựa công nghiệp - nhựa nguyên sinh)'
+🔗 URL: https://www.facebook.com/groups/muabanthungnhuacongnghiepnguensinh/
+❌ Gặp lỗi khi xử lý nhóm 'Hội mua bán Thùng Nhựa Cũ Mới ( thùng nhựa công nghiệp - nhựa nguyên sinh)': Page.goto: Target page, context or browser has been closed
+
+👉 [56/65] Đang truy cập nhóm: 'Nguồn Ly Giấy -Ly Nhựa - Ly nhựa Toàn Quốc'
+🔗 URL: https://www.facebook.com/groups/1523113619465891/
+❌ Gặp lỗi khi xử lý nhóm 'Nguồn Ly Giấy -Ly Nhựa - Ly nhựa Toàn Quốc': Page.goto: Target page, context or browser has been closed
+
+👉 [57/65] Đang truy cập nhóm: 'Hội nhựa phế liệu PVC'
+🔗 URL: https://www.facebook.com/groups/1521694355026787/
+❌ Gặp lỗi khi xử lý nhóm 'Hội nhựa phế liệu PVC': Page.goto: Target page, context or browser has been closed
+
+👉 [58/65] Đang truy cập nhóm: 'CHỢ CUNG CẤP VẬT TƯ Ống Nhựa Việt Nam HDPE - LDPE - PVC - PPR'
+🔗 URL: https://www.facebook.com/groups/283114852748350/
+❌ Gặp lỗi khi xử lý nhóm 'CHỢ CUNG CẤP VẬT TƯ Ống Nhựa Việt Nam HDPE - LDPE - PVC - PPR': Page.goto: Target page, context or browser has been closed
+
+👉 [59/65] Đang truy cập nhóm: 'Thanh lý khay nhựa sọt nhựa giá rẻ'
+🔗 URL: https://www.facebook.com/groups/3495780164076409/
+❌ Gặp lỗi khi xử lý nhóm 'Thanh lý khay nhựa sọt nhựa giá rẻ': Page.goto: Target page, context or browser has been closed
+
+👉 [60/65] Đang truy cập nhóm: 'HỘP NHỰA DÙNG 1 LẦN'
+🔗 URL: https://www.facebook.com/groups/834840010807183/
+❌ Gặp lỗi khi xử lý nhóm 'HỘP NHỰA DÙNG 1 LẦN': Page.goto: Target page, context or browser has been closed
+
+👉 [61/65] Đang truy cập nhóm: 'Sỉ Đồ Dùng Một Lần - Hộp Cơm, Ly Nhựa & Túi Nilon Giá Rẻ'
+🔗 URL: https://www.facebook.com/groups/827658868946541/
+❌ Gặp lỗi khi xử lý nhóm 'Sỉ Đồ Dùng Một Lần - Hộp Cơm, Ly Nhựa & Túi Nilon Giá Rẻ': Page.goto: Target page, context or browser has been closed
+
+👉 [62/65] Đang truy cập nhóm: 'Giá sỉ Ly Nhựa-Ly Giấy-Ống hút-Muỗng nhựa-Cuộn màng ép-Túi ly-In ấn logo'
+🔗 URL: https://www.facebook.com/groups/nguonhangbaobidungmotlan/
+❌ Gặp lỗi khi xử lý nhóm 'Giá sỉ Ly Nhựa-Ly Giấy-Ống hút-Muỗng nhựa-Cuộn màng ép-Túi ly-In ấn logo': Page.goto: Target page, context or browser has been closed
+
+👉 [63/65] Đang truy cập nhóm: 'Mua bán can nhựa, phi nhựa'
+🔗 URL: https://www.facebook.com/groups/2109023779472066/
+❌ Gặp lỗi khi xử lý nhóm 'Mua bán can nhựa, phi nhựa': Page.goto: Target page, context or browser has been closed
+
+👉 [64/65] Đang truy cập nhóm: 'Hiệp hội nhựa Việt Nam'
+🔗 URL: https://www.facebook.com/groups/419546037570890/
+❌ Gặp lỗi khi xử lý nhóm 'Hiệp hội nhựa Việt Nam': Page.goto: Target page, context or browser has been closed
+
+👉 [65/65] Đang truy cập nhóm: 'CHỢ PALLET NHỰA CŨ SỌT NHỰA KHAY NHỰA THANH LÝ'
+🔗 URL: https://www.facebook.com/groups/palletnhuasotnhua/
+❌ Gặp lỗi khi xử lý nhóm 'CHỢ PALLET NHỰA CŨ SỌT NHỰA KHAY NHỰA THANH LÝ': Page.goto: Target page, context or browser has been closed
+
+🎉 HOÀN THÀNH! Đã thực hiện gửi yêu cầu tham gia 0 nhóm mới từ file crawled.
+Nhật ký chạy được lưu tại: D:\Cong_Tu_Vinh_Long\postiz-app\apps\geta_claw_ai\scripts\joined_log.txt
+ℹ️ Đã đóng tab tự động hóa.
+
+[2026-07-22 17:11:08] === FINISHED GROUP SEARCH & JOIN TASK ===
+
+[2026-07-22 17:11:08] === STARTING GROUP SEARCH & JOIN TASK ===
+Đã tham gia nhóm 'Hiệp hội nhựa Việt Nam' (https://www.facebook.com/groups/419546037570890/) vào lúc 2026-07-22 17:21:39
+Đã tham gia nhóm 'CHỢ PALLET NHỰA CŨ SỌT NHỰA KHAY NHỰA THANH LÝ' (https://www.facebook.com/groups/palletnhuasotnhua/) vào lúc 2026-07-22 17:22:05
+👉 Đang cố gắng kết nối tới trình duyệt Chrome ở 127.0.0.1:9222...
+✅ Kết nối Chrome THÀNH CÔNG!
+📂 Lọc danh sách nhóm cho từ khóa: 'ly nhựa'
+📂 Đã đọc danh sách nhóm. Tìm thấy 75 nhóm.
+🔍 Đang quét danh sách các nhóm bạn đã tham gia từ trước...
+✅ Đã phát hiện 19 nhóm bạn đã tham gia trên Facebook.
+⏭️ Bỏ qua nhóm đã tham gia (phát hiện nhanh trước): UnreadYou can now post and comment in HỘI IN LY NHỰA BÌNH DƯƠNG - HỒ CHÍ MINH.4m (https://www.facebook.com/groups/249998187945859/)
+⏭️ Bỏ qua nhóm đã tham gia (phát hiện nhanh trước): UnreadYou can now post and comment in phi nhựa.7m (https://www.facebook.com/groups/183975246265744/)
+⏭️ Bỏ qua nhóm đã tham gia (phát hiện nhanh trước): UnreadYou can now post and comment in Hội nhựa phế liệu Bình Dương.19m (https://www.facebook.com/groups/622623067392244/)
+⏭️ Bỏ qua nhóm đã tham gia (phát hiện nhanh trước): UnreadYou can now post and comment in Ly nhựa, ly giấy, muỗng, ống hút - Bao bì trà sữa, cà phê.29m (https://www.facebook.com/groups/lynhua/)
+⏭️ Bỏ qua nhóm đã tham gia (phát hiện nhanh trước): UnreadVIỆC LÀM TRẢNG BÀNG TÂY NINH has 3 new posts.9m (https://www.facebook.com/groups/1068909688587181/)
+⏭️ Bỏ qua nhóm đã tham gia (phát hiện nhanh trước): UnreadSóng Nhựa, Khay Nhựa, Pallet,... has a new post.3m (https://www.facebook.com/groups/616983099565815/)
+⏭️ Bỏ qua nhóm đã tham gia (phát hiện nhanh trước): UnreadLy Nhựa Kim Trang tagged you in a photo in In Ly nhựa bình Tân.32m (https://www.facebook.com/groups/775989539979959/)
+⏭️ Bỏ qua nhóm đã tham gia (phát hiện nhanh trước): Nhóm mua bán sản phẩm dùng 1 lần: ly nhựa, tô nhựa, ống hút, tô giấ (https://www.facebook.com/groups/1068135602041074/)
+⏭️ Bỏ qua nhóm đã tham gia (phát hiện nhanh trước): Mua Bán Trao Đổi Phế Liệu Bọc Nilong - Hạt Nhựa Miền Nam (https://www.facebook.com/groups/1683102348380712/)
+⏭️ Bỏ qua nhóm đã tham gia (phát hiện nhanh trước): Đồ dùng 1 lần, hộp cơm, ly nhựa Giá Rẻ ✅ (https://www.facebook.com/groups/1776569313189896/)
+📝 Sau khi lọc nhanh, còn lại 65/75 nhóm chưa tham gia.
+
+👉 [1/65] Đang truy cập nhóm: 'Hộp xốp ly nhựa bao bì nhựa dùng 1 lần sỉ số lượng'
+🔗 URL: https://www.facebook.com/groups/2049558025229937/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [2/65] Đang truy cập nhóm: 'Hộp nhựa, ly nhựa dùng 1 lần Bình Dương'
+🔗 URL: https://www.facebook.com/groups/1558689858039122/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [3/65] Đang truy cập nhóm: 'Nhựa Việt Nam'
+🔗 URL: https://www.facebook.com/groups/1012674882650608/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [4/65] Đang truy cập nhóm: 'Mua Bán Nhựa PP , HDPE giá sỉ lẻ toàn quốc'
+🔗 URL: https://www.facebook.com/groups/1162800612527065/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [5/65] Đang truy cập nhóm: 'Ly Nhựa, Ly Giấy, Tô Giấy, Chai Nhựa, Ly Thủy Tinh, Khay Hộp, Muỗng Nhựa'
+🔗 URL: https://www.facebook.com/groups/lynhualygiay/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [6/65] Đang truy cập nhóm: 'Cung cấp - In ấn ly nhựa_cốc giấy CHẤT LƯỢNG toàn quốc.'
+🔗 URL: https://www.facebook.com/groups/964665721625809/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [7/65] Đang truy cập nhóm: 'Mua Bán Nhựa & Máy Nhựa'
+🔗 URL: https://www.facebook.com/groups/2901837893466715/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [8/65] Đang truy cập nhóm: 'HIỆP HỘI NHỰA VIỆT NAM (VPA)'
+🔗 URL: https://www.facebook.com/groups/3565219470186919/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [9/65] Đang truy cập nhóm: 'LY NHỰA,HỘP XỐP,BỌC NILON GIÁ SỈ'
+🔗 URL: https://www.facebook.com/groups/3449275055388090/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [10/65] Đang truy cập nhóm: 'Ly nhựa 700ml Tân Bình'
+🔗 URL: https://www.facebook.com/groups/inlynhua700ml/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [11/65] Đang truy cập nhóm: 'DIỄN ĐÀN IN ẤN LY NHỰA'
+🔗 URL: https://www.facebook.com/groups/1753275161480915/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [12/65] Đang truy cập nhóm: 'Ly nhựa, Ly giấy, Màng dập, Ống hút, Tô giấy và bao bì dùng một lần'
+🔗 URL: https://www.facebook.com/groups/thegioilynhua.vn/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [13/65] Đang truy cập nhóm: 'LY NHỰA , LY GIẤY , IN ẤN LOGO , ĐỒ DÙNG 1 LẦN QUẬN 8'
+🔗 URL: https://www.facebook.com/groups/720164462960359/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [14/65] Đang truy cập nhóm: 'hiệp hội gia công sản xuất nhựa toàn quốc - gia công nhựa theo yêu cầu'
+🔗 URL: https://www.facebook.com/groups/708248795620760/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [15/65] Đang truy cập nhóm: 'HỘI NHỰA CÔNG NGHIỆP VIỆT NAM'
+🔗 URL: https://www.facebook.com/groups/1629356797105446/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [16/65] Đang truy cập nhóm: 'Chợ sỉ lẻ ly nhựa , ly giấy , thuỷ tinh , sứ Hải Phòng'
+🔗 URL: https://www.facebook.com/groups/667980393856485/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [17/65] Đang truy cập nhóm: '✅ HIỆP HỘI LY NHỰA PP, PET TPHCM ✅'
+🔗 URL: https://www.facebook.com/groups/918051223357204/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [18/65] Đang truy cập nhóm: 'HIỆP HỘI NHỰA BĂC-TRUNG-NAM'
+🔗 URL: https://www.facebook.com/groups/272925501800540/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [19/65] Đang truy cập nhóm: 'Ly hộp nhựa đồ dùng 1 lần'
+🔗 URL: https://www.facebook.com/groups/494796792066306/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [20/65] Đang truy cập nhóm: 'Nhựa Phế Liệu Hải Phòng'
+🔗 URL: https://www.facebook.com/groups/934510947950197/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [21/65] Đang truy cập nhóm: 'VẬT TƯ NGÀNH NƯỚC - ỐNG NHỰA'
+🔗 URL: https://www.facebook.com/groups/1107455386603080/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [22/65] Đang truy cập nhóm: 'Rổ nhựa -Khay nhựa- Thùng nhựa - Pallet nhựa- Thùng rác nhựa thanh lý'
+🔗 URL: https://www.facebook.com/groups/1060043048373863/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [23/65] Đang truy cập nhóm: 'Hội Nhựa Phế Liệu Miền Bắc'
+🔗 URL: https://www.facebook.com/groups/532304423159401/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [24/65] Đang truy cập nhóm: 'CHỢ MUA BÁN TRAO ĐỔI NHỰA VIỆT NAM UY TÍN'
+🔗 URL: https://www.facebook.com/groups/611273778374533/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [25/65] Đang truy cập nhóm: 'Nhóm mua bán nhựa Nguyên sinh - Nhựa Tái sinh'
+🔗 URL: https://www.facebook.com/groups/1215442158637835/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [26/65] Đang truy cập nhóm: 'MÁY MÓC NGÀNH NHỰA MIỀN NAM'
+🔗 URL: https://www.facebook.com/groups/maymocnganhnhuamiennam/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [27/65] Đang truy cập nhóm: 'mua bán phế liệu nhựa miền Bắc'
+🔗 URL: https://www.facebook.com/groups/587342460038288/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [28/65] Đang truy cập nhóm: 'Khay nhựa, Thùng nhựa, Sóng nhựa, Pallet, Nhựa kỹ thuật...'
+🔗 URL: https://www.facebook.com/groups/1343024366351888/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [29/65] Đang truy cập nhóm: 'Ngành Nhựa TP.HCM - Nguyên Liệu Và Máy Móc Sản Xuất'
+🔗 URL: https://www.facebook.com/groups/861137775226554/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [30/65] Đang truy cập nhóm: 'Chợ Mua Bán Nhựa Phế Liệu Việt Nam ✅'
+🔗 URL: https://www.facebook.com/groups/chomuabannhuaphelieu/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [31/65] Đang truy cập nhóm: 'MUA - BÁN NHỰA PHẾ LIỆU MIỀN BẮC'
+🔗 URL: https://www.facebook.com/groups/335987405899357/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [32/65] Đang truy cập nhóm: 'Mua Bán Phế Liệu Nhựa'
+🔗 URL: https://www.facebook.com/groups/muabanphelieunhua/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [33/65] Đang truy cập nhóm: 'Ly nhựa - In logo, ống hút, bao bì'
+🔗 URL: https://www.facebook.com/groups/lynhuagiare/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [34/65] Đang truy cập nhóm: 'IN LY NHỰA & LY GIẤY'
+🔗 URL: https://www.facebook.com/groups/583883450018577/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [35/65] Đang truy cập nhóm: 'Hội Mua Bán Nhựa Phế Liệu Bình Dương'
+🔗 URL: https://www.facebook.com/groups/2293643007473747/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [36/65] Đang truy cập nhóm: 'Mua Bán Pallet Nhựa Cũ - Mới TPHCM'
+🔗 URL: https://www.facebook.com/groups/muabanpalletnhua/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [37/65] Đang truy cập nhóm: 'Ống nhựa giá rẻ'
+🔗 URL: https://www.facebook.com/groups/862768664388781/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [38/65] Đang truy cập nhóm: 'máy móc ngành nhựa cũ và mới'
+🔗 URL: https://www.facebook.com/groups/1282207675521346/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [39/65] Đang truy cập nhóm: 'Hội Gia Công Ép_ THổi Nhựa'
+🔗 URL: https://www.facebook.com/groups/2768902006691435/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [40/65] Đang truy cập nhóm: 'Hiệp Hội Nhựa Phế Liệu Toàn Cầu'
+🔗 URL: https://www.facebook.com/groups/647015278700345/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [41/65] Đang truy cập nhóm: 'tank, phi, lu nhựa giá sỉ'
+🔗 URL: https://www.facebook.com/groups/2137326246456932/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [42/65] Đang truy cập nhóm: 'CHỢ PHẾ LIỆU NHỰA ĐÀ NẴNG'
+🔗 URL: https://www.facebook.com/groups/455467245406494/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [43/65] Đang truy cập nhóm: 'Mua bán phế liệu và máy móc ngành nhựa'
+🔗 URL: https://www.facebook.com/groups/164192502166209/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [44/65] Đang truy cập nhóm: 'HỘI CHUYÊN MUA BÁN MÁY MÓC NGÀNH NHỰA CÁC LOẠI'
+🔗 URL: https://www.facebook.com/groups/650916313075304/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [45/65] Đang truy cập nhóm: 'Hiệp Hội Nhựa Hải Phòng (Nhóm Chính)'
+🔗 URL: https://www.facebook.com/groups/436713191658064/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [46/65] Đang truy cập nhóm: 'Mua bán nhựa phế liệu'
+🔗 URL: https://www.facebook.com/groups/686315114821544/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [47/65] Đang truy cập nhóm: 'Hội Những Người Buôn Bán Phế Liệu Ngành Nhựa'
+🔗 URL: https://www.facebook.com/groups/292743238716455/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [48/65] Đang truy cập nhóm: 'Nhựa PP -HĐ Sài Gòn'
+🔗 URL: https://www.facebook.com/groups/1511327602544174/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [49/65] Đang truy cập nhóm: 'MUA BÁN PHẾ LIỆU NHỰA CÔNG NGHIỆP'
+🔗 URL: https://www.facebook.com/groups/1470199704119078/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [50/65] Đang truy cập nhóm: 'MUA BÁN NHỰA NGUYÊN SINH VÀ TÁI SINH'
+🔗 URL: https://www.facebook.com/groups/muabannhuanguyensinhvanhuataisinh/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [51/65] Đang truy cập nhóm: 'Sỉ Lẻ Đồ Dùng Gia Dụng Nhựa'
+🔗 URL: https://www.facebook.com/groups/242928847699141/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [52/65] Đang truy cập nhóm: 'Ly Giấy Ly Nhựa Giá Rẻ'
+🔗 URL: https://www.facebook.com/groups/4197724996921021/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [53/65] Đang truy cập nhóm: 'in logo ly nhựa ly giấy'
+🔗 URL: https://www.facebook.com/groups/411132132416385/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [54/65] Đang truy cập nhóm: 'Mua bán phế liệu bao bì nhựa'
+🔗 URL: https://www.facebook.com/groups/510292407230947/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [55/65] Đang truy cập nhóm: 'Hội mua bán Thùng Nhựa Cũ Mới ( thùng nhựa công nghiệp - nhựa nguyên sinh)'
+🔗 URL: https://www.facebook.com/groups/muabanthungnhuacongnghiepnguensinh/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [56/65] Đang truy cập nhóm: 'Nguồn Ly Giấy -Ly Nhựa - Ly nhựa Toàn Quốc'
+🔗 URL: https://www.facebook.com/groups/1523113619465891/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [57/65] Đang truy cập nhóm: 'Hội nhựa phế liệu PVC'
+🔗 URL: https://www.facebook.com/groups/1521694355026787/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [58/65] Đang truy cập nhóm: 'CHỢ CUNG CẤP VẬT TƯ Ống Nhựa Việt Nam HDPE - LDPE - PVC - PPR'
+🔗 URL: https://www.facebook.com/groups/283114852748350/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [59/65] Đang truy cập nhóm: 'Thanh lý khay nhựa sọt nhựa giá rẻ'
+🔗 URL: https://www.facebook.com/groups/3495780164076409/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [60/65] Đang truy cập nhóm: 'HỘP NHỰA DÙNG 1 LẦN'
+🔗 URL: https://www.facebook.com/groups/834840010807183/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [61/65] Đang truy cập nhóm: 'Sỉ Đồ Dùng Một Lần - Hộp Cơm, Ly Nhựa & Túi Nilon Giá Rẻ'
+🔗 URL: https://www.facebook.com/groups/827658868946541/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [62/65] Đang truy cập nhóm: 'Giá sỉ Ly Nhựa-Ly Giấy-Ống hút-Muỗng nhựa-Cuộn màng ép-Túi ly-In ấn logo'
+🔗 URL: https://www.facebook.com/groups/nguonhangbaobidungmotlan/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [63/65] Đang truy cập nhóm: 'Mua bán can nhựa, phi nhựa'
+🔗 URL: https://www.facebook.com/groups/2109023779472066/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [64/65] Đang truy cập nhóm: 'Hiệp hội nhựa Việt Nam'
+🔗 URL: https://www.facebook.com/groups/419546037570890/
+👉 Đang click nút: 'Join group'
+⚠️ Nhóm này yêu cầu trả lời câu hỏi thành viên.
+✅ Đã gửi yêu cầu tham gia thành công. Chờ 8-10 giây giãn cách để xử lý nhóm tiếp theo...
+
+👉 [65/65] Đang truy cập nhóm: 'CHỢ PALLET NHỰA CŨ SỌT NHỰA KHAY NHỰA THANH LÝ'
+🔗 URL: https://www.facebook.com/groups/palletnhuasotnhua/
+👉 Đang click nút: 'Join group'
+⚠️ Nhóm này yêu cầu trả lời câu hỏi thành viên.
+✅ Đã gửi yêu cầu tham gia thành công. Chờ 8-10 giây giãn cách để xử lý nhóm tiếp theo...
+
+🎉 HOÀN THÀNH! Đã thực hiện gửi yêu cầu tham gia 2 nhóm mới từ file crawled.
+Nhật ký chạy được lưu tại: D:\Cong_Tu_Vinh_Long\postiz-app\apps\geta_claw_ai\scripts\joined_log.txt
+ℹ️ Đã đóng tab tự động hóa.
+
+[2026-07-22 17:22:15] === FINISHED GROUP SEARCH & JOIN TASK ===
+
+[2026-07-22 17:22:15] === STARTING GROUP SEARCH & JOIN TASK ===
+👉 Đang cố gắng kết nối tới trình duyệt Chrome ở 127.0.0.1:9222...
+✅ Kết nối Chrome THÀNH CÔNG!
+📂 Lọc danh sách nhóm cho từ khóa: 'ly nhựa'
+📂 Đã đọc danh sách nhóm. Tìm thấy 75 nhóm.
+🔍 Đang quét danh sách các nhóm bạn đã tham gia từ trước...
+✅ Đã phát hiện 20 nhóm bạn đã tham gia trên Facebook.
+⏭️ Bỏ qua nhóm đã tham gia (phát hiện nhanh trước): UnreadYou can now post and comment in HỘI IN LY NHỰA BÌNH DƯƠNG - HỒ CHÍ MINH.4m (https://www.facebook.com/groups/249998187945859/)
+⏭️ Bỏ qua nhóm đã tham gia (phát hiện nhanh trước): UnreadYou can now post and comment in phi nhựa.7m (https://www.facebook.com/groups/183975246265744/)
+⏭️ Bỏ qua nhóm đã tham gia (phát hiện nhanh trước): UnreadYou can now post and comment in Hội nhựa phế liệu Bình Dương.19m (https://www.facebook.com/groups/622623067392244/)
+⏭️ Bỏ qua nhóm đã tham gia (phát hiện nhanh trước): UnreadYou can now post and comment in Ly nhựa, ly giấy, muỗng, ống hút - Bao bì trà sữa, cà phê.29m (https://www.facebook.com/groups/lynhua/)
+⏭️ Bỏ qua nhóm đã tham gia (phát hiện nhanh trước): UnreadVIỆC LÀM TRẢNG BÀNG TÂY NINH has 3 new posts.9m (https://www.facebook.com/groups/1068909688587181/)
+⏭️ Bỏ qua nhóm đã tham gia (phát hiện nhanh trước): UnreadSóng Nhựa, Khay Nhựa, Pallet,... has a new post.3m (https://www.facebook.com/groups/616983099565815/)
+⏭️ Bỏ qua nhóm đã tham gia (phát hiện nhanh trước): UnreadLy Nhựa Kim Trang tagged you in a photo in In Ly nhựa bình Tân.32m (https://www.facebook.com/groups/775989539979959/)
+⏭️ Bỏ qua nhóm đã tham gia (phát hiện nhanh trước): Nhóm mua bán sản phẩm dùng 1 lần: ly nhựa, tô nhựa, ống hút, tô giấ (https://www.facebook.com/groups/1068135602041074/)
+⏭️ Bỏ qua nhóm đã tham gia (phát hiện nhanh trước): Mua Bán Trao Đổi Phế Liệu Bọc Nilong - Hạt Nhựa Miền Nam (https://www.facebook.com/groups/1683102348380712/)
+⏭️ Bỏ qua nhóm đã tham gia (phát hiện nhanh trước): Đồ dùng 1 lần, hộp cơm, ly nhựa Giá Rẻ ✅ (https://www.facebook.com/groups/1776569313189896/)
+📝 Sau khi lọc nhanh, còn lại 65/75 nhóm chưa tham gia.
+
+👉 [1/65] Đang truy cập nhóm: 'Hộp xốp ly nhựa bao bì nhựa dùng 1 lần sỉ số lượng'
+🔗 URL: https://www.facebook.com/groups/2049558025229937/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [2/65] Đang truy cập nhóm: 'Hộp nhựa, ly nhựa dùng 1 lần Bình Dương'
+🔗 URL: https://www.facebook.com/groups/1558689858039122/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [3/65] Đang truy cập nhóm: 'Nhựa Việt Nam'
+🔗 URL: https://www.facebook.com/groups/1012674882650608/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [4/65] Đang truy cập nhóm: 'Mua Bán Nhựa PP , HDPE giá sỉ lẻ toàn quốc'
+🔗 URL: https://www.facebook.com/groups/1162800612527065/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [5/65] Đang truy cập nhóm: 'Ly Nhựa, Ly Giấy, Tô Giấy, Chai Nhựa, Ly Thủy Tinh, Khay Hộp, Muỗng Nhựa'
+🔗 URL: https://www.facebook.com/groups/lynhualygiay/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [6/65] Đang truy cập nhóm: 'Cung cấp - In ấn ly nhựa_cốc giấy CHẤT LƯỢNG toàn quốc.'
+🔗 URL: https://www.facebook.com/groups/964665721625809/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [7/65] Đang truy cập nhóm: 'Mua Bán Nhựa & Máy Nhựa'
+🔗 URL: https://www.facebook.com/groups/2901837893466715/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [8/65] Đang truy cập nhóm: 'HIỆP HỘI NHỰA VIỆT NAM (VPA)'
+🔗 URL: https://www.facebook.com/groups/3565219470186919/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [9/65] Đang truy cập nhóm: 'LY NHỰA,HỘP XỐP,BỌC NILON GIÁ SỈ'
+🔗 URL: https://www.facebook.com/groups/3449275055388090/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [10/65] Đang truy cập nhóm: 'Ly nhựa 700ml Tân Bình'
+🔗 URL: https://www.facebook.com/groups/inlynhua700ml/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [11/65] Đang truy cập nhóm: 'DIỄN ĐÀN IN ẤN LY NHỰA'
+🔗 URL: https://www.facebook.com/groups/1753275161480915/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [12/65] Đang truy cập nhóm: 'Ly nhựa, Ly giấy, Màng dập, Ống hút, Tô giấy và bao bì dùng một lần'
+🔗 URL: https://www.facebook.com/groups/thegioilynhua.vn/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [13/65] Đang truy cập nhóm: 'LY NHỰA , LY GIẤY , IN ẤN LOGO , ĐỒ DÙNG 1 LẦN QUẬN 8'
+🔗 URL: https://www.facebook.com/groups/720164462960359/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [14/65] Đang truy cập nhóm: 'hiệp hội gia công sản xuất nhựa toàn quốc - gia công nhựa theo yêu cầu'
+🔗 URL: https://www.facebook.com/groups/708248795620760/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [15/65] Đang truy cập nhóm: 'HỘI NHỰA CÔNG NGHIỆP VIỆT NAM'
+🔗 URL: https://www.facebook.com/groups/1629356797105446/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [16/65] Đang truy cập nhóm: 'Chợ sỉ lẻ ly nhựa , ly giấy , thuỷ tinh , sứ Hải Phòng'
+🔗 URL: https://www.facebook.com/groups/667980393856485/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [17/65] Đang truy cập nhóm: '✅ HIỆP HỘI LY NHỰA PP, PET TPHCM ✅'
+🔗 URL: https://www.facebook.com/groups/918051223357204/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [18/65] Đang truy cập nhóm: 'HIỆP HỘI NHỰA BĂC-TRUNG-NAM'
+🔗 URL: https://www.facebook.com/groups/272925501800540/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [19/65] Đang truy cập nhóm: 'Ly hộp nhựa đồ dùng 1 lần'
+🔗 URL: https://www.facebook.com/groups/494796792066306/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [20/65] Đang truy cập nhóm: 'Nhựa Phế Liệu Hải Phòng'
+🔗 URL: https://www.facebook.com/groups/934510947950197/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [21/65] Đang truy cập nhóm: 'VẬT TƯ NGÀNH NƯỚC - ỐNG NHỰA'
+🔗 URL: https://www.facebook.com/groups/1107455386603080/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [22/65] Đang truy cập nhóm: 'Rổ nhựa -Khay nhựa- Thùng nhựa - Pallet nhựa- Thùng rác nhựa thanh lý'
+🔗 URL: https://www.facebook.com/groups/1060043048373863/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [23/65] Đang truy cập nhóm: 'Hội Nhựa Phế Liệu Miền Bắc'
+🔗 URL: https://www.facebook.com/groups/532304423159401/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [24/65] Đang truy cập nhóm: 'CHỢ MUA BÁN TRAO ĐỔI NHỰA VIỆT NAM UY TÍN'
+🔗 URL: https://www.facebook.com/groups/611273778374533/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [25/65] Đang truy cập nhóm: 'Nhóm mua bán nhựa Nguyên sinh - Nhựa Tái sinh'
+🔗 URL: https://www.facebook.com/groups/1215442158637835/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [26/65] Đang truy cập nhóm: 'MÁY MÓC NGÀNH NHỰA MIỀN NAM'
+🔗 URL: https://www.facebook.com/groups/maymocnganhnhuamiennam/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [27/65] Đang truy cập nhóm: 'mua bán phế liệu nhựa miền Bắc'
+🔗 URL: https://www.facebook.com/groups/587342460038288/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [28/65] Đang truy cập nhóm: 'Khay nhựa, Thùng nhựa, Sóng nhựa, Pallet, Nhựa kỹ thuật...'
+🔗 URL: https://www.facebook.com/groups/1343024366351888/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [29/65] Đang truy cập nhóm: 'Ngành Nhựa TP.HCM - Nguyên Liệu Và Máy Móc Sản Xuất'
+🔗 URL: https://www.facebook.com/groups/861137775226554/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [30/65] Đang truy cập nhóm: 'Chợ Mua Bán Nhựa Phế Liệu Việt Nam ✅'
+🔗 URL: https://www.facebook.com/groups/chomuabannhuaphelieu/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [31/65] Đang truy cập nhóm: 'MUA - BÁN NHỰA PHẾ LIỆU MIỀN BẮC'
+🔗 URL: https://www.facebook.com/groups/335987405899357/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [32/65] Đang truy cập nhóm: 'Mua Bán Phế Liệu Nhựa'
+🔗 URL: https://www.facebook.com/groups/muabanphelieunhua/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [33/65] Đang truy cập nhóm: 'Ly nhựa - In logo, ống hút, bao bì'
+🔗 URL: https://www.facebook.com/groups/lynhuagiare/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [34/65] Đang truy cập nhóm: 'IN LY NHỰA & LY GIẤY'
+🔗 URL: https://www.facebook.com/groups/583883450018577/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [35/65] Đang truy cập nhóm: 'Hội Mua Bán Nhựa Phế Liệu Bình Dương'
+🔗 URL: https://www.facebook.com/groups/2293643007473747/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [36/65] Đang truy cập nhóm: 'Mua Bán Pallet Nhựa Cũ - Mới TPHCM'
+🔗 URL: https://www.facebook.com/groups/muabanpalletnhua/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [37/65] Đang truy cập nhóm: 'Ống nhựa giá rẻ'
+🔗 URL: https://www.facebook.com/groups/862768664388781/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [38/65] Đang truy cập nhóm: 'máy móc ngành nhựa cũ và mới'
+🔗 URL: https://www.facebook.com/groups/1282207675521346/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [39/65] Đang truy cập nhóm: 'Hội Gia Công Ép_ THổi Nhựa'
+🔗 URL: https://www.facebook.com/groups/2768902006691435/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [40/65] Đang truy cập nhóm: 'Hiệp Hội Nhựa Phế Liệu Toàn Cầu'
+🔗 URL: https://www.facebook.com/groups/647015278700345/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [41/65] Đang truy cập nhóm: 'tank, phi, lu nhựa giá sỉ'
+🔗 URL: https://www.facebook.com/groups/2137326246456932/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [42/65] Đang truy cập nhóm: 'CHỢ PHẾ LIỆU NHỰA ĐÀ NẴNG'
+🔗 URL: https://www.facebook.com/groups/455467245406494/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [43/65] Đang truy cập nhóm: 'Mua bán phế liệu và máy móc ngành nhựa'
+🔗 URL: https://www.facebook.com/groups/164192502166209/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [44/65] Đang truy cập nhóm: 'HỘI CHUYÊN MUA BÁN MÁY MÓC NGÀNH NHỰA CÁC LOẠI'
+🔗 URL: https://www.facebook.com/groups/650916313075304/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [45/65] Đang truy cập nhóm: 'Hiệp Hội Nhựa Hải Phòng (Nhóm Chính)'
+🔗 URL: https://www.facebook.com/groups/436713191658064/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [46/65] Đang truy cập nhóm: 'Mua bán nhựa phế liệu'
+🔗 URL: https://www.facebook.com/groups/686315114821544/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [47/65] Đang truy cập nhóm: 'Hội Những Người Buôn Bán Phế Liệu Ngành Nhựa'
+🔗 URL: https://www.facebook.com/groups/292743238716455/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [48/65] Đang truy cập nhóm: 'Nhựa PP -HĐ Sài Gòn'
+🔗 URL: https://www.facebook.com/groups/1511327602544174/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [49/65] Đang truy cập nhóm: 'MUA BÁN PHẾ LIỆU NHỰA CÔNG NGHIỆP'
+🔗 URL: https://www.facebook.com/groups/1470199704119078/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [50/65] Đang truy cập nhóm: 'MUA BÁN NHỰA NGUYÊN SINH VÀ TÁI SINH'
+🔗 URL: https://www.facebook.com/groups/muabannhuanguyensinhvanhuataisinh/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [51/65] Đang truy cập nhóm: 'Sỉ Lẻ Đồ Dùng Gia Dụng Nhựa'
+🔗 URL: https://www.facebook.com/groups/242928847699141/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [52/65] Đang truy cập nhóm: 'Ly Giấy Ly Nhựa Giá Rẻ'
+🔗 URL: https://www.facebook.com/groups/4197724996921021/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [53/65] Đang truy cập nhóm: 'in logo ly nhựa ly giấy'
+🔗 URL: https://www.facebook.com/groups/411132132416385/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [54/65] Đang truy cập nhóm: 'Mua bán phế liệu bao bì nhựa'
+🔗 URL: https://www.facebook.com/groups/510292407230947/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [55/65] Đang truy cập nhóm: 'Hội mua bán Thùng Nhựa Cũ Mới ( thùng nhựa công nghiệp - nhựa nguyên sinh)'
+🔗 URL: https://www.facebook.com/groups/muabanthungnhuacongnghiepnguensinh/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [56/65] Đang truy cập nhóm: 'Nguồn Ly Giấy -Ly Nhựa - Ly nhựa Toàn Quốc'
+🔗 URL: https://www.facebook.com/groups/1523113619465891/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [57/65] Đang truy cập nhóm: 'Hội nhựa phế liệu PVC'
+🔗 URL: https://www.facebook.com/groups/1521694355026787/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [58/65] Đang truy cập nhóm: 'CHỢ CUNG CẤP VẬT TƯ Ống Nhựa Việt Nam HDPE - LDPE - PVC - PPR'
+🔗 URL: https://www.facebook.com/groups/283114852748350/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [59/65] Đang truy cập nhóm: 'Thanh lý khay nhựa sọt nhựa giá rẻ'
+🔗 URL: https://www.facebook.com/groups/3495780164076409/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [60/65] Đang truy cập nhóm: 'HỘP NHỰA DÙNG 1 LẦN'
+🔗 URL: https://www.facebook.com/groups/834840010807183/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [61/65] Đang truy cập nhóm: 'Sỉ Đồ Dùng Một Lần - Hộp Cơm, Ly Nhựa & Túi Nilon Giá Rẻ'
+🔗 URL: https://www.facebook.com/groups/827658868946541/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [62/65] Đang truy cập nhóm: 'Giá sỉ Ly Nhựa-Ly Giấy-Ống hút-Muỗng nhựa-Cuộn màng ép-Túi ly-In ấn logo'
+🔗 URL: https://www.facebook.com/groups/nguonhangbaobidungmotlan/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [63/65] Đang truy cập nhóm: 'Mua bán can nhựa, phi nhựa'
+🔗 URL: https://www.facebook.com/groups/2109023779472066/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [64/65] Đang truy cập nhóm: 'Hiệp hội nhựa Việt Nam'
+🔗 URL: https://www.facebook.com/groups/419546037570890/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+👉 [65/65] Đang truy cập nhóm: 'CHỢ PALLET NHỰA CŨ SỌT NHỰA KHAY NHỰA THANH LÝ'
+🔗 URL: https://www.facebook.com/groups/palletnhuasotnhua/
+⏭️ Bạn đã là thành viên hoặc đã gửi yêu cầu tham gia nhóm này rồi. Bỏ qua.
+
+🎉 HOÀN THÀNH! Đã thực hiện gửi yêu cầu tham gia 0 nhóm mới từ file crawled.
+Nhật ký chạy được lưu tại: D:\Cong_Tu_Vinh_Long\postiz-app\apps\geta_claw_ai\scripts\joined_log.txt
+ℹ️ Đã đóng tab tự động hóa.
+
+[2026-07-22 17:33:33] === FINISHED GROUP SEARCH & JOIN TASK ===
